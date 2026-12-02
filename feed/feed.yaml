@@ -1,8 +1,19 @@
+- author: CFA Institute Research and Policy Center
+  categories: &id002
+  - CFA
+  date: '2026-12-03T12:00:00+00:00'
+  description: "This report examines how India\u2019s affluent next-generation investors\
+    \ choose their investments, use digital tools, and seek investment advice. It\
+    \ also offers practical guidance for wealth managers and recommendations for regulators\
+    \ on investor protection."
+  image: null
+  path: https://rpc.cfainstitute.org/research/reports/2026/indias-next-gen-investors
+  title: "India\u2019s Next-Gen Investors: Why, Where, and How They Invest"
 - author: RSS - Feeds do BC
   categories:
   - Bacen
   - BC
-  date: '2026-12-02T15:09:31.472291'
+  date: '2026-12-02T21:50:40.793072'
   description: "O Relat\xF3rio Focus resume as estat\xEDsticas calculadas considerando\
     \ as expectativas de mercado coletadas at\xE9 a sexta-feira anterior \xE0 sua\
     \ divulga\xE7\xE3o. Ele \xE9 divulgado toda segunda-feira. O relat\xF3rio traz\
@@ -16,7 +27,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-02T15:09:31.472287'
+  date: '2026-12-02T21:50:40.793068'
   description: "O Relat\xF3rio de Pol\xEDtica Monet\xE1ria (RPM) apresenta as diretrizes\
     \ das pol\xEDticas adotadas pelo Copom e sua avalia\xE7\xE3o da evolu\xE7\xE3\
     o recente e das perspectivas da economia, especialmente as proje\xE7\xF5es de\
@@ -33,7 +44,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-02T15:09:31.472283'
+  date: '2026-12-02T21:50:40.793063'
   description: "<div class=\"ExternalClassCE0CA2BC16B346BBBFF2CE3DA40C38A4\"><p>\u200B\
     O ambiente externo tornou-se mais adverso em fun\xE7\xE3o do prolongamento dos\
     \ conflitos armados no Oriente M\xE9dio, com impactos altistas sobre o pre\xE7\
@@ -126,7 +137,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-02T15:09:31.472271'
+  date: '2026-12-02T21:50:40.793050'
   description: "<div id=\"atacompleta\"><div id=\"ataconteudo\"><h3 class=\"secao\"\
     >A) Atualiza\xE7\xE3o da conjuntura econ\xF4mica e do cen\xE1rio do Copom<sup>1</sup></h3><p\
     \ class=\"paragrafo\">1. O ambiente externo tornou-se mais adverso em fun\xE7\xE3\
@@ -395,6 +406,41 @@
   image: https://classic.exame.com/wp-content/uploads/2022/02/copom-divulgacao.jpg?quality=70&strip=info&w=700
   path: https://www.bcb.gov.br//publicacoes/atascopom/04112026
   title: "BC - Copom Ata - 282\xAA Reuni\xE3o - 3-4 novembro, 2026"
+- author: Brazil Journal - Latest news
+  categories: &id001
+  - Economia
+  date: '2026-12-02T20:51:00+00:00'
+  description: "A AmFi \u2013 que fornece infraestrutura para gestoras de fundos,\
+    \ com foco em FIDCs \u2013 atraiu o Bradesco numa rodada que vai bancar sua evolu\xE7\
+    \xE3o no mercado de cr\xE9dito privado, incluindo a entrada em administra\xE7\xE3\
+    o fiduci\xE1ria e cust\xF3dia. A S\xE9rie A, cujo valor e <em>valuation</em> n\xE3\
+    o foram revelados, foi liderada pela \xE1rea de <em>venture capital</em> do banco\
+    \ e pela gestora brasileira Volpe Capital, do ex-Softbank Andr\xE9 Maciel."
+  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
+  path: https://braziljournal.com/bradesco-investe-na-amfi-que-esta-criando-uma-infra-para-o-credito-privado
+  title: "Bradesco investe na AmFi, que est\xE1 criando uma infra para o cr\xE9dito\
+    \ privado"
+- author: Brazil Journal - Latest news
+  categories: *id001
+  date: '2026-12-02T20:40:00+00:00'
+  description: "O Internacional entra em campo hoje, \xE0s 21h30, no Mineir\xE3o,\
+    \ com um passivo de mais de R$ 1 bilh\xE3o e uma miss\xE3o: evitar a queda para\
+    \ a S\xE9rie B. Seria a segunda da hist\xF3ria do clube, depois de 2016. Com 41\
+    \ pontos, precisa vencer o Cruzeiro, o melhor time do segundo turno, e ainda depende\
+    \ de uma combina\xE7\xE3o de resultados. Pelas contas da UFMG, a chance de cair\
+    \ \xE9 de 88,8%."
+  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
+  path: https://braziljournal.com/os-dois-rebaixamentos-do-inter
+  title: Os dois rebaixamentos do Inter
+- author: CFA Institute Research and Policy Center
+  categories: *id002
+  date: '2026-12-02T12:00:00+00:00'
+  description: An agentic AI architecture reimagines strategic asset allocation, using
+    44 specialized agents to develop capital market assumptions, compare portfolio
+    methods, deliberate on results, and learn from realized outcomes under IPS governance.
+  image: null
+  path: https://rpc.cfainstitute.org/research/in-practice-briefs/2026/in-practice-brief-self-driving-portfolio
+  title: 'In Practice Brief: The Self-Driving Portfolio'
 - author: AQR
   categories:
   - Quant
@@ -406,31 +452,42 @@
   image: https://www.aqr.com/-/media/AQR/Images/AQR-Site/Homepage/aqr-logo-blue-twitter.png
   path: https://fetchrss.com
   title: Feed does not exists
-- author: Brazil Journal - Latest news
-  categories: &id001
-  - Economia
-  date: '2026-12-02T02:47:00+00:00'
-  description: "Abaixo, um trecho da \xFAltima carta de Thanksgiving de Warren Buffett.\
-    \ <em>One perhaps self-serving observation. I\u2019m happy to say I feel better\
-    \ about the second half of my life than the first. My advice: Don\u2019t beat\
-    \ yourself up over past mistakes \u2013 learn at least a little from them and\
-    \ move on. It is never too late to improve. Get the right heroes and copy them.\
-    \ You can start with Tom Murphy; he was the best.</em>"
-  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
-  path: https://braziljournal.com/quando-voce-ajuda-alguem-voce-ajuda-o-mundo
-  title: "\u201CQuando voc\xEA ajuda algu\xE9m, voc\xEA ajuda o mundo\u201D"
-- author: Brazil Journal - Latest news
-  categories: *id001
-  date: '2026-12-02T02:25:00+00:00'
-  description: "Ao longo da hist\xF3ria, alguns g\xEAnios mudaram a maneira como compreendemos\
-    \ o mundo.&nbsp; Newton e Einstein transformaram nossa compreens\xE3o da f\xED\
-    sica. Darwin revolucionou a biologia. Warren Buffett transformou nossa maneira\
-    \ de pensar sobre investimentos, empresas e a gera\xE7\xE3o de riqueza."
-  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
-  path: https://braziljournal.com/memoria-warren-buffett-o-investidor-moral
-  title: "MEM\xD3RIA. Warren Buffett, o investidor moral"
-- author: Marques Brownlee
+- author: Market Makers
   categories: &id003
+  - Podcasts
+  date: '2026-12-02T00:00:00+00:00'
+  description: "APRENDA O COPILOT PARA O TRABALHO: https://store.mmakers.com.br/copilot-para-o-trabalho-cpt01-anual-b?xpromo=MI-CPT01-YT-QRCODE-X-20261001-QRCODECOPILOT-MM-XEstamos\
+    \ vivendo a maior revolu\xE7\xE3o tecnol\xF3gica da hist\xF3ria ou uma das maiores\
+    \ bolhas financeiras de todos os tempos?O IPO da Anthropic, a crise de comando\
+    \ da NVIDIA e os investimentos bilion\xE1rios das gigantes de tecnologia levantam\
+    \ uma pergunta que todo investidor deveria fazer: quem vai pagar a conta da intelig\xEA\
+    ncia artificial?Neste epis\xF3dio do Market Makers, Leopoldo Rosa recebe Leonardo\
+    \ Dawadji, especialista na aplica\xE7\xE3o de intelig\xEAncia artificial ao mercado\
+    \ financeiro, para analisar os bastidores econ\xF4micos dessa revolu\xE7\xE3o.Conversamos\
+    \ sobre:- A exist\xEAncia de uma poss\xEDvel bolha de intelig\xEAncia artificial;-\
+    \ O IPO da Anthropic e o futuro do Claude;- O caso NVIDIA e os riscos envolvendo\
+    \ Jensen Huang;- A rela\xE7\xE3o financeira entre as gigantes da tecnologia;-\
+    \ Os investimentos em chips, data centers e infraestrutura;- A competi\xE7\xE3\
+    o entre Anthropic, OpenAI, Google e Microsoft;- A evolu\xE7\xE3o dos agentes de\
+    \ intelig\xEAncia artificial;- Os poss\xEDveis vencedores e perdedores dessa transforma\xE7\
+    \xE3o;- Os riscos e oportunidades para os investidores.A intelig\xEAncia artificial\
+    \ pode transformar completamente a economia mundial. Mas isso significa que investir\
+    \ nas empresas de IA aos pre\xE7os atuais \xE9 necessariamente um bom neg\xF3\
+    cio?E voc\xEA, acredita que estamos vivendo uma bolha ou apenas o come\xE7o de\
+    \ uma revolu\xE7\xE3o? Deixe sua opini\xE3o nos coment\xE1rios.\U0001F4E2Apoie\
+    \ o Market Makers e ajude a fortalecer o mercado de capitais no Brasil! Clique\
+    \ no link e torne-se membro do nosso canal por apenas R$11,99 por m\xEAs: https://www.youtube.com/channel/UCwZwvDC6f0WhcVTG-3aBUTQ/join\U0001F4E9\
+    Entre para nossa newsletter gratuita: https://lp.mmakers.com.br/newsletter_gratuita?xpromo=MI-COMP-YT-DESCRICAO-MM-X\U0001F4E2\
+    \ Anuncie sua marca no Market Makers: comercial@mmakers.com.br- - - - - - - -\
+    \ -NVIDIA, ANTHROPIC E A VERDADE SOBRE A BOLHA DA IA | Market Makers #441Apresentador:\
+    \ Thiago Salom\xE3o (apresentador do Market Makers) e Leopoldo Rosa (COO do Market\
+    \ Makers)Convidado: Leonardo DawadjiCapta\xE7\xE3o: Renan Moncoski#InteligenciaArtificial\
+    \ #NVIDIA #MarketMakers"
+  image: https://i.scdn.co/image/ab6765630000ba8aa6f8f55cb6e39f51a37bf28f
+  path: https://open.spotify.com/episode/2e1T8kRd9ohJRpTaPsVJC6
+  title: '#441 | NVIDIA, ANTHROPIC E A VERDADE SOBRE A BOLHA DA IA'
+- author: Marques Brownlee
+  categories: &id004
   - Tech
   - Youtube
   date: '2026-12-01T15:13:28+00:00'
@@ -438,28 +495,8 @@
   image: https://i1.ytimg.com/vi/0PFOp-3L1mE/hqdefault.jpg
   path: https://www.youtube.com/shorts/0PFOp-3L1mE
   title: 'YouTube Recap 2026 #YouTubePartner'
-- author: CFA Institute Research and Policy Center
-  categories: &id002
-  - CFA
-  date: '2026-12-01T12:00:00+00:00'
-  description: "The Valuation Handbook \u2013 International Guide to Cost of Capital:\
-    \ 2024\u20132026 Summary Edition (IGCC), produced in collaboration with Kroll,\
-    \ examines how investment risk differs across countries and gives global investment\
-    \ professionals international data for estimating cost of capital."
-  image: null
-  path: https://rpc.cfainstitute.org/research/foundation/2026/valuation-handbook-2024-2026
-  title: "Valuation Handbook\u2013International Guide to Cost of Capital: 2024\u2013\
-    2026"
-- author: CFA Institute Research and Policy Center
-  categories: *id002
-  date: '2026-12-01T12:00:00+00:00'
-  description: ''
-  image: null
-  path: https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/seven-things-every-young-investment-analyst-should-know
-  title: Seven Things Every Young Investment Analyst Should Know
 - author: Market Makers
-  categories: &id004
-  - Podcasts
+  categories: *id003
   date: '2026-11-29T00:00:00+00:00'
   description: "Em 1990, durante uma das maiores crises econ\xF4micas do Brasil, S\xE9\
     rgio Eraldo viu sua d\xEDvida dobrar, perdeu uma importante fonte de renda e descobriu\
@@ -511,7 +548,7 @@
   path: https://open.spotify.com/episode/2AditwUi8SCe7abuPKw0Eo
   title: O QUE 38 ANOS NO MERCADO ENSINAM SOBRE SUCESSO? | SERGIO ERALDO
 - author: Marques Brownlee
-  categories: *id003
+  categories: *id004
   date: '2026-11-27T18:06:02+00:00'
   description: "Welcome to MKBHQ!\n\nFor the desk mat and hiring forms soon: http://twitter.com/MKBHD\n\
     \nLearn more about Synology at https://sy.to/lcpkt\nGet connected with AT&amp;T\
@@ -562,48 +599,6 @@
   image: https://i.scdn.co/image/ab6765630000ba8a54b46478969078f1a3d72e72
   path: https://open.spotify.com/episode/4xu1j2z6OmqWkTKEhGiaYC
   title: Being Happy For Other People's Success
-- author: Market Makers
-  categories: *id004
-  date: '2026-11-26T00:00:00+00:00'
-  description: "Voc\xEA passou anos construindo seu patrim\xF4nio. Mas ser\xE1 que\
-    \ est\xE1 realmente preparado para proteger tudo aquilo que conquistou?O mercado\
-    \ de seguros movimenta mais de R$ 760 bilh\xF5es por ano no Brasil, considerando\
-    \ tamb\xE9m segmentos como sa\xFAde suplementar, previd\xEAncia aberta e capitaliza\xE7\
-    \xE3o. Apesar da sua import\xE2ncia para a economia, poucas pessoas entendem como\
-    \ essa ind\xFAstria funciona, como as seguradoras ganham dinheiro e quais riscos\
-    \ est\xE3o assumindo sem perceber.Neste epis\xF3dio do Market Makers, Thiago Salom\xE3\
-    o e Leopoldo Rosa recebem Ricardo Patrese e Alexandre Coelho, dois especialistas\
-    \ com d\xE9cadas de experi\xEAncia no mercado de seguros, para uma verdadeira\
-    \ aula sobre dinheiro, risco e prote\xE7\xE3o patrimonial.Da origem dos seguros\
-    \ na Babil\xF4nia aos riscos das empresas modernas, nossos convidados explicam\
-    \ como funciona uma das ind\xFAstrias mais importantes do sistema financeiro.Neste\
-    \ epis\xF3dio, voc\xEA vai entender:- Como surgiu e como funciona o mercado de\
-    \ seguros;- Como as seguradoras ganham dinheiro;- O que \xE9 resseguro e quem\
-    \ protege as seguradoras;- Como os juros influenciam os resultados das seguradoras;-\
-    \ Quais seguros fazem sentido para pessoas f\xEDsicas e empres\xE1rios;- Como\
-    \ proteger seu patrim\xF4nio pessoal de riscos profissionais;- Como evitar contratar\
-    \ coberturas desnecess\xE1rias;- A import\xE2ncia do seguro de vida no planejamento\
-    \ financeiro e sucess\xF3rio;- Por que as fraudes encarecem os seguros;- O potencial\
-    \ de crescimento do mercado segurador brasileiro.Mais do que uma conversa sobre\
-    \ seguros, este epis\xF3dio \xE9 uma aula sobre como pensar em risco e proteger\
-    \ aquilo que voc\xEA levou uma vida inteira para construir.E voc\xEA? J\xE1 parou\
-    \ para pensar quais riscos financeiros est\xE1 assumindo sem perceber? Conte nos\
-    \ coment\xE1rios!\U0001F4CC Inscreva-se no canal e ative as notifica\xE7\xF5es\
-    \ para n\xE3o perder nenhum epis\xF3dio!\U0001F4E2Apoie o Market Makers e ajude\
-    \ a fortalecer o mercado de capitais no Brasil! Clique no link e torne-se membro\
-    \ do nosso canal por apenas R$11,99 por m\xEAs: https://www.youtube.com/channel/UCwZwvDC6f0WhcVTG-3aBUTQ/join\U0001F4E9\
-    Entre para nossa newsletter gratuita: https://lp.mmakers.com.br/newsletter_gratuita?xpromo=MI-COMP-YT-DESCRICAO-MM-X\U0001F4E2\
-    \ Anuncie sua marca no Market Makers: comercial@mmakers.com.br\U0001F4DABiblioteca\
-    \ Market Makers: https://lp.mmakers.com.br/biblioteca/?xpromo=MI-COMP-YT-DESCRICAO-MM-X-\
-    \ - - - - - - - - | Market Makers #440Apresentadores: Thiago Salom\xE3o (Apresentador\
-    \ do Market Makers) e Leopoldo Rosa (COO do Market Makers)Convidados: Ricardo\
-    \ Patrese (fundador da corretora, com 25 anos de atua\xE7\xE3o no mercado de seguros)\
-    \ e Alexandre Coelho (CEO da corretora desde 2021, com 44 anos de experi\xEAncia\
-    \ no setor)Edi\xE7\xE3o: Igor Conrado e Pedro PereiraCapta\xE7\xE3o: Renan Moncoski#BOLSADEVALORES\
-    \ #INVESTIMENTOS #MERCADOFINANCEIRO #MARKETMAKERS #THIAGOSALOM\xC3O"
-  image: https://i.scdn.co/image/ab6765630000ba8a570dc9b33f099a2ba889aa0f
-  path: https://open.spotify.com/episode/31Jj4dImPuXV5H0ieDCi7g
-  title: "#440 | POR DENTRO DA IND\xDASTRIA DE R$ 760 BILH\xD5ES QUE PROTEGE O BRASIL"
 - author: Money Talks from The Economist
   categories:
   - Podcasts
