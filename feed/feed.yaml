@@ -2,7 +2,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-03T13:08:21.707226'
+  date: '2026-12-03T16:00:46.006388'
   description: "O Relat\xF3rio Focus resume as estat\xEDsticas calculadas considerando\
     \ as expectativas de mercado coletadas at\xE9 a sexta-feira anterior \xE0 sua\
     \ divulga\xE7\xE3o. Ele \xE9 divulgado toda segunda-feira. O relat\xF3rio traz\
@@ -16,7 +16,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-03T13:08:21.707222'
+  date: '2026-12-03T16:00:46.006385'
   description: "O Relat\xF3rio de Pol\xEDtica Monet\xE1ria (RPM) apresenta as diretrizes\
     \ das pol\xEDticas adotadas pelo Copom e sua avalia\xE7\xE3o da evolu\xE7\xE3\
     o recente e das perspectivas da economia, especialmente as proje\xE7\xF5es de\
@@ -33,7 +33,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-03T13:08:21.707218'
+  date: '2026-12-03T16:00:46.006380'
   description: "<div class=\"ExternalClassCE0CA2BC16B346BBBFF2CE3DA40C38A4\"><p>\u200B\
     O ambiente externo tornou-se mais adverso em fun\xE7\xE3o do prolongamento dos\
     \ conflitos armados no Oriente M\xE9dio, com impactos altistas sobre o pre\xE7\
@@ -126,7 +126,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-03T13:08:21.707208'
+  date: '2026-12-03T16:00:46.006370'
   description: "<div id=\"atacompleta\"><div id=\"ataconteudo\"><h3 class=\"secao\"\
     >A) Atualiza\xE7\xE3o da conjuntura econ\xF4mica e do cen\xE1rio do Copom<sup>1</sup></h3><p\
     \ class=\"paragrafo\">1. O ambiente externo tornou-se mais adverso em fun\xE7\xE3\
@@ -395,6 +395,20 @@
   image: https://classic.exame.com/wp-content/uploads/2022/02/copom-divulgacao.jpg?quality=70&strip=info&w=700
   path: https://www.bcb.gov.br//publicacoes/atascopom/04112026
   title: "BC - Copom Ata - 282\xAA Reuni\xE3o - 3-4 novembro, 2026"
+- author: Brazil Journal - Latest news
+  categories: &id001
+  - Economia
+  date: '2026-12-03T14:19:00+00:00'
+  description: "Sob a justificativa de facilitar nomea\xE7\xF5es, o Congresso amea\xE7\
+    a desmontar uma das principais salvaguardas criadas para proteger as ag\xEAncias\
+    \ reguladoras da interfer\xEAncia pol\xEDtico-partid\xE1ria. A iniciativa, cuja\
+    \ vota\xE7\xE3o foi acelerada pelo presidente do Senado, Davi Alcolumbre, \xE9\
+    \ preocupante porque atinge as institui\xE7\xF5es que deveriam estar protegidas\
+    \ dos interesses dos governos de turno."
+  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
+  path: https://braziljournal.com/manifesto-agencias-reguladoras-nao-sao-cabides-de-emprego-politico
+  title: "MANIFESTO. Ag\xEAncias reguladoras n\xE3o s\xE3o cabides de emprego pol\xED\
+    tico"
 - author: AQR
   categories:
   - Quant
@@ -418,8 +432,7 @@
   path: https://rpc.cfainstitute.org/research/reports/2026/indias-next-gen-investors
   title: "India\u2019s Next-Gen Investors: Why, Where, and How They Invest"
 - author: Brazil Journal - Latest news
-  categories: &id001
-  - Economia
+  categories: *id001
   date: '2026-12-03T09:50:00+00:00'
   description: "Dona da maior refinaria da \xC1frica, a Dangote Petroleum levantou\
     \ US$ 2,05 bilh\xF5es em seu IPO nesta semana na Bolsa da Nig\xE9ria, um valor\
@@ -430,16 +443,6 @@
   image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
   path: https://braziljournal.com/na-nigeria-o-ipo-do-povo-do-setor-de-petroleo
   title: "Na Nig\xE9ria, o \u201CIPO do povo\u201D do setor de petr\xF3leo"
-- author: Brazil Journal - Latest news
-  categories: *id001
-  date: '2026-12-03T09:50:00+00:00'
-  description: "O indicado do Governador eleito Cleitinho Azevedo para a presid\xEA\
-    ncia da Cemig s\xF3 vai assumir o cargo em janeiro, mas j\xE1 avalia suas primeiras\
-    \ medidas para a companhia: cortes. N\xE3o \xE0 toa.&nbsp;"
-  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
-  path: https://braziljournal.com/cleitinho-quer-tesourada-na-cemig-o-novo-ceo-esta-afiando-a-faca
-  title: "Cleitinho quer \u2018tesourada\u2019 na Cemig. O novo CEO est\xE1 afiando\
-    \ a faca"
 - author: CFA Institute Research and Policy Center
   categories: *id002
   date: '2026-12-02T12:00:00+00:00'
