@@ -2,7 +2,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-03T16:52:06.287706'
+  date: '2026-12-03T19:39:07.393988'
   description: "O Relat\xF3rio Focus resume as estat\xEDsticas calculadas considerando\
     \ as expectativas de mercado coletadas at\xE9 a sexta-feira anterior \xE0 sua\
     \ divulga\xE7\xE3o. Ele \xE9 divulgado toda segunda-feira. O relat\xF3rio traz\
@@ -16,7 +16,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-03T16:52:06.287702'
+  date: '2026-12-03T19:39:07.393984'
   description: "O Relat\xF3rio de Pol\xEDtica Monet\xE1ria (RPM) apresenta as diretrizes\
     \ das pol\xEDticas adotadas pelo Copom e sua avalia\xE7\xE3o da evolu\xE7\xE3\
     o recente e das perspectivas da economia, especialmente as proje\xE7\xF5es de\
@@ -33,7 +33,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-03T16:52:06.287697'
+  date: '2026-12-03T19:39:07.393979'
   description: "<div class=\"ExternalClassCE0CA2BC16B346BBBFF2CE3DA40C38A4\"><p>\u200B\
     O ambiente externo tornou-se mais adverso em fun\xE7\xE3o do prolongamento dos\
     \ conflitos armados no Oriente M\xE9dio, com impactos altistas sobre o pre\xE7\
@@ -126,7 +126,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-03T16:52:06.287685'
+  date: '2026-12-03T19:39:07.393969'
   description: "<div id=\"atacompleta\"><div id=\"ataconteudo\"><h3 class=\"secao\"\
     >A) Atualiza\xE7\xE3o da conjuntura econ\xF4mica e do cen\xE1rio do Copom<sup>1</sup></h3><p\
     \ class=\"paragrafo\">1. O ambiente externo tornou-se mais adverso em fun\xE7\xE3\
@@ -398,17 +398,28 @@
 - author: Brazil Journal - Latest news
   categories: &id001
   - Economia
-  date: '2026-12-03T14:19:00+00:00'
-  description: "Sob a justificativa de facilitar nomea\xE7\xF5es, o Congresso amea\xE7\
-    a desmontar uma das principais salvaguardas criadas para proteger as ag\xEAncias\
-    \ reguladoras da interfer\xEAncia pol\xEDtico-partid\xE1ria. A iniciativa, cuja\
-    \ vota\xE7\xE3o foi acelerada pelo presidente do Senado, Davi Alcolumbre, \xE9\
-    \ preocupante porque atinge as institui\xE7\xF5es que deveriam estar protegidas\
-    \ dos interesses dos governos de turno."
+  date: '2026-12-03T18:13:00+00:00'
+  description: "Dois ex-executivos da H.I.G. Capital \u2013 Rodrigo Feitosa e Felipe\
+    \ Franco \u2013 deixaram a gestora global e criaram a Meros Capital.&nbsp; Al\xE9\
+    m de private equity focado em pequenas e m\xE9dias empresas, os s\xF3cios v\xE3\
+    o se dedicar a <em>special situations</em> e t\xEAm olhado oportunidades de atuar\
+    \ como gestores para credores em situa\xE7\xF5es de reestrutura\xE7\xE3o."
   image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
-  path: https://braziljournal.com/manifesto-agencias-reguladoras-nao-sao-cabides-de-emprego-politico
-  title: "MANIFESTO. Ag\xEAncias reguladoras n\xE3o s\xE3o cabides de emprego pol\xED\
-    tico"
+  path: https://braziljournal.com/meros-capital-compra-a-glassec-lider-em-vidros-arquitetonicos-de-alto-padrao
+  title: "Meros Capital compra a Glassec, l\xEDder em vidros arquitet\xF4nicos de\
+    \ alto padr\xE3o"
+- author: Brazil Journal - Latest news
+  categories: *id001
+  date: '2026-12-03T17:55:00+00:00'
+  description: "Em um alerta conjunto e in\xE9dito, um grupo de Big Techs \u2013 incluindo\
+    \ Apple, Google, Microsoft, Amazon, OpenAI, Anthropic, Cloudflare e Oracle \u2013\
+    \ defendeu hoje a ado\xE7\xE3o imediata de padr\xF5es mais avan\xE7ados de criptografia.\
+    \ O comunicado \xE9 um sinal eloquente de que os avan\xE7os recentes da AI podem\
+    \ colocar em risco a seguran\xE7a de sites, aplicativos e plataformas da internet."
+  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
+  path: https://braziljournal.com/mundo-tem-que-migrar-para-criptografia-pos-quantica-dizem-as-big-techs
+  title: "Mundo tem que migrar para criptografia p\xF3s-qu\xE2ntica, dizem as Big\
+    \ Techs"
 - author: AQR
   categories:
   - Quant
@@ -424,6 +435,13 @@
   categories: &id002
   - CFA
   date: '2026-12-03T12:00:00+00:00'
+  description: ''
+  image: null
+  path: https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/machine-learning-in-credit
+  title: 'Machine Learning in Credit: What Equity Models Miss'
+- author: CFA Institute Research and Policy Center
+  categories: *id002
+  date: '2026-12-03T12:00:00+00:00'
   description: "This report examines how India\u2019s affluent next-generation investors\
     \ choose their investments, use digital tools, and seek investment advice. It\
     \ also offers practical guidance for wealth managers and recommendations for regulators\
@@ -431,27 +449,22 @@
   image: null
   path: https://rpc.cfainstitute.org/research/reports/2026/indias-next-gen-investors
   title: "India\u2019s Next-Gen Investors: Why, Where, and How They Invest"
-- author: Brazil Journal - Latest news
-  categories: *id001
-  date: '2026-12-03T09:50:00+00:00'
-  description: "Dona da maior refinaria da \xC1frica, a Dangote Petroleum levantou\
-    \ US$ 2,05 bilh\xF5es em seu IPO nesta semana na Bolsa da Nig\xE9ria, um valor\
-    \ sem precedentes na hist\xF3ria do continente. A companhia controlada por Aliko\
-    \ Dangote, o homem mais rico da \xC1frica, que mant\xE9m mais de 80% do capital,\
-    \ chamou a oferta de a\xE7\xF5es de \u201CIPO do povo\u201D devido a um formato\
-    \ que buscava incentivar a participa\xE7\xE3o de pequenos investidores."
-  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
-  path: https://braziljournal.com/na-nigeria-o-ipo-do-povo-do-setor-de-petroleo
-  title: "Na Nig\xE9ria, o \u201CIPO do povo\u201D do setor de petr\xF3leo"
-- author: CFA Institute Research and Policy Center
-  categories: *id002
-  date: '2026-12-02T12:00:00+00:00'
-  description: An agentic AI architecture reimagines strategic asset allocation, using
-    44 specialized agents to develop capital market assumptions, compare portfolio
-    methods, deliberate on results, and learn from realized outcomes under IPS governance.
-  image: null
-  path: https://rpc.cfainstitute.org/research/in-practice-briefs/2026/in-practice-brief-self-driving-portfolio
-  title: 'In Practice Brief: The Self-Driving Portfolio'
+- author: Money Talks from The Economist
+  categories:
+  - Podcasts
+  date: '2026-12-03T00:00:00+00:00'
+  description: "Economists love auctions. But they pay too little attention to the\
+    \ role played by the person wielding the gavel. So how much difference does a\
+    \ good auctioneer make?Guests and hosts:Adrian Meyer, auctioneer at Christie\u2019\
+    s Lydia Fenet, auctioneerGillian Ku of London Business SchoolJon Fasman, senior\
+    \ culture correspondent at The Economist Alice Fulwood, co-host of \u201CMoney\
+    \ Talks\u201DTopics covered:AuctioneeringChristie\u2019sCharity auctionsTranscripts\
+    \ of our podcasts are available via economist.com/podcasts.Listen to what matters\
+    \ most, from global politics and business to science and technology\u2014subscribe\
+    \ to The Economist."
+  image: https://i.scdn.co/image/ab6765630000ba8a478e0b144df9b84380c19823
+  path: https://open.spotify.com/episode/6JcnIOsxmyaSfBmMxO4kff
+  title: The art of the auctioneer
 - author: Market Makers
   categories: &id003
   - Podcasts
@@ -599,22 +612,6 @@
   image: https://i.scdn.co/image/ab6765630000ba8a54b46478969078f1a3d72e72
   path: https://open.spotify.com/episode/4xu1j2z6OmqWkTKEhGiaYC
   title: Being Happy For Other People's Success
-- author: Money Talks from The Economist
-  categories:
-  - Podcasts
-  date: '2026-11-26T00:00:00+00:00'
-  description: "Jensen Huang may be back but the job will be very different. America\
-    \ has cracked down on chip exports that could be used by firms in China. It follows\
-    \ news that Mr Huang had an affair with an alleged Chinese agent. So how big is\
-    \ the China issue Mr Huang has created for Nvidia?Guests and hosts:Shailesh Chitnis,\
-    \ The Economist\u2019s global business writerEthan Wu, co-host of \u201CMoney\
-    \ Talks\u201DAlice Fulwood, co-host of \u201CMoney Talks\u201DTopics covered:NvidiaJensen\
-    \ HuangChip exportsTranscripts of our podcasts are available via economist.com/podcasts.Listen\
-    \ to what matters most, from global politics and business to science and technology\u2014\
-    subscribe to The Economist."
-  image: https://i.scdn.co/image/ab6765630000ba8a26eeccf234e1b016eb0cefff
-  path: https://open.spotify.com/episode/7tO7V8ZYRnzgWtQUeH3GGg
-  title: "Jensen Huang\u2019s China problem"
 - author: 'The Allocation: Private Markets for the Total Portfolio'
   categories:
   - Podcasts
