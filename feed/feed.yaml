@@ -2,7 +2,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-04T19:37:59.699283'
+  date: '2026-12-04T21:34:20.245839'
   description: "O Relat\xF3rio Focus resume as estat\xEDsticas calculadas considerando\
     \ as expectativas de mercado coletadas at\xE9 a sexta-feira anterior \xE0 sua\
     \ divulga\xE7\xE3o. Ele \xE9 divulgado toda segunda-feira. O relat\xF3rio traz\
@@ -16,7 +16,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-04T19:37:59.699279'
+  date: '2026-12-04T21:34:20.245834'
   description: "O Relat\xF3rio de Pol\xEDtica Monet\xE1ria (RPM) apresenta as diretrizes\
     \ das pol\xEDticas adotadas pelo Copom e sua avalia\xE7\xE3o da evolu\xE7\xE3\
     o recente e das perspectivas da economia, especialmente as proje\xE7\xF5es de\
@@ -33,7 +33,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-04T19:37:59.699274'
+  date: '2026-12-04T21:34:20.245830'
   description: "<div class=\"ExternalClassCE0CA2BC16B346BBBFF2CE3DA40C38A4\"><p>\u200B\
     O ambiente externo tornou-se mais adverso em fun\xE7\xE3o do prolongamento dos\
     \ conflitos armados no Oriente M\xE9dio, com impactos altistas sobre o pre\xE7\
@@ -126,7 +126,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-04T19:37:59.699262'
+  date: '2026-12-04T21:34:20.245818'
   description: "<div id=\"atacompleta\"><div id=\"ataconteudo\"><h3 class=\"secao\"\
     >A) Atualiza\xE7\xE3o da conjuntura econ\xF4mica e do cen\xE1rio do Copom<sup>1</sup></h3><p\
     \ class=\"paragrafo\">1. O ambiente externo tornou-se mais adverso em fun\xE7\xE3\
@@ -396,23 +396,31 @@
   path: https://www.bcb.gov.br//publicacoes/atascopom/04112026
   title: "BC - Copom Ata - 282\xAA Reuni\xE3o - 3-4 novembro, 2026"
 - author: Brazil Journal - Latest news
-  categories: &id003
-  - Economia
-  date: '2026-12-04T18:11:00+00:00'
-  description: "A indica\xE7\xE3o de Luiz Carlos Trabuco para a Fazenda reduz o risco\
-    \ de descontrole fiscal que o mercado precificou logo depois da elei\xE7\xE3o\
-    \ \u2013 mas ainda h\xE1 muito ceticismo sobre o tamanho e a efetividade do ajuste\
-    \ que o governo est\xE1 disposto a fazer, na vis\xE3o da Absolute. \u201CO mercado\
-    \ n\xE3o vai dar cr\xE9dito apenas a um nome. Vimos nos \xFAltimos dias que a\
-    \ paci\xEAncia pode acabar r\xE1pido,\u201D Christian Faricelli, o gestor de a\xE7\
-    \xF5es da Absolute, disse ao <a href=\"https://www.instagram.com/braziljournal/\"\
-    \ rel=\"\" target=\"_blank\"><strong><u>Brazil Journal</u></strong></a>. \u201C\
-    Se o Lula acertar, pode fazer um baita governo. A d\xFAvida \xE9 se vai querer.\u201D"
-  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
-  path: https://braziljournal.com/absolute-o-mercado-nao-vai-dar-credito-apenas-a-um-nome
-  title: "Absolute: \u201CO mercado n\xE3o vai dar cr\xE9dito apenas a um nome\u201D"
-- author: ArjanCodes
   categories: &id001
+  - Economia
+  date: '2026-12-04T20:01:00+00:00'
+  description: "Uma brecha regulat\xF3ria na Anvisa est\xE1 criando um mercado bilion\xE1\
+    rio paralelo e ilegal na corrida das canetas emagrecedoras.&nbsp; A regulamenta\xE7\
+    \xE3o brasileira permite que farm\xE1cias de manipula\xE7\xE3o importem princ\xED\
+    pios ativos para preparar medicamentos sob medida, conforme as exig\xEAncias da\
+    \ RDC 67/2007, que estabelece as boas pr\xE1ticas de manipula\xE7\xE3o."
+  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
+  path: https://braziljournal.com/a-brecha-na-anvisa-que-criou-um-mercado-ilegal-de-bilhoes
+  title: "A brecha na Anvisa que criou um mercado ilegal de bilh\xF5es"
+- author: Brazil Journal - Latest news
+  categories: *id001
+  date: '2026-12-04T19:44:00+00:00'
+  description: "Grandes empresas de m\xEDdia como Globo, Estad\xE3o, CNN Brasil e\
+    \ Record est\xE3o terminando o ano com cortes generalizados de pessoal que j\xE1\
+    \ somam mais de 100 jornalistas ao longo do \xFAltimo m\xEAs.&nbsp; Al\xE9m do\
+    \ enfraquecimento do mercado de m\xEDdia global \u2013 em parte gra\xE7as \xE0\
+    \ AI \u2013 os ve\xEDculos brasileiros enfrentam uma \u201Ctempestade perfeita\u201D\
+    .&nbsp;"
+  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
+  path: https://braziljournal.com/as-demissoes-na-grande-midia
+  title: "As demiss\xF5es na grande m\xEDdia"
+- author: ArjanCodes
+  categories: &id002
   - Tech
   - Code
   - Youtube
@@ -426,7 +434,7 @@
   path: https://www.youtube.com/shorts/pVHLdd3KQwo
   title: AI is making your design decisions for you
 - author: ArjanCodes
-  categories: *id001
+  categories: *id002
   date: '2026-12-04T16:00:11+00:00'
   description: "\U0001F4A1 Learn how to design great software in 7 steps: https://arjan.codes/designguide.\n\
     \nYou build an app with AI and it works great, until adding a feature breaks three\
@@ -460,7 +468,7 @@
   path: https://fetchrss.com
   title: Feed does not exists
 - author: CFA Institute Research and Policy Center
-  categories: &id002
+  categories: &id003
   - CFA
   date: '2026-12-04T12:00:00+00:00'
   description: ''
@@ -469,25 +477,12 @@
   title: Which Emerging Markets Are Truly Investable? Regulators Can Strengthen Their
     Case
 - author: CFA Institute Research and Policy Center
-  categories: *id002
+  categories: *id003
   date: '2026-12-04T12:00:00+00:00'
   description: ''
   image: null
   path: https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/if-ai-does-the-research-do-portfolio-managers-deserve-a-bonus
   title: If AI Does the Research, Do Portfolio Managers Still Deserve a Bonus?
-- author: Brazil Journal - Latest news
-  categories: *id003
-  date: '2026-12-04T09:50:00+00:00'
-  description: "A Ozav \u2013 uma startup que fornece infraestrutura para empresas\
-    \ que querem operar com ativos digitais \u2013 acaba de fechar uma rodada que\
-    \ vai lhe permitir manter o capital regulat\xF3rio exigido, ao mesmo tempo em\
-    \ que pisa no acelerador de seu crescimento. A rodada <em>seed</em>, de R$ 18\
-    \ milh\xF5es, foi liderada pelo SaaSholic, que investiu por meio <a href=\"https://braziljournal.com/saasholic-levanta-seu-3o-fundo-e-mira-os-agentic-software\"\
-    \ rel=\"\" target=\"_blank\"><strong><u>de seu rec\xE9m-captado fundo III</u></strong></a>\
-    \ e teve a participa\xE7\xE3o da aceleradora Antler e de investidores-anjo."
-  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
-  path: https://braziljournal.com/ele-estrangulava-as-financas-de-terroristas-agora-empreende-na-ozav
-  title: "Ele estrangulava as finan\xE7as de terroristas. Agora empreende na Ozav"
 - author: The Psychology of Money with Morgan Housel
   categories:
   - Podcasts
