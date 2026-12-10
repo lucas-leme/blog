@@ -2,7 +2,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-10T07:41:20.195878'
+  date: '2026-12-10T14:42:11.135702'
   description: "O Relat\xF3rio Focus resume as estat\xEDsticas calculadas considerando\
     \ as expectativas de mercado coletadas at\xE9 a sexta-feira anterior \xE0 sua\
     \ divulga\xE7\xE3o. Ele \xE9 divulgado toda segunda-feira. O relat\xF3rio traz\
@@ -16,7 +16,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-10T07:41:20.195874'
+  date: '2026-12-10T14:42:11.135698'
   description: "O Relat\xF3rio de Pol\xEDtica Monet\xE1ria (RPM) apresenta as diretrizes\
     \ das pol\xEDticas adotadas pelo Copom e sua avalia\xE7\xE3o da evolu\xE7\xE3\
     o recente e das perspectivas da economia, especialmente as proje\xE7\xF5es de\
@@ -33,7 +33,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-10T07:41:20.195870'
+  date: '2026-12-10T14:42:11.135693'
   description: "<div class=\"ExternalClass1ECE00D8BEE641DC94AA66C88685797F\"><p>\u200B\
     O ambiente externo mantem-se adverso, em fun\xE7\xE3o do prolongamento dos conflitos\
     \ armados no Oriente M\xE9dio, com impactos altistas sobre o pre\xE7o do petr\xF3\
@@ -125,7 +125,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-10T07:41:20.195859'
+  date: '2026-12-10T14:42:11.135682'
   description: "<div id=\"atacompleta\"><div id=\"ataconteudo\"><h3 class=\"secao\"\
     >A) Atualiza\xE7\xE3o da conjuntura econ\xF4mica e do cen\xE1rio do Copom<sup>1</sup></h3><p\
     \ class=\"paragrafo\">1. O ambiente externo tornou-se mais adverso em fun\xE7\xE3\
@@ -394,6 +394,25 @@
   image: https://classic.exame.com/wp-content/uploads/2022/02/copom-divulgacao.jpg?quality=70&strip=info&w=700
   path: https://www.bcb.gov.br//publicacoes/atascopom/04112026
   title: "BC - Copom Ata - 282\xAA Reuni\xE3o - 3-4 novembro, 2026"
+- author: CFA Institute Research and Policy Center
+  categories: &id001
+  - CFA
+  date: '2026-12-10T12:00:00+00:00'
+  description: "Daily hedge fund return data uncovers more factors, lower alpha, and\
+    \ greater time-varying exposures than monthly data suggests \u2014 revealing that\
+    \ investors gain far better insights and improved portfolio decisions with higher-frequency\
+    \ information."
+  image: null
+  path: https://rpc.cfainstitute.org/research/in-practice-briefs/2026/in-practice-brief-reassessment-hedge-fund-returns
+  title: 'In Practice Brief: A Reassessment of Hedge Fund Returns Using Daily Return
+    Data'
+- author: CFA Institute Research and Policy Center
+  categories: *id001
+  date: '2026-12-10T12:00:00+00:00'
+  description: ''
+  image: null
+  path: https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/ai-a-bubble-five-investment-risks-to-watch-in-2027
+  title: AI a Bubble? Five Investment Risks to Watch in 2027
 - author: AQR
   categories:
   - Quant
@@ -406,7 +425,7 @@
   path: https://fetchrss.com
   title: Feed does not exists
 - author: Brazil Journal - Latest news
-  categories: &id001
+  categories: &id002
   - Economia
   date: '2026-12-09T19:59:00+00:00'
   description: "Uma das propostas do plano fiscal do Governo Lula \u2013&nbsp; a cobran\xE7\
@@ -419,7 +438,7 @@
   path: https://braziljournal.com/taxacao-de-incentivados-assusta-o-setor-de-infraestrutura
   title: "Taxa\xE7\xE3o de incentivados assusta o setor de infraestrutura"
 - author: Brazil Journal - Latest news
-  categories: *id001
+  categories: *id002
   date: '2026-12-09T19:54:00+00:00'
   description: "A a\xE7\xE3o do Nubank sobe mais de 6% hoje depois que o banco de\
     \ David V\xE9lez disse que sua meta \xE9 atingir um ROE de mais de 40% at\xE9\
@@ -438,7 +457,7 @@
   path: https://www.youtube.com/shorts/E-LHnS-93Do
   title: 10Gbps!
 - author: ArjanCodes
-  categories: &id002
+  categories: &id003
   - Tech
   - Code
   - Youtube
@@ -451,62 +470,8 @@
   image: https://i2.ytimg.com/vi/Um7J5iJpojQ/hqdefault.jpg
   path: https://www.youtube.com/shorts/Um7J5iJpojQ
   title: Give your AI agents architectural boundaries
-- author: CFA Institute Research and Policy Center
-  categories: &id003
-  - CFA
-  date: '2026-12-09T12:00:00+00:00'
-  description: ''
-  image: null
-  path: https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/ai-explainability-what-investment-professionals-need-to-know
-  title: 'AI Explainability: What Investment Professionals Need to Know'
-- author: Market Makers
-  categories: &id005
-  - Podcasts
-  date: '2026-12-09T00:00:00+00:00'
-  description: "Voc\xEA realmente tem controle sobre as suas decis\xF5es financeiras\
-    \ ou existem mecanismos que influenciam suas escolhas sem que voc\xEA perceba?Por\
-    \ que at\xE9 economistas e pessoas com alto conhecimento financeiro acabam endividados?\
-    \ A educa\xE7\xE3o financeira \xE9 suficiente para resolver esse problema? At\xE9\
-    \ que ponto os bancos, as empresas e as plataformas digitais moldam o nosso comportamento?Neste\
-    \ epis\xF3dio do Market Makers, Thiago Salom\xE3o e Leopoldo Rosa recebem Carlos\
-    \ Mauro, fil\xF3sofo e especialista em ci\xEAncias comportamentais, e Diogo Coutinho,\
-    \ professor de Direito Econ\xF4mico da USP, para uma conversa que desafia algumas\
-    \ das principais cren\xE7as sobre dinheiro, liberdade econ\xF4mica e capitalismo.Os\
-    \ convidados discutem os incentivos das institui\xE7\xF5es financeiras, os limites\
-    \ da educa\xE7\xE3o financeira, as consequ\xEAncias do endividamento, a ind\xFA\
-    stria das bets e o verdadeiro papel da regula\xE7\xE3o na economia.Neste epis\xF3\
-    dio, voc\xEA vai entender:- Por que pessoas inteligentes tamb\xE9m tomam decis\xF5\
-    es financeiras ruins;- Como os bancos e as empresas influenciam o comportamento\
-    \ dos consumidores;- Os limites da educa\xE7\xE3o financeira;- Como os sistemas\
-    \ de incentivos moldam nossas decis\xF5es;- O papel do Estado no funcionamento\
-    \ do capitalismo;- Os conflitos entre liberdade individual e interesse coletivo;-\
-    \ A rela\xE7\xE3o entre \xE9tica, economia e livre mercado;- Os desafios da regula\xE7\
-    \xE3o das apostas e das plataformas digitais.Afinal, at\xE9 que ponto nossas escolhas\
-    \ s\xE3o realmente nossas?Deixe sua opini\xE3o nos coment\xE1rios: voc\xEA acredita\
-    \ que o indiv\xEDduo \xE9 totalmente respons\xE1vel por suas decis\xF5es financeiras\
-    \ ou que as empresas tamb\xE9m deveriam ser responsabilizadas pelos incentivos\
-    \ que criam?\U0001F4DA ESTANTE VIRTUALEncontre livros novos e usados e amplie\
-    \ seu conhecimento sobre investimentos. Utilize o cupom MARKETMAKERS para ganhar\
-    \ 5% de desconto: https://www.estantevirtual.com.br/?utm_source=MarketingMaker&amp;utm_medium=Podcast&amp;utm_campaign=MarketingMaker\U0001F4CC\
-    \ Inscreva-se no canal e ative as notifica\xE7\xF5es para n\xE3o perder nenhum\
-    \ epis\xF3dio!\U0001F4E2Apoie o Market Makers e ajude a fortalecer o mercado de\
-    \ capitais no Brasil! Clique no link e torne-se membro do nosso canal por apenas\
-    \ R$11,99 por m\xEAs: https://www.youtube.com/channel/UCwZwvDC6f0WhcVTG-3aBUTQ/join\U0001F4E9\
-    Entre para nossa newsletter gratuita: https://lp.mmakers.com.br/newsletter_gratuita?xpromo=MI-COMP-YT-DESCRICAO-MM-X\U0001F4E2\
-    \ Anuncie sua marca no Market Makers: comercial@mmakers.com.br\U0001F4DABiblioteca\
-    \ Market Makers: https://lp.mmakers.com.br/biblioteca/?xpromo=MI-COMP-YT-DESCRICAO-MM-X-\
-    \ - - - - - - - -O QUE EST\xC1 POR TR\xC1S DO ENDIVIDAMENTO DOS BRASILEIROS? |\
-    \ Market Makers #443Apresentadores: Thiago Salom\xE3o (Apresentador do Market\
-    \ Makers) e Leopoldo Rosa (co-host do Market Makers)Convidados: Carlos Mauro,\
-    \ fil\xF3sofo e especialista em ci\xEAncias comportamentais, e Diogo Coutinho,\
-    \ professor de Direito Econ\xF4mico da USPEdi\xE7\xE3o: Pedro Pereira e Felipe\
-    \ AugustoCapta\xE7\xE3o: Renan Moncoski#ECONOMIACOMPORTAMENTAL #EDUCA\xC7\xC3\
-    OFINANCEIRA #INVESTIMENTOS #MERCADOFINANCEIRO #MARKETMAKERS #THIAGOSALOM\xC3O"
-  image: https://i.scdn.co/image/ab6765630000ba8a801ea58a3b1036a636f0280c
-  path: https://open.spotify.com/episode/4IWMx44evh83LKKyQuw4jk
-  title: "#443 | O QUE EST\xC1 POR TR\xC1S DO ENDIVIDAMENTO DOS BRASILEIROS?"
 - author: ArjanCodes
-  categories: *id002
+  categories: *id003
   date: '2026-12-08T16:00:16+00:00'
   description: 'A real battery has thousands of properties. Your app needs a few.
     Abstraction is deciding which ones.
@@ -516,13 +481,6 @@
   image: https://i2.ytimg.com/vi/-rVR9mTsD8M/hqdefault.jpg
   path: https://www.youtube.com/shorts/-rVR9mTsD8M
   title: Abstraction means throwing information away
-- author: CFA Institute Research and Policy Center
-  categories: *id003
-  date: '2026-12-08T12:00:00+00:00'
-  description: ''
-  image: null
-  path: https://rpc.cfainstitute.org/blogs/market-integrity-insights/2026/uk-crypto-regulation-begins
-  title: 'UK Crypto Regulation Begins: A Milestone, with Important Work Ahead'
 - author: The Overshoot
   categories: &id006
   - Macro
@@ -560,7 +518,8 @@
   path: https://open.spotify.com/episode/2nM5HzB07l2HFiYn27N3AH
   title: Goodbye Warren Buffett, and Why Housing is So Hard to Fix
 - author: Market Makers
-  categories: *id005
+  categories: &id005
+  - Podcasts
   date: '2026-12-03T00:00:00+00:00'
   description: "Ser\xE1 que deixar todo o seu dinheiro no CDI \xE9 realmente a melhor\
     \ estrat\xE9gia de investimento? E por que tantos investidores est\xE3o perdendo\
@@ -620,6 +579,39 @@
   image: https://i.scdn.co/image/ab6765630000ba8a478e0b144df9b84380c19823
   path: https://open.spotify.com/episode/6JcnIOsxmyaSfBmMxO4kff
   title: The art of the auctioneer
+- author: Market Makers
+  categories: *id005
+  date: '2026-12-02T00:00:00+00:00'
+  description: "APRENDA O COPILOT PARA O TRABALHO: https://store.mmakers.com.br/copilot-para-o-trabalho-cpt01-anual-b?xpromo=MI-CPT01-YT-QRCODE-X-20261001-QRCODECOPILOT-MM-XEstamos\
+    \ vivendo a maior revolu\xE7\xE3o tecnol\xF3gica da hist\xF3ria ou uma das maiores\
+    \ bolhas financeiras de todos os tempos?O IPO da Anthropic, a crise de comando\
+    \ da NVIDIA e os investimentos bilion\xE1rios das gigantes de tecnologia levantam\
+    \ uma pergunta que todo investidor deveria fazer: quem vai pagar a conta da intelig\xEA\
+    ncia artificial?Neste epis\xF3dio do Market Makers, Leopoldo Rosa recebe Leonardo\
+    \ Dawadji, especialista na aplica\xE7\xE3o de intelig\xEAncia artificial ao mercado\
+    \ financeiro, para analisar os bastidores econ\xF4micos dessa revolu\xE7\xE3o.Conversamos\
+    \ sobre:- A exist\xEAncia de uma poss\xEDvel bolha de intelig\xEAncia artificial;-\
+    \ O IPO da Anthropic e o futuro do Claude;- O caso NVIDIA e os riscos envolvendo\
+    \ Jensen Huang;- A rela\xE7\xE3o financeira entre as gigantes da tecnologia;-\
+    \ Os investimentos em chips, data centers e infraestrutura;- A competi\xE7\xE3\
+    o entre Anthropic, OpenAI, Google e Microsoft;- A evolu\xE7\xE3o dos agentes de\
+    \ intelig\xEAncia artificial;- Os poss\xEDveis vencedores e perdedores dessa transforma\xE7\
+    \xE3o;- Os riscos e oportunidades para os investidores.A intelig\xEAncia artificial\
+    \ pode transformar completamente a economia mundial. Mas isso significa que investir\
+    \ nas empresas de IA aos pre\xE7os atuais \xE9 necessariamente um bom neg\xF3\
+    cio?E voc\xEA, acredita que estamos vivendo uma bolha ou apenas o come\xE7o de\
+    \ uma revolu\xE7\xE3o? Deixe sua opini\xE3o nos coment\xE1rios.\U0001F4E2Apoie\
+    \ o Market Makers e ajude a fortalecer o mercado de capitais no Brasil! Clique\
+    \ no link e torne-se membro do nosso canal por apenas R$11,99 por m\xEAs: https://www.youtube.com/channel/UCwZwvDC6f0WhcVTG-3aBUTQ/join\U0001F4E9\
+    Entre para nossa newsletter gratuita: https://lp.mmakers.com.br/newsletter_gratuita?xpromo=MI-COMP-YT-DESCRICAO-MM-X\U0001F4E2\
+    \ Anuncie sua marca no Market Makers: comercial@mmakers.com.br- - - - - - - -\
+    \ -NVIDIA, ANTHROPIC E A VERDADE SOBRE A BOLHA DA IA | Market Makers #441Apresentador:\
+    \ Thiago Salom\xE3o (apresentador do Market Makers) e Leopoldo Rosa (COO do Market\
+    \ Makers)Convidado: Leonardo DawadjiCapta\xE7\xE3o: Renan Moncoski#InteligenciaArtificial\
+    \ #NVIDIA #MarketMakers"
+  image: https://i.scdn.co/image/ab6765630000ba8aa6f8f55cb6e39f51a37bf28f
+  path: https://open.spotify.com/episode/2e1T8kRd9ohJRpTaPsVJC6
+  title: '#441 | NVIDIA, ANTHROPIC E A VERDADE SOBRE A BOLHA DA IA'
 - author: 'The Allocation: Private Markets for the Total Portfolio'
   categories:
   - Podcasts
