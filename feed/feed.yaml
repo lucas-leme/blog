@@ -2,7 +2,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-11T15:32:21.842049'
+  date: '2026-12-12T03:58:45.693045'
   description: "O Relat\xF3rio Focus resume as estat\xEDsticas calculadas considerando\
     \ as expectativas de mercado coletadas at\xE9 a sexta-feira anterior \xE0 sua\
     \ divulga\xE7\xE3o. Ele \xE9 divulgado toda segunda-feira. O relat\xF3rio traz\
@@ -16,7 +16,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-11T15:32:21.842046'
+  date: '2026-12-12T03:58:45.693041'
   description: "O Relat\xF3rio de Pol\xEDtica Monet\xE1ria (RPM) apresenta as diretrizes\
     \ das pol\xEDticas adotadas pelo Copom e sua avalia\xE7\xE3o da evolu\xE7\xE3\
     o recente e das perspectivas da economia, especialmente as proje\xE7\xF5es de\
@@ -33,7 +33,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-11T15:32:21.842041'
+  date: '2026-12-12T03:58:45.693037'
   description: "<div class=\"ExternalClass1ECE00D8BEE641DC94AA66C88685797F\"><p>\u200B\
     O ambiente externo mantem-se adverso, em fun\xE7\xE3o do prolongamento dos conflitos\
     \ armados no Oriente M\xE9dio, com impactos altistas sobre o pre\xE7o do petr\xF3\
@@ -125,7 +125,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-11T15:32:21.842031'
+  date: '2026-12-12T03:58:45.693027'
   description: "<div id=\"atacompleta\"><div id=\"ataconteudo\"><h3 class=\"secao\"\
     >A) Atualiza\xE7\xE3o da conjuntura econ\xF4mica e do cen\xE1rio do Copom<sup>1</sup></h3><p\
     \ class=\"paragrafo\">1. O ambiente externo tornou-se mais adverso em fun\xE7\xE3\
@@ -394,8 +394,71 @@
   image: https://classic.exame.com/wp-content/uploads/2022/02/copom-divulgacao.jpg?quality=70&strip=info&w=700
   path: https://www.bcb.gov.br//publicacoes/atascopom/04112026
   title: "BC - Copom Ata - 282\xAA Reuni\xE3o - 3-4 novembro, 2026"
-- author: CFA Institute Research and Policy Center
+- author: Brazil Journal - Latest news
+  categories: &id001
+  - Economia
+  date: '2026-12-11T18:59:00+00:00'
+  description: "Muitos assuntos que eram tabu nas conversas de fam\xEDlia no passado\
+    \ foram ficando mais naturais. A exce\xE7\xE3o \xE9 dinheiro. \xC9 mais f\xE1\
+    cil falar sobre de onde vem os beb\xEAs do que sobre as finan\xE7as da casa, me\
+    \ disse Ana Leoni, uma especialista em educa\xE7\xE3o e comportamento financeiro.&nbsp;"
+  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
+  path: https://braziljournal.com/precisamos-falar-sobre-dinheiro
+  title: Precisamos falar sobre dinheiro
+- author: Brazil Journal - Latest news
+  categories: *id001
+  date: '2026-12-11T18:21:00+00:00'
+  description: "Com a produ\xE7\xE3o de g\xE1s da Argentina bombando devido aos pesados\
+    \ investimentos na explora\xE7\xE3o de Vaca Muerta, um dos maiores grupos do setor\
+    \ no pa\xEDs tem aproveitado para ampliar suas opera\xE7\xF5es\u2026 no Brasil.&nbsp;\
+    \ A Pan American Energy (PAE), controlada pelo grupo Bridas \u2013 uma JV 50/50\
+    \ entre a fam\xEDlia Bulgheroni e a chinesa CNOOC \u2013 e pela brit\xE2nica BP,\
+    \ j\xE1 fechou seus primeiros contratos de venda de seu g\xE1s por aqui, e o plano\
+    \ \xE9 continuar crescendo."
+  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
+  path: https://braziljournal.com/pan-american-energy-traz-gas-de-vaca-muerta-uma-opcao-a-bolivia
+  title: "Pan American Energy traz g\xE1s de Vaca Muerta \u2013 uma op\xE7\xE3o \xE0\
+    \ Bol\xEDvia"
+- author: ArjanCodes
   categories: &id002
+  - Tech
+  - Code
+  - Youtube
+  date: '2026-12-11T17:00:33+00:00'
+  description: 'I barely write code by hand anymore, so should programming languages
+    be designed for AI agents instead of humans? I think a few features would make
+    Python a lot better at it.
+
+
+    Full video: https://youtu.be/3xVXpgFz02I'
+  image: https://i1.ytimg.com/vi/hJrW7BiJp8E/hqdefault.jpg
+  path: https://www.youtube.com/shorts/hJrW7BiJp8E
+  title: Should Python be redesigned for AI agents?
+- author: ArjanCodes
+  categories: *id002
+  date: '2026-12-11T16:00:13+00:00'
+  description: "\U0001F4EC The Friday Loop (free weekly newsletter): https://thefridayloop.com.\n\
+    \nPython was designed to make programming easier for humans. But if AI agents\
+    \ now write most of the code, should programming languages be redesigned for them\
+    \ instead? Do we need new syntax, a new language, or is natural language simply\
+    \ the new programming language?\n\nIn this video, I explore why prompts aren't\
+    \ the new source code, and what agent-friendly Python could look like: intent\
+    \ and constraints in the code, explicit side effects, architectural constraints\
+    \ and built-in contracts. More importantly, we'll look at what programming languages\
+    \ might optimize for when code is cheap to generate: code that can be reliably\
+    \ understood, changed and verified.\n\n\U0001F4D6 LLVM Language Reference: https://llvm.org/docs/LangRef.html.\n\
+    \n\U0001F4D6 Design by contract: https://en.wikipedia.org/wiki/Design_by_contract.\n\
+    \n\U0001F4AC Join my Discord server: https://discord.arjan.codes.\n\n\u2328\uFE0F\
+    \ Keyboard I\u2019m using: https://amzn.to/49YM97v.\n\n\U0001F516 Chapters:\n\
+    0:00 Intro\n1:05 Python, the new assembly language?\n3:45 Why prompts aren't the\
+    \ new source code\n6:58 What agent-friendly Python could look like\n10:57 What\
+    \ should languages optimize for?\n13:14 Will we even need Python?\n\n#arjancodes\
+    \ #softwaredesign #python"
+  image: https://i4.ytimg.com/vi/3xVXpgFz02I/hqdefault.jpg
+  path: https://www.youtube.com/watch?v=3xVXpgFz02I
+  title: What If Python Was Designed for AI Agents?
+- author: CFA Institute Research and Policy Center
+  categories: &id003
   - CFA
   date: '2026-12-11T12:00:00+00:00'
   description: ''
@@ -403,21 +466,6 @@
   path: https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/does-private-capital-drive-economic-growth-in-africa
   title: Does Private Capital Drive Economic Growth in Africa? What Investors Need
     to Know
-- author: Brazil Journal - Latest news
-  categories: &id001
-  - Economia
-  date: '2026-12-11T09:50:00+00:00'
-  description: "O IRB (Re) e a Associa\xE7\xE3o de Prote\xE7\xE3o Veicular (APVS Brasil)\
-    \ \u2013 a principal entidade mutualista do Pa\xEDs \u2013 firmaram uma parceria\
-    \ para a venda de seguros de vida para a popula\xE7\xE3o que hoje s\xF3 tem prote\xE7\
-    \xE3o contratada para o \u201Ccasco\u201D de seus ve\xEDculos.&nbsp; A APVS oferece\
-    \ prote\xE7\xE3o patrimonial veicular a quem n\xE3o \xE9 atendido pelas seguradoras.\
-    \ No modelo \u2013 chamado \u201Cmutualismo\u201D e comum nos Estados Unidos e\
-    \ na Europa \u2013 milhares de pessoas, juntas, pagam uma taxa e rateiam o preju\xED\
-    zo dos ve\xEDculos em casos de acidentes, roubos, furtos e avarias.&nbsp;&nbsp;"
-  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
-  path: https://braziljournal.com/irb-oferecera-seguro-de-vida-para-clientes-do-mutualismo
-  title: "IRB oferecer\xE1 seguro de vida para clientes do mutualismo"
 - author: AQR
   categories:
   - Quant
@@ -443,37 +491,8 @@
   image: https://i.scdn.co/image/ab6765630000ba8a54b46478969078f1a3d72e72
   path: https://open.spotify.com/episode/6LKjXQ6reYNI5tYFhe9C3P
   title: The Warren Buffett Episode
-- author: Brazil Journal - Latest news
-  categories: *id001
-  date: '2026-12-10T17:34:00+00:00'
-  description: "Nove anos ap\xF3s concluir sua \xFAnica obra no Brasil, sem exercer\
-    \ atividade empresarial no pa\xEDs nesse intervalo, a POSCO planeja e decide pedir\
-    \ a pr\xF3pria fal\xEAncia, deixando credores sem receber. Quando a Justi\xE7\
-    a examina a responsabilidade de suas controladoras, a empresa se declara v\xED\
-    tima da inseguran\xE7a jur\xEDdica brasileira. Em sua peti\xE7\xE3o de autofal\xEA\
-    ncia, a POSCO declarou ter apenas R$ 109,80 em suas contas banc\xE1rias no Brasil.\
-    \ A mesma construtora executou a obra da Companhia Sider\xFArgica do Pec\xE9m,\
-    \ cujo contrato ultrapassou cinco bilh\xF5es de d\xF3lares (cerca de trinta bilh\xF5\
-    es de reais). O contraste exige explica\xE7\xF5es."
-  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
-  path: https://braziljournal.com/opiniao-posco-gigante-no-tamanho-no-estratagema-juridico-e-no-bullying
-  title: "OPINI\xC3O. POSCO: gigante no tamanho, no estratagema jur\xEDdico e no bullying"
-- author: ArjanCodes
-  categories: &id003
-  - Tech
-  - Code
-  - Youtube
-  date: '2026-12-10T16:00:04+00:00'
-  description: 'Five questions, one for each design concept, to ask before you let
-    AI generate hundreds of lines of code.
-
-
-    Full video: https://youtu.be/RwSXwlyuIpI'
-  image: https://i3.ytimg.com/vi/RWbWcSGIma8/hqdefault.jpg
-  path: https://www.youtube.com/shorts/RWbWcSGIma8
-  title: 5 questions to ask before AI writes your code
 - author: CFA Institute Research and Policy Center
-  categories: *id002
+  categories: *id003
   date: '2026-12-10T12:00:00+00:00'
   description: "Daily hedge fund return data uncovers more factors, lower alpha, and\
     \ greater time-varying exposures than monthly data suggests \u2014 revealing that\
@@ -556,17 +575,6 @@
   image: https://i2.ytimg.com/vi/E-LHnS-93Do/hqdefault.jpg
   path: https://www.youtube.com/shorts/E-LHnS-93Do
   title: 10Gbps!
-- author: ArjanCodes
-  categories: *id003
-  date: '2026-12-09T16:00:37+00:00'
-  description: 'You don''t need microservices to separate concerns. A few well-organized
-    Python modules can be enough, as long as your AI agent knows where things belong.
-
-
-    Full video: https://youtu.be/RwSXwlyuIpI'
-  image: https://i2.ytimg.com/vi/Um7J5iJpojQ/hqdefault.jpg
-  path: https://www.youtube.com/shorts/Um7J5iJpojQ
-  title: Give your AI agents architectural boundaries
 - author: Market Makers
   categories: *id004
   date: '2026-12-09T00:00:00+00:00'
