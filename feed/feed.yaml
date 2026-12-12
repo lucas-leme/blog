@@ -2,7 +2,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-12T03:58:45.693045'
+  date: '2026-12-12T06:41:13.798444'
   description: "O Relat\xF3rio Focus resume as estat\xEDsticas calculadas considerando\
     \ as expectativas de mercado coletadas at\xE9 a sexta-feira anterior \xE0 sua\
     \ divulga\xE7\xE3o. Ele \xE9 divulgado toda segunda-feira. O relat\xF3rio traz\
@@ -16,7 +16,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-12T03:58:45.693041'
+  date: '2026-12-12T06:41:13.798441'
   description: "O Relat\xF3rio de Pol\xEDtica Monet\xE1ria (RPM) apresenta as diretrizes\
     \ das pol\xEDticas adotadas pelo Copom e sua avalia\xE7\xE3o da evolu\xE7\xE3\
     o recente e das perspectivas da economia, especialmente as proje\xE7\xF5es de\
@@ -33,7 +33,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-12T03:58:45.693037'
+  date: '2026-12-12T06:41:13.798436'
   description: "<div class=\"ExternalClass1ECE00D8BEE641DC94AA66C88685797F\"><p>\u200B\
     O ambiente externo mantem-se adverso, em fun\xE7\xE3o do prolongamento dos conflitos\
     \ armados no Oriente M\xE9dio, com impactos altistas sobre o pre\xE7o do petr\xF3\
@@ -125,7 +125,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-12T03:58:45.693027'
+  date: '2026-12-12T06:41:13.798427'
   description: "<div id=\"atacompleta\"><div id=\"ataconteudo\"><h3 class=\"secao\"\
     >A) Atualiza\xE7\xE3o da conjuntura econ\xF4mica e do cen\xE1rio do Copom<sup>1</sup></h3><p\
     \ class=\"paragrafo\">1. O ambiente externo tornou-se mais adverso em fun\xE7\xE3\
@@ -394,6 +394,17 @@
   image: https://classic.exame.com/wp-content/uploads/2022/02/copom-divulgacao.jpg?quality=70&strip=info&w=700
   path: https://www.bcb.gov.br//publicacoes/atascopom/04112026
   title: "BC - Copom Ata - 282\xAA Reuni\xE3o - 3-4 novembro, 2026"
+- author: AQR
+  categories:
+  - Quant
+  - Papers
+  date: '2026-12-12T06:41:12+00:00'
+  description: 'Feed does not exists. It was deleted a long time ago. Or never existed
+    at all.<br /><br /><span style="font-size: 12px; color: gray;">(Feed generated
+    with <a href="https://fetchrss.com/feedLink?w=" target="_blank">FetchRSS</a>)</span>'
+  image: https://www.aqr.com/-/media/AQR/Images/AQR-Site/Homepage/aqr-logo-blue-twitter.png
+  path: https://fetchrss.com
+  title: Feed does not exists
 - author: Brazil Journal - Latest news
   categories: &id001
   - Economia
@@ -419,46 +430,8 @@
   path: https://braziljournal.com/pan-american-energy-traz-gas-de-vaca-muerta-uma-opcao-a-bolivia
   title: "Pan American Energy traz g\xE1s de Vaca Muerta \u2013 uma op\xE7\xE3o \xE0\
     \ Bol\xEDvia"
-- author: ArjanCodes
-  categories: &id002
-  - Tech
-  - Code
-  - Youtube
-  date: '2026-12-11T17:00:33+00:00'
-  description: 'I barely write code by hand anymore, so should programming languages
-    be designed for AI agents instead of humans? I think a few features would make
-    Python a lot better at it.
-
-
-    Full video: https://youtu.be/3xVXpgFz02I'
-  image: https://i1.ytimg.com/vi/hJrW7BiJp8E/hqdefault.jpg
-  path: https://www.youtube.com/shorts/hJrW7BiJp8E
-  title: Should Python be redesigned for AI agents?
-- author: ArjanCodes
-  categories: *id002
-  date: '2026-12-11T16:00:13+00:00'
-  description: "\U0001F4EC The Friday Loop (free weekly newsletter): https://thefridayloop.com.\n\
-    \nPython was designed to make programming easier for humans. But if AI agents\
-    \ now write most of the code, should programming languages be redesigned for them\
-    \ instead? Do we need new syntax, a new language, or is natural language simply\
-    \ the new programming language?\n\nIn this video, I explore why prompts aren't\
-    \ the new source code, and what agent-friendly Python could look like: intent\
-    \ and constraints in the code, explicit side effects, architectural constraints\
-    \ and built-in contracts. More importantly, we'll look at what programming languages\
-    \ might optimize for when code is cheap to generate: code that can be reliably\
-    \ understood, changed and verified.\n\n\U0001F4D6 LLVM Language Reference: https://llvm.org/docs/LangRef.html.\n\
-    \n\U0001F4D6 Design by contract: https://en.wikipedia.org/wiki/Design_by_contract.\n\
-    \n\U0001F4AC Join my Discord server: https://discord.arjan.codes.\n\n\u2328\uFE0F\
-    \ Keyboard I\u2019m using: https://amzn.to/49YM97v.\n\n\U0001F516 Chapters:\n\
-    0:00 Intro\n1:05 Python, the new assembly language?\n3:45 Why prompts aren't the\
-    \ new source code\n6:58 What agent-friendly Python could look like\n10:57 What\
-    \ should languages optimize for?\n13:14 Will we even need Python?\n\n#arjancodes\
-    \ #softwaredesign #python"
-  image: https://i4.ytimg.com/vi/3xVXpgFz02I/hqdefault.jpg
-  path: https://www.youtube.com/watch?v=3xVXpgFz02I
-  title: What If Python Was Designed for AI Agents?
 - author: CFA Institute Research and Policy Center
-  categories: &id003
+  categories: &id002
   - CFA
   date: '2026-12-11T12:00:00+00:00'
   description: ''
@@ -466,17 +439,6 @@
   path: https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/does-private-capital-drive-economic-growth-in-africa
   title: Does Private Capital Drive Economic Growth in Africa? What Investors Need
     to Know
-- author: AQR
-  categories:
-  - Quant
-  - Papers
-  date: '2026-12-11T04:11:35+00:00'
-  description: 'Feed does not exists. It was deleted a long time ago. Or never existed
-    at all.<br /><br /><span style="font-size: 12px; color: gray;">(Feed generated
-    with <a href="https://fetchrss.com/feedLink?w=" target="_blank">FetchRSS</a>)</span>'
-  image: https://www.aqr.com/-/media/AQR/Images/AQR-Site/Homepage/aqr-logo-blue-twitter.png
-  path: https://fetchrss.com
-  title: Feed does not exists
 - author: The Psychology of Money with Morgan Housel
   categories:
   - Podcasts
@@ -492,7 +454,7 @@
   path: https://open.spotify.com/episode/6LKjXQ6reYNI5tYFhe9C3P
   title: The Warren Buffett Episode
 - author: CFA Institute Research and Policy Center
-  categories: *id003
+  categories: *id002
   date: '2026-12-10T12:00:00+00:00'
   description: "Daily hedge fund return data uncovers more factors, lower alpha, and\
     \ greater time-varying exposures than monthly data suggests \u2014 revealing that\
@@ -503,7 +465,7 @@
   title: 'In Practice Brief: A Reassessment of Hedge Fund Returns Using Daily Return
     Data'
 - author: Market Makers
-  categories: &id004
+  categories: &id003
   - Podcasts
   date: '2026-12-10T00:00:00+00:00'
   description: "Voc\xEA conhece os investimentos que os grandes patrim\xF4nios fazem\
@@ -566,17 +528,8 @@
   image: https://i.scdn.co/image/ab6765630000ba8af0884f8693bbd045f1941c8e
   path: https://open.spotify.com/episode/3he9vj3a0F8To6hmiBjNMw
   title: A trip to the home of IKEA
-- author: Marques Brownlee
-  categories: &id005
-  - Tech
-  - Youtube
-  date: '2026-12-09T19:40:07+00:00'
-  description: MKBHQ Internet
-  image: https://i2.ytimg.com/vi/E-LHnS-93Do/hqdefault.jpg
-  path: https://www.youtube.com/shorts/E-LHnS-93Do
-  title: 10Gbps!
 - author: Market Makers
-  categories: *id004
+  categories: *id003
   date: '2026-12-09T00:00:00+00:00'
   description: "Voc\xEA realmente tem controle sobre as suas decis\xF5es financeiras\
     \ ou existem mecanismos que influenciam suas escolhas sem que voc\xEA perceba?Por\
@@ -621,7 +574,7 @@
   path: https://open.spotify.com/episode/4IWMx44evh83LKKyQuw4jk
   title: "#443 | O QUE EST\xC1 POR TR\xC1S DO ENDIVIDAMENTO DOS BRASILEIROS?"
 - author: The Overshoot
-  categories: &id006
+  categories: &id004
   - Macro
   - Newsletters
   date: '2026-12-07T23:08:49+00:00'
@@ -631,18 +584,6 @@
   image: https://substackcdn.com/image/fetch/$s_!xOqq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc1d3fd8-70d1-46d4-9930-c38e9f23e549_3200x2885.png
   path: https://theovershoot.co/p/no-more-excuses
   title: No More Excuses
-- author: Marques Brownlee
-  categories: *id005
-  date: '2026-12-06T20:48:09+00:00'
-  description: "Out of nowhere, Moto Signature 27 is literally one of the best phones\
-    \ of the year.\n\nGet your last-minute Holiday shopping done with Best Buy at\_\
-    https://creatorlink.shop/4jXyrqT\n\n(Affiliate Link) Motorola Series 27: https://geni.us/rofwD\n\
-    \nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\
-    Phone provided by Motorola for review.\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\n\
-    http://facebook.com/MKBHD"
-  image: https://i2.ytimg.com/vi/m4sSThxGQL4/hqdefault.jpg
-  path: https://www.youtube.com/watch?v=m4sSThxGQL4
-  title: Is Motorola... Back?
 - author: 'The Allocation: Private Markets for the Total Portfolio'
   categories:
   - Podcasts
@@ -687,7 +628,7 @@
   title: "Richard Falk-Wallace \u2013\_Risk Models for the Front Office with Arcana\
     \ (S8E1)"
 - author: The Overshoot
-  categories: *id006
+  categories: *id004
   date: '2026-11-12T09:06:44+00:00'
   description: Incumbents have gotten brutalized in two back-to-back U.S. elections
     despite benign economic conditions. Surveys imply that voters&#8217; prioritization
@@ -715,7 +656,7 @@
   path: https://libertystreeteconomics.newyorkfed.org/2026/11/how-do-banking-supervisors-deal-with-failing-banks/
   title: How Do Banking Supervisors Deal with Failing Banks?
 - author: Apricitas Economics
-  categories: &id007
+  categories: &id005
   - Macro
   - Newsletters
   date: '2026-10-25T17:30:53+00:00'
@@ -725,7 +666,7 @@
   path: https://www.apricitas.io/p/how-canada-is-decoupling-from-the
   title: How Canada is Decoupling From the US
 - author: Apricitas Economics
-  categories: *id007
+  categories: *id005
   date: '2026-09-27T14:01:59+00:00'
   description: America is Losing Hundreds of Thousands of Jobs in Media, Film & the
     Arts. How Much is AI to Blame?
@@ -733,7 +674,7 @@
   path: https://www.apricitas.io/p/ai-and-the-fall-of-the-creative-class
   title: AI and the Fall? of the Creative Class
 - author: The Journal.
-  categories: &id008
+  categories: &id006
   - Podcasts
   date: '2025-08-14T00:00:00+00:00'
   description: "Derek Mobley spent years applying for jobs online after he got laid\
@@ -749,7 +690,7 @@
   path: https://open.spotify.com/episode/6lE8ZwIJhqUQujh8xGQyPv
   title: Is an Algorithm Blocking Your Job Search? One Man Is Trying to Find Out.
 - author: The Journal.
-  categories: *id008
+  categories: *id006
   date: '2025-08-13T00:00:00+00:00'
   description: "President Trump has called for the resignation of Intel\u2019s CEO,\
     \ Lip-Bu Tan. Tan played a key role in building up China\u2019s chip industry,\
