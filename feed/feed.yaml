@@ -2,7 +2,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-12T14:58:40.787637'
+  date: '2026-12-13T02:35:32.429213'
   description: "O Relat\xF3rio Focus resume as estat\xEDsticas calculadas considerando\
     \ as expectativas de mercado coletadas at\xE9 a sexta-feira anterior \xE0 sua\
     \ divulga\xE7\xE3o. Ele \xE9 divulgado toda segunda-feira. O relat\xF3rio traz\
@@ -16,7 +16,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-12T14:58:40.787633'
+  date: '2026-12-13T02:35:32.429210'
   description: "O Relat\xF3rio de Pol\xEDtica Monet\xE1ria (RPM) apresenta as diretrizes\
     \ das pol\xEDticas adotadas pelo Copom e sua avalia\xE7\xE3o da evolu\xE7\xE3\
     o recente e das perspectivas da economia, especialmente as proje\xE7\xF5es de\
@@ -33,7 +33,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-12T14:58:40.787630'
+  date: '2026-12-13T02:35:32.429205'
   description: "<div class=\"ExternalClass1ECE00D8BEE641DC94AA66C88685797F\"><p>\u200B\
     O ambiente externo mantem-se adverso, em fun\xE7\xE3o do prolongamento dos conflitos\
     \ armados no Oriente M\xE9dio, com impactos altistas sobre o pre\xE7o do petr\xF3\
@@ -125,7 +125,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-12T14:58:40.787617'
+  date: '2026-12-13T02:35:32.429194'
   description: "<div id=\"atacompleta\"><div id=\"ataconteudo\"><h3 class=\"secao\"\
     >A) Atualiza\xE7\xE3o da conjuntura econ\xF4mica e do cen\xE1rio do Copom<sup>1</sup></h3><p\
     \ class=\"paragrafo\">1. O ambiente externo tornou-se mais adverso em fun\xE7\xE3\
@@ -394,6 +394,20 @@
   image: https://classic.exame.com/wp-content/uploads/2022/02/copom-divulgacao.jpg?quality=70&strip=info&w=700
   path: https://www.bcb.gov.br//publicacoes/atascopom/04112026
   title: "BC - Copom Ata - 282\xAA Reuni\xE3o - 3-4 novembro, 2026"
+- author: ArjanCodes
+  categories: &id002
+  - Tech
+  - Code
+  - Youtube
+  date: '2026-12-12T16:00:15+00:00'
+  description: 'If AI agents write most of the code, Python starts to look like the
+    new assembly, but we still have to read and debug it.
+
+
+    Full video: https://youtu.be/3xVXpgFz02I'
+  image: https://i4.ytimg.com/vi/WIDMcQMF0Cw/hqdefault.jpg
+  path: https://www.youtube.com/shorts/WIDMcQMF0Cw
+  title: Is Python becoming the new assembly language?
 - author: AQR
   categories:
   - Quant
@@ -431,10 +445,7 @@
   title: "Pan American Energy traz g\xE1s de Vaca Muerta \u2013 uma op\xE7\xE3o \xE0\
     \ Bol\xEDvia"
 - author: ArjanCodes
-  categories: &id002
-  - Tech
-  - Code
-  - Youtube
+  categories: *id002
   date: '2026-12-11T17:00:33+00:00'
   description: 'I barely write code by hand anymore, so should programming languages
     be designed for AI agents instead of humans? I think a few features would make
@@ -445,29 +456,6 @@
   image: https://i1.ytimg.com/vi/hJrW7BiJp8E/hqdefault.jpg
   path: https://www.youtube.com/shorts/hJrW7BiJp8E
   title: Should Python be redesigned for AI agents?
-- author: ArjanCodes
-  categories: *id002
-  date: '2026-12-11T16:00:13+00:00'
-  description: "\U0001F4EC The Friday Loop (free weekly newsletter): https://thefridayloop.com.\n\
-    \nPython was designed to make programming easier for humans. But if AI agents\
-    \ now write most of the code, should programming languages be redesigned for them\
-    \ instead? Do we need new syntax, a new language, or is natural language simply\
-    \ the new programming language?\n\nIn this video, I explore why prompts aren't\
-    \ the new source code, and what agent-friendly Python could look like: intent\
-    \ and constraints in the code, explicit side effects, architectural constraints\
-    \ and built-in contracts. More importantly, we'll look at what programming languages\
-    \ might optimize for when code is cheap to generate: code that can be reliably\
-    \ understood, changed and verified.\n\n\U0001F4D6 LLVM Language Reference: https://llvm.org/docs/LangRef.html.\n\
-    \n\U0001F4D6 Design by contract: https://en.wikipedia.org/wiki/Design_by_contract.\n\
-    \n\U0001F4AC Join my Discord server: https://discord.arjan.codes.\n\n\u2328\uFE0F\
-    \ Keyboard I\u2019m using: https://amzn.to/49YM97v.\n\n\U0001F516 Chapters:\n\
-    0:00 Intro\n1:05 Python, the new assembly language?\n3:45 Why prompts aren't the\
-    \ new source code\n6:58 What agent-friendly Python could look like\n10:57 What\
-    \ should languages optimize for?\n13:14 Will we even need Python?\n\n#arjancodes\
-    \ #softwaredesign #python"
-  image: https://i4.ytimg.com/vi/3xVXpgFz02I/hqdefault.jpg
-  path: https://www.youtube.com/watch?v=3xVXpgFz02I
-  title: What If Python Was Designed for AI Agents?
 - author: CFA Institute Research and Policy Center
   categories: &id003
   - CFA
@@ -477,15 +465,6 @@
   path: https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/does-private-capital-drive-economic-growth-in-africa
   title: Does Private Capital Drive Economic Growth in Africa? What Investors Need
     to Know
-- author: Klement on Investing
-  categories: &id004
-  - Macro
-  - Newsletters
-  date: '2026-12-11T07:00:52+00:00'
-  description: As a lifelong supporter of Bayern Munich, I know I live a charmed life.
-  image: https://substack-post-media.s3.amazonaws.com/public/images/af6adb41-c3da-48dc-8985-2426e017098c_800x760.png
-  path: https://klementoninvesting.substack.com/p/success-in-the-uefa-champions-league
-  title: Success in the UEFA Champions League
 - author: The Psychology of Money with Morgan Housel
   categories:
   - Podcasts
@@ -511,16 +490,8 @@
   path: https://rpc.cfainstitute.org/research/in-practice-briefs/2026/in-practice-brief-reassessment-hedge-fund-returns
   title: 'In Practice Brief: A Reassessment of Hedge Fund Returns Using Daily Return
     Data'
-- author: Klement on Investing
-  categories: *id004
-  date: '2026-12-10T07:02:17+00:00'
-  description: Many investors insist that it is impossible to identify financial bubbles
-    in real time.
-  image: https://substack-post-media.s3.amazonaws.com/public/images/7bf4fb94-02d3-4de7-9dff-4ab98857b90d_855x866.png
-  path: https://klementoninvesting.substack.com/p/identifying-bubbles-in-real-time
-  title: Identifying bubbles in real time
 - author: Market Makers
-  categories: &id005
+  categories: &id004
   - Podcasts
   date: '2026-12-10T00:00:00+00:00'
   description: "Voc\xEA conhece os investimentos que os grandes patrim\xF4nios fazem\
@@ -584,7 +555,7 @@
   path: https://open.spotify.com/episode/3he9vj3a0F8To6hmiBjNMw
   title: A trip to the home of IKEA
 - author: Marques Brownlee
-  categories: &id006
+  categories: &id005
   - Tech
   - Youtube
   date: '2026-12-09T19:40:07+00:00'
@@ -593,7 +564,7 @@
   path: https://www.youtube.com/shorts/E-LHnS-93Do
   title: 10Gbps!
 - author: Market Makers
-  categories: *id005
+  categories: *id004
   date: '2026-12-09T00:00:00+00:00'
   description: "Voc\xEA realmente tem controle sobre as suas decis\xF5es financeiras\
     \ ou existem mecanismos que influenciam suas escolhas sem que voc\xEA perceba?Por\
@@ -638,7 +609,7 @@
   path: https://open.spotify.com/episode/4IWMx44evh83LKKyQuw4jk
   title: "#443 | O QUE EST\xC1 POR TR\xC1S DO ENDIVIDAMENTO DOS BRASILEIROS?"
 - author: The Overshoot
-  categories: &id008
+  categories: &id006
   - Macro
   - Newsletters
   date: '2026-12-07T23:08:49+00:00'
@@ -649,7 +620,7 @@
   path: https://theovershoot.co/p/no-more-excuses
   title: No More Excuses
 - author: Marques Brownlee
-  categories: *id006
+  categories: *id005
   date: '2026-12-06T20:48:09+00:00'
   description: "Out of nowhere, Moto Signature 27 is literally one of the best phones\
     \ of the year.\n\nGet your last-minute Holiday shopping done with Best Buy at\_\
@@ -660,25 +631,6 @@
   image: https://i2.ytimg.com/vi/m4sSThxGQL4/hqdefault.jpg
   path: https://www.youtube.com/watch?v=m4sSThxGQL4
   title: Is Motorola... Back?
-- author: Stay-At-Home Macro (SAHM)
-  categories: &id007
-  - Macro
-  - Newsletters
-  date: '2026-12-03T00:05:55+00:00'
-  description: Underlying inflation, measured from the broad middle of prices, is
-    2.5% and has barely moved in two years.
-  image: https://substackcdn.com/image/fetch/$s_!KjkM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4b1d3aa-d2e2-4fec-a67b-a5a2b1819d2a_975x577.png
-  path: https://stayathomemacro.substack.com/p/stuck-in-place
-  title: Stuck in Place
-- author: Stay-At-Home Macro (SAHM)
-  categories: *id007
-  date: '2026-11-25T15:51:46+00:00'
-  description: The Fed's John Williams explained this week why rates are rising, mixing
-    in the Chair's own words. The next step is finding common ground on when the work
-    is done.
-  image: https://substackcdn.com/image/fetch/$s_!c6oP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9ba7bd97-cd9b-48c3-9299-e69374ba7f76_1024x684.jpeg
-  path: https://stayathomemacro.substack.com/p/work-to-do
-  title: Work to Do
 - author: 'The Allocation: Private Markets for the Total Portfolio'
   categories:
   - Podcasts
@@ -723,7 +675,7 @@
   title: "Richard Falk-Wallace \u2013\_Risk Models for the Front Office with Arcana\
     \ (S8E1)"
 - author: The Overshoot
-  categories: *id008
+  categories: *id006
   date: '2026-11-12T09:06:44+00:00'
   description: Incumbents have gotten brutalized in two back-to-back U.S. elections
     despite benign economic conditions. Surveys imply that voters&#8217; prioritization
@@ -751,7 +703,7 @@
   path: https://libertystreeteconomics.newyorkfed.org/2026/11/how-do-banking-supervisors-deal-with-failing-banks/
   title: How Do Banking Supervisors Deal with Failing Banks?
 - author: Apricitas Economics
-  categories: &id009
+  categories: &id007
   - Macro
   - Newsletters
   date: '2026-10-25T17:30:53+00:00'
@@ -761,7 +713,7 @@
   path: https://www.apricitas.io/p/how-canada-is-decoupling-from-the
   title: How Canada is Decoupling From the US
 - author: Apricitas Economics
-  categories: *id009
+  categories: *id007
   date: '2026-09-27T14:01:59+00:00'
   description: America is Losing Hundreds of Thousands of Jobs in Media, Film & the
     Arts. How Much is AI to Blame?
@@ -769,7 +721,7 @@
   path: https://www.apricitas.io/p/ai-and-the-fall-of-the-creative-class
   title: AI and the Fall? of the Creative Class
 - author: The Journal.
-  categories: &id010
+  categories: &id008
   - Podcasts
   date: '2025-08-14T00:00:00+00:00'
   description: "Derek Mobley spent years applying for jobs online after he got laid\
@@ -785,7 +737,7 @@
   path: https://open.spotify.com/episode/6lE8ZwIJhqUQujh8xGQyPv
   title: Is an Algorithm Blocking Your Job Search? One Man Is Trying to Find Out.
 - author: The Journal.
-  categories: *id010
+  categories: *id008
   date: '2025-08-13T00:00:00+00:00'
   description: "President Trump has called for the resignation of Intel\u2019s CEO,\
     \ Lip-Bu Tan. Tan played a key role in building up China\u2019s chip industry,\
