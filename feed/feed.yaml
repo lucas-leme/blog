@@ -2,7 +2,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-13T13:42:55.825813'
+  date: '2026-12-14T02:20:50.300305'
   description: "O Relat\xF3rio Focus resume as estat\xEDsticas calculadas considerando\
     \ as expectativas de mercado coletadas at\xE9 a sexta-feira anterior \xE0 sua\
     \ divulga\xE7\xE3o. Ele \xE9 divulgado toda segunda-feira. O relat\xF3rio traz\
@@ -16,7 +16,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-13T13:42:55.825809'
+  date: '2026-12-14T02:20:50.300300'
   description: "O Relat\xF3rio de Pol\xEDtica Monet\xE1ria (RPM) apresenta as diretrizes\
     \ das pol\xEDticas adotadas pelo Copom e sua avalia\xE7\xE3o da evolu\xE7\xE3\
     o recente e das perspectivas da economia, especialmente as proje\xE7\xF5es de\
@@ -33,7 +33,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-13T13:42:55.825805'
+  date: '2026-12-14T02:20:50.300295'
   description: "<div class=\"ExternalClass1ECE00D8BEE641DC94AA66C88685797F\"><p>\u200B\
     O ambiente externo mantem-se adverso, em fun\xE7\xE3o do prolongamento dos conflitos\
     \ armados no Oriente M\xE9dio, com impactos altistas sobre o pre\xE7o do petr\xF3\
@@ -125,7 +125,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-13T13:42:55.825793'
+  date: '2026-12-14T02:20:50.300280'
   description: "<div id=\"atacompleta\"><div id=\"ataconteudo\"><h3 class=\"secao\"\
     >A) Atualiza\xE7\xE3o da conjuntura econ\xF4mica e do cen\xE1rio do Copom<sup>1</sup></h3><p\
     \ class=\"paragrafo\">1. O ambiente externo tornou-se mais adverso em fun\xE7\xE3\
@@ -397,6 +397,28 @@
 - author: Brazil Journal - Latest news
   categories: &id001
   - Economia
+  date: '2026-12-13T18:35:00+00:00'
+  description: "<a href=\"https://braziljournal.com/no-fim-do-tunel-by-pedro-vinicio\"\
+    \ rel=\"\" target=\"_blank\"><strong>Ver o \xFAltimo.</strong></a>"
+  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
+  path: https://braziljournal.com/faixa-etaria-by-pedro-vinicio
+  title: "Faixa et\xE1ria \u2014 by Pedro Vinicio"
+- author: ArjanCodes
+  categories: &id002
+  - Tech
+  - Code
+  - Youtube
+  date: '2026-12-13T16:00:37+00:00'
+  description: 'If we already tell AI what we want in plain language, why keep Python
+    at all? I have a suggestion.
+
+
+    Full video: https://youtu.be/3xVXpgFz02I'
+  image: https://i3.ytimg.com/vi/FZ8juG-_Aw8/hqdefault.jpg
+  path: https://www.youtube.com/shorts/FZ8juG-_Aw8
+  title: Why not just code in English? Or better, Dutch
+- author: Brazil Journal - Latest news
+  categories: *id001
   date: '2026-12-13T13:33:00+00:00'
   description: "Meu querido filho, Nunca chorei tanto quanto no dia em que voc\xEA\
     \ nasceu. Depois de nove meses sonhando em te conhecer, ter voc\xEA no colo foi\
@@ -404,17 +426,6 @@
   image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
   path: https://braziljournal.com/conselhos-ao-meu-filho
   title: Conselhos ao meu filho
-- author: Brazil Journal - Latest news
-  categories: *id001
-  date: '2026-12-13T09:50:00+00:00'
-  description: "No longo, gradual e aparentemente irrevers\xEDvel processo de deteriora\xE7\
-    \xE3o institucional do Brasil, a semana passada produziu um cap\xEDtulo \xE0 parte.\
-    \ Os presidentes Hugo Motta e Davi Alcolumbre tratoraram o regimento para aprovar\
-    \ tudo que o Governo queria \u2013 sem respeito ao processo legislativo, sem reflex\xE3\
-    o, e sem vergonha nenhuma."
-  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
-  path: https://braziljournal.com/editorial-congresso-nacional-da-reflexao-ao-reflexo
-  title: "EDITORIAL. Congresso Nacional, da reflex\xE3o ao reflexo"
 - author: AQR
   categories:
   - Quant
@@ -427,10 +438,7 @@
   path: https://fetchrss.com
   title: Feed does not exists
 - author: ArjanCodes
-  categories: &id002
-  - Tech
-  - Code
-  - Youtube
+  categories: *id002
   date: '2026-12-12T16:00:15+00:00'
   description: 'If AI agents write most of the code, Python starts to look like the
     new assembly, but we still have to read and debug it.
@@ -440,18 +448,23 @@
   image: https://i4.ytimg.com/vi/WIDMcQMF0Cw/hqdefault.jpg
   path: https://www.youtube.com/shorts/WIDMcQMF0Cw
   title: Is Python becoming the new assembly language?
-- author: ArjanCodes
-  categories: *id002
-  date: '2026-12-11T17:00:33+00:00'
-  description: 'I barely write code by hand anymore, so should programming languages
-    be designed for AI agents instead of humans? I think a few features would make
-    Python a lot better at it.
-
-
-    Full video: https://youtu.be/3xVXpgFz02I'
-  image: https://i1.ytimg.com/vi/hJrW7BiJp8E/hqdefault.jpg
-  path: https://www.youtube.com/shorts/hJrW7BiJp8E
-  title: Should Python be redesigned for AI agents?
+- author: Liberty Street Economics
+  categories:
+  - Macro
+  - FED
+  - BC
+  date: '2026-12-11T14:00:00+00:00'
+  description: "This post presents an update of the economic forecasts generated by\
+    \ the Federal Reserve Bank of New York\u2019s dynamic stochastic general equilibrium\
+    \ (DSGE) model, which has undergone a few changes. Compared to the <a href=\"\
+    https://libertystreeteconomics.newyorkfed.org/2026/09/the-new-york-fed-dsge-model-forecast-september-2026/\"\
+    \ rel=\"noopener\" target=\"_blank\">September 2026 forecast</a>, the model now\
+    \ projects considerably higher growth and a slower decline in inflation\u2014\
+    differences that mostly reflect the adjustments made to the model. Forecasts of\
+    \ the natural rate of interest (r*) are persistently elevated under the new model."
+  image: https://d3g9pb5nvr3u7.cloudfront.net/sites/59dd2d9d016a1b2d929cd15b/-1445257209/256.jpg
+  path: https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/
+  title: "The New York Fed DSGE Model Forecast\u2014 December 2026"
 - author: CFA Institute Research and Policy Center
   categories: &id003
   - CFA
@@ -679,25 +692,6 @@
   image: https://substackcdn.com/image/fetch/$s_!g5C3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73fdfc27-e42a-4580-a5dc-b30ebf1a28d4_3201x2845.png
   path: https://theovershoot.co/p/the-midterms-message-for-the-fed
   title: "The Midterms\u2019 Message for the Fed: Hike"
-- author: Liberty Street Economics
-  categories:
-  - Macro
-  - FED
-  - BC
-  date: '2026-11-02T12:00:00+00:00'
-  description: "In this post, we discuss insights from a recent\_<a href=\"https://www.newyorkfed.org/research/staff_reports/sr1168\"\
-    \ rel=\"noreferrer noopener\" target=\"_blank\">staff report</a>\_on the role\
-    \ of banking supervision in\_identifying\_and disciplining failing banks.\_We\
-    \ show that bank failures typically result from supervisory closure decisions\
-    \ based on hard information about book equity. Yet hard information is itself\
-    \ partly produced by supervision, as our evidence suggests that supervisors require\
-    \ troubled banks to recognize potential losses.\_We argue that supervision faces\
-    \ a trade-off: Stricter supervision\_can\_reduce\_the costs of resolving failing\
-    \ banks,\_but it can also lead to tighter regulatory capital constraints and hold\
-    \ back credit supply."
-  image: https://d3g9pb5nvr3u7.cloudfront.net/sites/59dd2d9d016a1b2d929cd15b/-1445257209/256.jpg
-  path: https://libertystreeteconomics.newyorkfed.org/2026/11/how-do-banking-supervisors-deal-with-failing-banks/
-  title: How Do Banking Supervisors Deal with Failing Banks?
 - author: Apricitas Economics
   categories: &id007
   - Macro
