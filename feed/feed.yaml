@@ -2,7 +2,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-15T11:40:58.813147'
+  date: '2026-12-15T14:08:10.062212'
   description: "O Relat\xF3rio Focus resume as estat\xEDsticas calculadas considerando\
     \ as expectativas de mercado coletadas at\xE9 a sexta-feira anterior \xE0 sua\
     \ divulga\xE7\xE3o. Ele \xE9 divulgado toda segunda-feira. O relat\xF3rio traz\
@@ -16,7 +16,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-15T11:40:58.813144'
+  date: '2026-12-15T14:08:10.062208'
   description: "O Relat\xF3rio de Pol\xEDtica Monet\xE1ria (RPM) apresenta as diretrizes\
     \ das pol\xEDticas adotadas pelo Copom e sua avalia\xE7\xE3o da evolu\xE7\xE3\
     o recente e das perspectivas da economia, especialmente as proje\xE7\xF5es de\
@@ -33,7 +33,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-15T11:40:58.813140'
+  date: '2026-12-15T14:08:10.062204'
   description: "<div class=\"ExternalClass1ECE00D8BEE641DC94AA66C88685797F\"><p>\u200B\
     O ambiente externo mantem-se adverso, em fun\xE7\xE3o do prolongamento dos conflitos\
     \ armados no Oriente M\xE9dio, com impactos altistas sobre o pre\xE7o do petr\xF3\
@@ -125,7 +125,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-15T11:40:58.813131'
+  date: '2026-12-15T14:08:10.062194'
   description: "<div id=\"atacompleta\"><div id=\"ataconteudo\"><h3 class=\"secao\"\
     >A) Atualiza\xE7\xE3o da conjuntura econ\xF4mica e do cen\xE1rio do Copom<sup>1</sup></h3><p\
     \ class=\"paragrafo\">1. O ambiente externo mant\xE9m-se adverso em fun\xE7\xE3\
@@ -396,6 +396,34 @@
   image: https://classic.exame.com/wp-content/uploads/2022/02/copom-divulgacao.jpg?quality=70&strip=info&w=700
   path: https://www.bcb.gov.br//publicacoes/atascopom/09122026
   title: "BC - Copom Ata - 283\xAA Reuni\xE3o - 8-9 dezembro, 2026"
+- author: CFA Institute Research and Policy Center
+  categories: &id002
+  - CFA
+  date: '2026-12-15T12:00:00+00:00'
+  description: ''
+  image: null
+  path: https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/institutional-investor-due-diligence-why-trust-matters
+  title: 'Institutional Investor Due Diligence: Why Trust and Transparency Matter'
+- author: Liberty Street Economics
+  categories:
+  - Macro
+  - FED
+  - BC
+  date: '2026-12-15T12:00:00+00:00'
+  description: What is the connection between maturity and risk compensation in equity
+    markets? It is a central question in asset pricing, shedding light on investor
+    preferences, expectations, and risks in the economy. However, the direct measurement
+    of maturity-specific expected returns is a great challenge. It requires assumptions
+    on firm cash flows, the economy, and the behavior of realized returns as most
+    of the time we cannot easily observe such objects in the data. In this <em>Liberty
+    Street Economics</em> post, we discuss a novel approach to measuring the whole
+    term structure of equity risk premia based on the implied cost of capital approach
+    and the cross-section of stock returns and fundamentals, following work with my
+    coauthors in <a href="https://www.newyorkfed.org/research/staff_reports/sr1203">a
+    recent Staff Report</a>.
+  image: https://d3g9pb5nvr3u7.cloudfront.net/sites/59dd2d9d016a1b2d929cd15b/-1445257209/256.jpg
+  path: https://libertystreeteconomics.newyorkfed.org/2026/12/a-novel-way-to-recover-the-equity-term-structure/
+  title: A Novel Way to Recover the Equity Term Structure
 - author: AQR
   categories:
   - Quant
@@ -430,7 +458,7 @@
   path: https://braziljournal.com/a-ambicao-da-j-and-f-para-o-gas-de-vaca-muerta
   title: "A ambi\xE7\xE3o dos \u2018hermanos Batista\u2019 para o g\xE1s de Vaca Muerta"
 - author: ArjanCodes
-  categories: &id002
+  categories: &id003
   - Tech
   - Code
   - Youtube
@@ -444,35 +472,12 @@
   path: https://www.youtube.com/shorts/D98QgyxNUUM
   title: Why prompts can't replace source code
 - author: CFA Institute Research and Policy Center
-  categories: &id003
-  - CFA
+  categories: *id002
   date: '2026-12-14T12:00:00+00:00'
   description: ''
   image: null
   path: https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/nobody-gets-fired-for-agreeing-with-ai
   title: Nobody Gets Fired for Agreeing With the AI. That's the Problem.
-- author: Liberty Street Economics
-  categories:
-  - Macro
-  - FED
-  - BC
-  date: '2026-12-14T12:00:00+00:00'
-  description: 'Policymakers face a difficult challenge: aligning insurance premiums
-    more closely with risk without reducing coverage, particularly for lower-income
-    households. In late 2021 and early 2022, the Federal Emergency Management Agency
-    (FEMA), which administers the National Flood Insurance Program (NFIP), began implementing
-    a reform designed to align premiums more closely with flood risk. It lowered premiums
-    for some policyholders and raised them for others, with annual caps limiting how
-    quickly increases could phase in. Data show the number of NFIP policies fell sharply
-    after the reform. In this post based on our work in progress,<sup>1</sup> and
-    using higher-income communities as the benchmark, we find that renewal rates were
-    roughly 0.5 to 0.8 percentage points lower in middle-income communities and 1.3
-    to 1.6 percentage points lower in lower-income communities. Moreover, within lower-income
-    communities, declines were roughly twice as large among higher-risk properties
-    as among lower-risk properties.'
-  image: https://d3g9pb5nvr3u7.cloudfront.net/sites/59dd2d9d016a1b2d929cd15b/-1445257209/256.jpg
-  path: https://libertystreeteconomics.newyorkfed.org/2026/12/when-flood-insurance-prices-reflect-risk-who-stays-covered/
-  title: When Flood Insurance Prices Reflect Risk, Who Stays Covered?
 - author: Flirting with Models
   categories:
   - Podcasts
@@ -497,7 +502,7 @@
   path: https://open.spotify.com/episode/2NNOdo6QG2VGx8Bk0Nj3zP
   title: "Ori Ben-Akiva \u2013\_Preparing for the Next Quant Winter (S8E2)"
 - author: ArjanCodes
-  categories: *id002
+  categories: *id003
   date: '2026-12-13T16:00:37+00:00'
   description: 'If we already tell AI what we want in plain language, why keep Python
     at all? I have a suggestion.
@@ -562,14 +567,6 @@
   image: https://i.scdn.co/image/ab6765630000ba8a9157faa0676b5fc0d9b27e4a
   path: https://open.spotify.com/episode/0wIsQT4PhoYSYWNzJQv7vY
   title: "O QUE REALMENTE EST\xC1 IMPEDINDO O BRASIL DE CRESCER? | ANA PAULA VESCOVI"
-- author: CFA Institute Research and Policy Center
-  categories: *id003
-  date: '2026-12-11T12:00:00+00:00'
-  description: ''
-  image: null
-  path: https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/does-private-capital-drive-economic-growth-in-africa
-  title: Does Private Capital Drive Economic Growth in Africa? What Investors Need
-    to Know
 - author: The Psychology of Money with Morgan Housel
   categories:
   - Podcasts
