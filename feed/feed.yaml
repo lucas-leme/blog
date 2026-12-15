@@ -2,7 +2,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-15T14:08:10.062212'
+  date: '2026-12-15T19:44:14.591521'
   description: "O Relat\xF3rio Focus resume as estat\xEDsticas calculadas considerando\
     \ as expectativas de mercado coletadas at\xE9 a sexta-feira anterior \xE0 sua\
     \ divulga\xE7\xE3o. Ele \xE9 divulgado toda segunda-feira. O relat\xF3rio traz\
@@ -16,7 +16,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-15T14:08:10.062208'
+  date: '2026-12-15T19:44:14.591516'
   description: "O Relat\xF3rio de Pol\xEDtica Monet\xE1ria (RPM) apresenta as diretrizes\
     \ das pol\xEDticas adotadas pelo Copom e sua avalia\xE7\xE3o da evolu\xE7\xE3\
     o recente e das perspectivas da economia, especialmente as proje\xE7\xF5es de\
@@ -33,7 +33,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-15T14:08:10.062204'
+  date: '2026-12-15T19:44:14.591511'
   description: "<div class=\"ExternalClass1ECE00D8BEE641DC94AA66C88685797F\"><p>\u200B\
     O ambiente externo mantem-se adverso, em fun\xE7\xE3o do prolongamento dos conflitos\
     \ armados no Oriente M\xE9dio, com impactos altistas sobre o pre\xE7o do petr\xF3\
@@ -125,7 +125,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-15T14:08:10.062194'
+  date: '2026-12-15T19:44:14.591499'
   description: "<div id=\"atacompleta\"><div id=\"ataconteudo\"><h3 class=\"secao\"\
     >A) Atualiza\xE7\xE3o da conjuntura econ\xF4mica e do cen\xE1rio do Copom<sup>1</sup></h3><p\
     \ class=\"paragrafo\">1. O ambiente externo mant\xE9m-se adverso em fun\xE7\xE3\
@@ -396,8 +396,46 @@
   image: https://classic.exame.com/wp-content/uploads/2022/02/copom-divulgacao.jpg?quality=70&strip=info&w=700
   path: https://www.bcb.gov.br//publicacoes/atascopom/09122026
   title: "BC - Copom Ata - 283\xAA Reuni\xE3o - 8-9 dezembro, 2026"
-- author: CFA Institute Research and Policy Center
+- author: Brazil Journal - Latest news
+  categories: &id001
+  - Economia
+  date: '2026-12-15T19:39:00+00:00'
+  description: "O diretor do filme <em>Cidade de Deus</em>, Fernando Meirelles, vai\
+    \ contar a hist\xF3ria da outra Cidade de Deus \u2014 a de Osasco, onde fica a\
+    \ ic\xF4nica sede do Bradesco. O cineasta foi escolhido pela Funda\xE7\xE3o Bradesco\
+    \ para produzir um curta-metragem em comemora\xE7\xE3o aos 70 anos da institui\xE7\
+    \xE3o criada pelo banqueiro Amador Aguiar, tamb\xE9m idealizador da Cidade de\
+    \ Deus.&nbsp;"
+  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
+  path: https://braziljournal.com/do-diretor-de-cidade-de-deus-sobre-o-banco-da-cidade-de-deus
+  title: Do diretor de Cidade de Deus, sobre o banco da Cidade de Deus
+- author: Brazil Journal - Latest news
+  categories: *id001
+  date: '2026-12-15T18:56:00+00:00'
+  description: "A brit\xE2nica AstraZeneca fechou a compra da <em>biotech</em> americana\
+    \ Rhythm Pharmaceuticals por US$ 11,2 bi \u2013 uma aposta no desenvolvimento\
+    \ de medicamentos contra doen\xE7as metab\xF3licas raras e certos tipos de obesidade.\
+    \ A Rhythm, com sede em Boston, possui atualmente um \xFAnico medicamento no mercado,\
+    \ o Imcivree, usado no tratamento da obesidade hipotal\xE2mica adquirida."
+  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
+  path: https://braziljournal.com/astrazeneca-aposta-us-11-bilhoes-em-remedio-contra-obesidade-rara
+  title: "AstraZeneca aposta US$ 11 bilh\xF5es em rem\xE9dio contra obesidade rara"
+- author: ArjanCodes
   categories: &id002
+  - Tech
+  - Code
+  - Youtube
+  date: '2026-12-15T16:00:01+00:00'
+  description: 'AI agents need the reason behind your code, and today it''s scattered
+    across docs, comments and chats. What if intent were part of the language?
+
+
+    Full video: https://youtu.be/3xVXpgFz02I'
+  image: https://i3.ytimg.com/vi/n5vvU2QQw5I/hqdefault.jpg
+  path: https://www.youtube.com/shorts/n5vvU2QQw5I
+  title: Should Python have a built-in way to say why code exists?
+- author: CFA Institute Research and Policy Center
+  categories: &id003
   - CFA
   date: '2026-12-15T12:00:00+00:00'
   description: ''
@@ -435,33 +473,8 @@
   image: https://www.aqr.com/-/media/AQR/Images/AQR-Site/Homepage/aqr-logo-blue-twitter.png
   path: https://fetchrss.com
   title: Feed does not exists
-- author: Brazil Journal - Latest news
-  categories: &id001
-  - Economia
-  date: '2026-12-15T00:32:00+00:00'
-  description: "<em>Corruptissima re publica plurimae leges</em> <em>(Quanto mais\
-    \ leis, mais corrupta a Rep\xFAblica)</em>"
-  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
-  path: https://braziljournal.com/as-medidas-que-vao-implodir-o-mercado-de-precatorios
-  title: "As medidas que v\xE3o implodir o mercado de precat\xF3rios"
-- author: Brazil Journal - Latest news
-  categories: *id001
-  date: '2026-12-14T21:59:00+00:00'
-  description: "A J&amp;F Investimentos est\xE1 discutindo com autoridades argentinas\
-    \ um projeto para a cria\xE7\xE3o de uma nova rota para a exporta\xE7\xE3o da\
-    \ produ\xE7\xE3o de Vaca Muerta, a maior prov\xEDncia de g\xE1s e shale do pa\xED\
-    s. A holding dos irm\xE3os Joesley e Wesley Batista opera no pa\xEDs vizinho por\
-    \ meio da Fluxus, sua subsidi\xE1ria de petr\xF3leo e g\xE1s, mas o grande objetivo\
-    \ por tr\xE1s do plano seria destravar oportunidades de neg\xF3cio para sua <em>trading\
-    \ </em>de g\xE1s, a MG\xE1s."
-  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
-  path: https://braziljournal.com/a-ambicao-da-j-and-f-para-o-gas-de-vaca-muerta
-  title: "A ambi\xE7\xE3o dos \u2018hermanos Batista\u2019 para o g\xE1s de Vaca Muerta"
 - author: ArjanCodes
-  categories: &id003
-  - Tech
-  - Code
-  - Youtube
+  categories: *id002
   date: '2026-12-14T16:00:40+00:00'
   description: 'The same prompt can give you different code every time, so you can''t
     version, test or compare prompts the way you can source code.
@@ -472,7 +485,7 @@
   path: https://www.youtube.com/shorts/D98QgyxNUUM
   title: Why prompts can't replace source code
 - author: CFA Institute Research and Policy Center
-  categories: *id002
+  categories: *id003
   date: '2026-12-14T12:00:00+00:00'
   description: ''
   image: null
@@ -501,17 +514,6 @@
   image: https://i.scdn.co/image/ab6765630000ba8a4a278d001b891eafd6da0ded
   path: https://open.spotify.com/episode/2NNOdo6QG2VGx8Bk0Nj3zP
   title: "Ori Ben-Akiva \u2013\_Preparing for the Next Quant Winter (S8E2)"
-- author: ArjanCodes
-  categories: *id003
-  date: '2026-12-13T16:00:37+00:00'
-  description: 'If we already tell AI what we want in plain language, why keep Python
-    at all? I have a suggestion.
-
-
-    Full video: https://youtu.be/3xVXpgFz02I'
-  image: https://i3.ytimg.com/vi/FZ8juG-_Aw8/hqdefault.jpg
-  path: https://www.youtube.com/shorts/FZ8juG-_Aw8
-  title: Why not just code in English? Or better, Dutch
 - author: Market Makers
   categories: &id004
   - Podcasts
