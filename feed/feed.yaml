@@ -2,7 +2,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-16T21:53:18.942344'
+  date: '2026-12-16T22:21:38.192377'
   description: "O Relat\xF3rio Focus resume as estat\xEDsticas calculadas considerando\
     \ as expectativas de mercado coletadas at\xE9 a sexta-feira anterior \xE0 sua\
     \ divulga\xE7\xE3o. Ele \xE9 divulgado toda segunda-feira. O relat\xF3rio traz\
@@ -16,7 +16,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-16T21:53:18.942340'
+  date: '2026-12-16T22:21:38.192372'
   description: "O Relat\xF3rio de Pol\xEDtica Monet\xE1ria (RPM) apresenta as diretrizes\
     \ das pol\xEDticas adotadas pelo Copom e sua avalia\xE7\xE3o da evolu\xE7\xE3\
     o recente e das perspectivas da economia, especialmente as proje\xE7\xF5es de\
@@ -33,7 +33,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-16T21:53:18.942336'
+  date: '2026-12-16T22:21:38.192367'
   description: "<div class=\"ExternalClass1ECE00D8BEE641DC94AA66C88685797F\"><p>\u200B\
     O ambiente externo mantem-se adverso, em fun\xE7\xE3o do prolongamento dos conflitos\
     \ armados no Oriente M\xE9dio, com impactos altistas sobre o pre\xE7o do petr\xF3\
@@ -125,7 +125,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-16T21:53:18.942326'
+  date: '2026-12-16T22:21:38.192356'
   description: "<div id=\"atacompleta\"><div id=\"ataconteudo\"><h3 class=\"secao\"\
     >A) Atualiza\xE7\xE3o da conjuntura econ\xF4mica e do cen\xE1rio do Copom<sup>1</sup></h3><p\
     \ class=\"paragrafo\">1. O ambiente externo mant\xE9m-se adverso em fun\xE7\xE3\
@@ -397,8 +397,23 @@
   path: https://www.bcb.gov.br//publicacoes/atascopom/09122026
   title: "BC - Copom Ata - 283\xAA Reuni\xE3o - 8-9 dezembro, 2026"
 - author: Brazil Journal - Latest news
-  categories: &id003
+  categories: &id001
   - Economia
+  date: '2026-12-16T22:09:00+00:00'
+  description: "A troca de comando na Ra\xEDzen, anunciada agora h\xE1 pouco \u2014\
+    \ com a sa\xEDda do CEO Nelson Gomes e a posse iminente de Lorival Luz como CEO\
+    \ da Ra\xEDzen Combust\xEDveis e Geovane Consul como CEO da Ra\xEDzen Bioenergia\
+    \ \u2014 p\xF5e fim a um dos <em>turnarounds</em> mais \xE9picos da hist\xF3ria\
+    \ recente do Brasil corporativo. Gomes deixa o cargo depois de comandar a companhia\
+    \ pelos \xFAltimos dois anos, guiando a Ra\xEDzen ao longo de uma recupera\xE7\
+    \xE3o extrajudicial hist\xF3rica em que a companhia renegociou d\xEDvidas de mais\
+    \ de R$ 60 bilh\xF5es e fez 13 desinvestimentos que levantaram R$ 14 bilh\xF5\
+    es."
+  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
+  path: https://braziljournal.com/raizen-troca-comando-encerrando-um-turnaround-epico
+  title: "Ra\xEDzen troca comando, encerrando um turnaround \xE9pico"
+- author: Brazil Journal - Latest news
+  categories: *id001
   date: '2026-12-16T17:37:00+00:00'
   description: "A Marcopolo re\xFAne uma s\xE9rie de atributos que costumam atrair\
     \ os investidores. A fabricante de carrocerias de \xF4nibus de Caxias do Sul possui\
@@ -409,7 +424,7 @@
   path: https://braziljournal.com/a-4x-lucro-a-marcopolo-parece-uma-pechincha-o-problema-e-o-custo-brasil
   title: "A 4x lucro, a Marcopolo parece uma pechincha. O problema \xE9 o Brasil"
 - author: ArjanCodes
-  categories: &id001
+  categories: &id002
   - Tech
   - Code
   - Youtube
@@ -447,7 +462,7 @@
   path: https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/
   title: AI Exposure and the Rise of Labor Market Pessimism
 - author: CFA Institute Research and Policy Center
-  categories: &id002
+  categories: &id003
   - CFA
   date: '2026-12-16T12:00:00+00:00'
   description: ''
@@ -518,7 +533,7 @@
   path: https://open.spotify.com/episode/3a7q6yNdZZTgqQhc2J3DqA
   title: "Viewpoint 2027: Torsten Slok\u2019s Macro Outlook"
 - author: ArjanCodes
-  categories: *id001
+  categories: *id002
   date: '2026-12-15T16:00:01+00:00'
   description: 'AI agents need the reason behind your code, and today it''s scattered
     across docs, comments and chats. What if intent were part of the language?
@@ -529,25 +544,12 @@
   path: https://www.youtube.com/shorts/n5vvU2QQw5I
   title: Should Python have a built-in way to say why code exists?
 - author: CFA Institute Research and Policy Center
-  categories: *id002
+  categories: *id003
   date: '2026-12-15T12:00:00+00:00'
   description: ''
   image: null
   path: https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/institutional-investor-due-diligence-why-trust-matters
   title: 'Institutional Investor Due Diligence: Why Trust and Transparency Matter'
-- author: Brazil Journal - Latest news
-  categories: *id003
-  date: '2026-12-14T23:09:00+00:00'
-  description: "Maur\xEDcio Chamati \u2013 que co-fundou o Mercado Bitcoin e foi CTO\
-    \ da empresa por anos antes de deixar a opera\xE7\xE3o em 2022 \u2013 agora quer\
-    \ surfar o crescimento do uso de intelig\xEAncia artificial no dia a dia das empresas.\
-    \ Chamati fundou a Jumpad, que funciona como uma camada intermedi\xE1ria entre\
-    \ as companhias e os milhares de modelos de AI \u2013 garantindo que elas consigam\
-    \ fazer um uso seguro da tecnologia, sem comprometer dados sens\xEDveis e mantendo\
-    \ o controle do uso e das informa\xE7\xF5es."
-  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
-  path: https://braziljournal.com/jumpad-do-fundador-do-mercado-bitcoin-aposta-em-ai-com-soberania-dos-dados
-  title: Jumpad, do fundador do Mercado Bitcoin, aposta em AI com soberania dos dados
 - author: Flirting with Models
   categories:
   - Podcasts
