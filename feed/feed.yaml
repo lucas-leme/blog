@@ -2,7 +2,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-18T05:43:59.660514'
+  date: '2026-12-18T16:38:02.563293'
   description: "O Relat\xF3rio Focus resume as estat\xEDsticas calculadas considerando\
     \ as expectativas de mercado coletadas at\xE9 a sexta-feira anterior \xE0 sua\
     \ divulga\xE7\xE3o. Ele \xE9 divulgado toda segunda-feira. O relat\xF3rio traz\
@@ -16,7 +16,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-18T05:43:59.660510'
+  date: '2026-12-18T16:38:02.563289'
   description: "O Relat\xF3rio de Pol\xEDtica Monet\xE1ria (RPM) apresenta as diretrizes\
     \ das pol\xEDticas adotadas pelo Copom e sua avalia\xE7\xE3o da evolu\xE7\xE3\
     o recente e das perspectivas da economia, especialmente as proje\xE7\xF5es de\
@@ -33,7 +33,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-18T05:43:59.660506'
+  date: '2026-12-18T16:38:02.563285'
   description: "<div class=\"ExternalClass1ECE00D8BEE641DC94AA66C88685797F\"><p>\u200B\
     O ambiente externo mantem-se adverso, em fun\xE7\xE3o do prolongamento dos conflitos\
     \ armados no Oriente M\xE9dio, com impactos altistas sobre o pre\xE7o do petr\xF3\
@@ -125,7 +125,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-18T05:43:59.660495'
+  date: '2026-12-18T16:38:02.563261'
   description: "<div id=\"atacompleta\"><div id=\"ataconteudo\"><h3 class=\"secao\"\
     >A) Atualiza\xE7\xE3o da conjuntura econ\xF4mica e do cen\xE1rio do Copom<sup>1</sup></h3><p\
     \ class=\"paragrafo\">1. O ambiente externo mant\xE9m-se adverso em fun\xE7\xE3\
@@ -396,24 +396,86 @@
   image: https://classic.exame.com/wp-content/uploads/2022/02/copom-divulgacao.jpg?quality=70&strip=info&w=700
   path: https://www.bcb.gov.br//publicacoes/atascopom/09122026
   title: "BC - Copom Ata - 283\xAA Reuni\xE3o - 8-9 dezembro, 2026"
-- author: Brazil Journal - Latest news
+- author: ArjanCodes
   categories: &id003
+  - Tech
+  - Code
+  - Youtube
+  date: '2026-12-18T16:00:35+00:00'
+  description: "\U0001F916 The Coding Agent Guide (free): build software with AI that\
+    \ stays easy to work on: https://arjan.codes/agentguide.\n\nFor most of my life,\
+    \ the middle of my screen was a file of code. A week ago that changed. I now work\
+    \ in T3 Code, where the conversations with my AI agents are in the middle and\
+    \ the code is a panel on the side. I made lots of videos about VS Code, and I\
+    \ don't open it anymore.\n\nIn this video, I show you the four stages of AI coding\
+    \ I went through, from writing every line myself to barely looking at the code,\
+    \ so you can see which stage you're in. More importantly, I tell you what the\
+    \ last stage costs me: I lose the overview of the design, and I show what I do\
+    \ about that for now.\n\n\U0001F4BB T3 Code: https://github.com/pingdotgg/t3code.\n\
+    \n\U0001F4C4 VS Code: multi-agent development: https://code.visualstudio.com/blogs/2026/02/05/multi-agent-development.\n\
+    \n\U0001F3A5 GitHub Copilot Just Changed the Game (2023): https://youtu.be/IavOJI5OV7g.\n\
+    \n\U0001F4AC Join my Discord server: https://discord.arjan.codes.\n\n\u2328\uFE0F\
+    \ Keyboard I\u2019m using: https://amzn.to/49YM97v.\n\n\U0001F516 Chapters:\n\
+    0:00 Intro\n1:03 The four stages of AI coding\n4:30 T3 Code: the conversation\
+    \ in the middle\n8:03 What I miss: the overview\n11:52 So, goodbye to VS Code?\n\
+    \n#arjancodes #softwaredesign #python"
+  image: https://i3.ytimg.com/vi/rwg_FHx0fJg/hqdefault.jpg
+  path: https://www.youtube.com/watch?v=rwg_FHx0fJg
+  title: I'm Finally Saying Goodbye to VS Code (Hello, T3 Code)
+- author: The Overshoot
+  categories: &id006
+  - Macro
+  - Newsletters
+  date: '2026-12-18T13:12:56+00:00'
+  description: After decades of officials claiming that concerns Chinese imbalances
+    were an unreasonable American obsession, Germans and other Europeans have belatedly
+    realized that their economies are in danger.
+  image: https://substackcdn.com/image/fetch/$s_!bQ2r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6624e0d6-953a-4efa-838a-4cd7c7070a6a_3200x2840.png
+  path: https://theovershoot.co/p/europeans-come-around-on-chinafinally
+  title: Europeans Come Around on China...Finally
+- author: CFA Institute Research and Policy Center
+  categories: &id001
+  - CFA
+  date: '2026-12-18T12:00:00+00:00'
+  description: ''
+  image: null
+  path: https://rpc.cfainstitute.org/blogs/market-integrity-insights/2026/performance-fees-risk-tilting-playing-field
+  title: Performance Fees Risk Tilting the Playing Field Against Investors
+- author: CFA Institute Research and Policy Center
+  categories: *id001
+  date: '2026-12-18T12:00:00+00:00'
+  description: ''
+  image: null
+  path: https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/five-decisions-wealth-managers-should-get-right-2027
+  title: Five Decisions Wealth Managers Should Get Right in 2027
+- author: Brazil Journal - Latest news
+  categories: &id002
   - Economia
-  date: '2026-12-17T20:05:00+00:00'
-  description: "Warren Buffett costumava procurar, entre as empresas do S&amp;P 500,\
-    \ aquelas que atendiam a tr\xEAs crit\xE9rios: negociavam a 15 vezes o lucro ou\
-    \ menos; tinham mais de 50% de probabilidade de fazer seus lucros crescerem pelo\
-    \ menos 7% ao ano; e tinham 95% de probabilidade de entregar lucros maiores em\
-    \ cinco anos.&nbsp; Este foi um dos pontos do processo de investimentos da Berkshire\
-    \ Hathaway revelados num <a href=\"https://www.youtube.com/watch?v=YYp8i_GjTSA\"\
-    \ rel=\"\" target=\"_blank\"><strong><u>podcast</u></strong></a> por Todd Combs\
-    \ \u2013 que foi um dos principais gestores de a\xE7\xF5es da Berkshire Hathaway\
-    \ e CEO da Geico, a principal opera\xE7\xE3o de seguros do grupo, at\xE9 trocar<a\
-    \ href=\"https://braziljournal.com/jp-morgan-tira-todd-combs-da-berkshire\" rel=\"\
-    \" target=\"_blank\"><strong><u> a empresa pelo JP Morgan em 2025</u></strong></a>."
+  date: '2026-12-18T10:17:00+00:00'
+  description: "\xC9 praticamente um <em>MasterChef </em>Edi\xE7\xE3o CGH.&nbsp; Respons\xE1\
+    vel pela opera\xE7\xE3o do aeroporto de Congonhas, a Aena acaba de concluir uma\
+    \ concorr\xEAncia que selecionou restaurantes para seu novo terminal, hoje em\
+    \ constru\xE7\xE3o \u2013 num processo que envolveu at\xE9 rodadas de degusta\xE7\
+    \xE3o com renomados <em>chefs </em>das casas participantes."
   image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
-  path: https://braziljournal.com/os-bastidores-da-berkshire-contados-por-um-insider
-  title: Os bastidores da Berkshire, contados por um insider
+  path: https://braziljournal.com/os-planos-da-aena-em-congonhas-chefs-renomados-bares-e-projetos-imobiliarios
+  title: "Os planos da Aena em Congonhas: chefs renomados, bares e projetos imobili\xE1\
+    rios"
+- author: Brazil Journal - Latest news
+  categories: *id002
+  date: '2026-12-18T10:16:00+00:00'
+  description: "A Petrobras est\xE1 investindo pesado para tentar impedir uma medida\
+    \ da Ag\xEAncia Nacional do Petr\xF3leo que visa reduzir a concentra\xE7\xE3o\
+    \ no mercado de g\xE1s natural, contratando pareceres do ex-ministro do STF, Luis\
+    \ Roberto Barroso, e de um ex-diretor da ag\xEAncia, Helder Queiroz. O chamado\
+    \ <em>gas release</em>, que estabeleceria leil\xF5es compuls\xF3rios de volumes\
+    \ dos agentes dominantes no mercado \u2013 no caso, a estatal \u2013 est\xE1 na\
+    \ pauta da diretoria da ANP desta sexta-feira, quando \xE9 prevista a delibera\xE7\
+    \xE3o sobre sua minuta final."
+  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
+  path: https://braziljournal.com/num-setor-de-gas-concentrado-o-parecer-de-um-ex-stf-contra-a-concorrencia
+  title: "Num setor de g\xE1s concentrado, o parecer de um ex-STF contra a concorr\xEA\
+    ncia"
 - author: AQR
   categories:
   - Quant
@@ -426,10 +488,7 @@
   path: https://fetchrss.com
   title: Feed does not exists
 - author: ArjanCodes
-  categories: &id001
-  - Tech
-  - Code
-  - Youtube
+  categories: *id003
   date: '2026-12-17T16:00:22+00:00'
   description: 'A contract says what a function guarantees, like a positive amount
     and a balance that never drops below zero. When agents write most of the code,
@@ -440,14 +499,6 @@
   image: https://i2.ytimg.com/vi/u9z4IkAdsBk/hqdefault.jpg
   path: https://www.youtube.com/shorts/u9z4IkAdsBk
   title: Design by contract matters more when AI writes the code
-- author: CFA Institute Research and Policy Center
-  categories: &id002
-  - CFA
-  date: '2026-12-17T12:00:00+00:00'
-  description: ''
-  image: null
-  path: https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/do-fama-french-factors-still-work
-  title: Do Fama-French Factors Still Work? Evidence from 100 Years of Returns
 - author: Liberty Street Economics
   categories:
   - Macro
@@ -466,8 +517,26 @@
   image: https://d3g9pb5nvr3u7.cloudfront.net/sites/59dd2d9d016a1b2d929cd15b/-1445257209/256.jpg
   path: https://libertystreeteconomics.newyorkfed.org/2026/12/creating-tokenized-money/
   title: Creating Tokenized Money
+- author: Money Talks from The Economist
+  categories:
+  - Podcasts
+  date: '2026-12-17T00:00:00+00:00'
+  description: "The past year has been tough. War in Iran pushed up oil prices, driving\
+    \ inflation around the world. And things have been no easier in markets where\
+    \ AI jitters have rattled the nerves of investors. Yet, somehow, global growth\
+    \ has proved stronger than feared in the face of disruption\u2014as it has done\
+    \ in every year of the 2020s so far. In this week\u2019s show, also an episode\
+    \ of Inside Economics, we ask why the doomsters always seem to get it wrong.Guests:Henry\
+    \ Curr, The Economist\u2019s acting business affairs editorAlice Fulwood, co-host\
+    \ of \u201CMoney Talks\u201DEthan Wu, co-host of \u201CMoney Talks\u201DTopics\
+    \ covered:Global economyNvidiaIran warTranscripts of our podcasts are available\
+    \ via economist.com/podcasts.Listen to what matters most, from global politics\
+    \ and business to science and technology\u2014subscribe to The Economist."
+  image: https://i.scdn.co/image/ab6765630000ba8a6030bb1e2aa11cfa3c8a9cf1
+  path: https://open.spotify.com/episode/0o8vlNYd8BO4ClgRC08O1C
+  title: "Why 2026 didn\u2019t crush the global economy"
 - author: Marques Brownlee
-  categories: &id004
+  categories: &id005
   - Tech
   - Youtube
   date: '2026-12-16T22:47:30+00:00'
@@ -515,44 +584,158 @@
   image: https://i3.ytimg.com/vi/FKPw0JcmFrE/hqdefault.jpg
   path: https://www.youtube.com/watch?v=FKPw0JcmFrE
   title: Smartphone Awards 2026!
-- author: ArjanCodes
-  categories: *id001
-  date: '2026-12-16T16:00:22+00:00'
-  description: 'Short syntax like list comprehensions mattered when people typed every
-    line. When AI writes the code, being explicit and easy to verify matters more.
-
-
-    Full video: https://youtu.be/3xVXpgFz02I'
-  image: https://i2.ytimg.com/vi/5dfrLQyVQ4Q/hqdefault.jpg
-  path: https://www.youtube.com/shorts/5dfrLQyVQ4Q
-  title: AI agents don't care about saving keystrokes
-- author: CFA Institute Research and Policy Center
-  categories: *id002
-  date: '2026-12-16T12:00:00+00:00'
-  description: ''
-  image: null
-  path: https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/how-investment-consulting-evolved
-  title: How Investment Consulting Evolved and How AI Can Improve Oversight
-- author: Brazil Journal - Latest news
-  categories: *id003
-  date: '2026-12-16T09:50:00+00:00'
-  description: "O que define o sucesso? H\xE1 anos essa pergunta me atormenta, e sigo\
-    \ sem uma resposta definitiva. Talvez nem possa encontr\xE1-la. Se houvesse uma\
-    \ f\xF3rmula m\xE1gica, ela ficaria conhecida e perderia seu efeito."
-  image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
-  path: https://braziljournal.com/o-pib-nubank-mira-roe-de-40-velez-acha-conservador
-  title: "O PIB: Nubank mira ROE de 40%. V\xE9lez acha conservador"
-- author: Marques Brownlee
+- author: Market Makers
+  categories: &id004
+  - Podcasts
+  date: '2026-12-16T00:00:00+00:00'
+  description: "O Brasil consegue reduzir a jornada de trabalho, melhorar a qualidade\
+    \ de vida da popula\xE7\xE3o e equilibrar suas contas p\xFAblicas ao mesmo tempo?\
+    \ Afinal, quem vai pagar a conta do fim da escala 6x1?Neste epis\xF3dio do Market\
+    \ Makers, Leopoldo Rosa recebe o economista Ivo Chermont para discutir os impactos\
+    \ da redu\xE7\xE3o da jornada de trabalho, os desafios do ajuste fiscal e as perspectivas\
+    \ para a economia brasileira em 2027.Muito al\xE9m da discuss\xE3o pol\xEDtica\
+    \ sobre o fim da escala 6x1, o epis\xF3dio busca entender as consequ\xEAncias\
+    \ econ\xF4micas dessa mudan\xE7a. O que pode acontecer com os empregos, os sal\xE1\
+    rios, a produtividade das empresas e a infla\xE7\xE3o? Como o Brasil pode conciliar\
+    \ suas demandas sociais com a necessidade de controlar os gastos p\xFAblicos?Tamb\xE9\
+    m discutimos os desafios da d\xEDvida p\xFAblica, da taxa Selic, do crescimento\
+    \ econ\xF4mico e os poss\xEDveis impactos das decis\xF5es do governo sobre o mercado\
+    \ financeiro e os investimentos.Neste epis\xF3dio, voc\xEA vai entender:- Os impactos\
+    \ econ\xF4micos do fim da escala 6x1;- Os desafios da redu\xE7\xE3o da jornada\
+    \ de trabalho;- A rela\xE7\xE3o entre produtividade, sal\xE1rios e crescimento\
+    \ econ\xF4mico;- Os riscos e benef\xEDcios para trabalhadores e empres\xE1rios;-\
+    \ Os desafios do ajuste fiscal brasileiro;- As perspectivas para os juros, a infla\xE7\
+    \xE3o e a economia em 2027;- O que o investidor precisa acompanhar nos pr\xF3\
+    ximos meses.Na sua opini\xE3o, o Brasil est\xE1 preparado economicamente para\
+    \ o fim da escala 6x1? Deixe sua opini\xE3o nos coment\xE1rios!Binance: https://binance.onelink.me/y874/MMAkersKian:\
+    \ https://oferta.kian.com.br/campanha-marketmakers \U0001F4E2Apoie o Market Makers\
+    \ e ajude a fortalecer o mercado de capitais no Brasil! Clique no link e torne-se\
+    \ membro do nosso canal por apenas R$11,99 por m\xEAs: https://www.youtube.com/channel/UCwZwvDC6f0WhcVTG-3aBUTQ/join\U0001F4E9\
+    Entre para nossa newsletter gratuita: https://lp.mmakers.com.br/newsletter_gratuita?xpromo=MI-COMP-YT-DESCRICAO-MM-X\U0001F4E2\
+    \ Anuncie sua marca no Market Makers: comercial@mmakers.com.br- - - - - - - -\
+    \ -FIM DA ESCALA 6X1: OS IMPACTOS NA ECONOMIA BRASILEIRA | Market Makers #445Apresentador:\
+    \ Leopoldo Rosa (COO do Market Makers)Convidado: Ivo Chermont (economista-chefe\
+    \ da Quantitas)Capta\xE7\xE3o: Renan Moncoski#MarketMakers #Escala6x1 #EconomiaBrasileira"
+  image: https://i.scdn.co/image/ab6765630000ba8a3206216da7cfca6f5450c5ac
+  path: https://open.spotify.com/episode/08U1ZEIkoPX3EiP6zpXsV3
+  title: '#445 | FIM DA ESCALA 6X1: OS IMPACTOS NA ECONOMIA BRASILEIRA'
+- author: 'The Allocation: Private Markets for the Total Portfolio'
+  categories:
+  - Podcasts
+  date: '2026-12-16T00:00:00+00:00'
+  description: "Apollo Chief Economist Torsten Slok joins us to kick off a series\
+    \ of conversations on the key trends expected to shape private markets investing\
+    \ in 2027. In this episode, Torsten discusses the Fed\u2019s latest interest rate\
+    \ hike and why, with inflation still running above target, rates may stay higher\
+    \ for longer (but maybe not higher from here). He also unpacks emerging risks\
+    \ to the AI spending boom, why he worries the Fed could repeat the ECB\u2019s\
+    \ 2011 \u201Cmistake,\u201D as well as his top book pick of the year. To learn\
+    \ more about Torsten\u2019s views on the year ahead, explore his recently launched\
+    \ outlook at apollo.com/outlook. There you will also find 2027 viewpoints by asset\
+    \ class and geography starting in January."
+  image: https://i.scdn.co/image/ab6765630000ba8a08cd5198aa926a24b95d9b2a
+  path: https://open.spotify.com/episode/3a7q6yNdZZTgqQhc2J3DqA
+  title: "Viewpoint 2027: Torsten Slok\u2019s Macro Outlook"
+- author: Flirting with Models
+  categories:
+  - Podcasts
+  - Quant
+  date: '2026-12-14T00:00:00+00:00'
+  description: 'In this episode, I speak with Ori Ben-Akiva, Director of Core and
+    Total Return within Systematic at Man Group.Ori joined Man in the late 1990s,
+    when it was a roughly 20-person firm running mostly market-neutral strategies.
+    That gave him a front-row seat to the rise of quant equity and to some of its
+    most painful stretches, none more so than the Quant Winter of 2018 through 2020.That
+    Winter is the subject of Ori''s recent paper, which asks how much of systematic
+    equity managers'' active return was really just generic factor exposure, and how
+    that reliance changed before, during, and after.The paper doesn''t spare Man Numeric,
+    and neither do we. We dig into what worked, what didn''t, why Ori''s team changed
+    course rather than ride out the pain, and whether their now near-zero factor exposure
+    means what it appears to mean.But leaving generic factors behind is easier said
+    than done. A concentrated index tightens the long-only constraint, tracking error
+    targets can be hard to hit without factor bets, and so we explore whether active
+    extension offers a way out.All of which raises the question in the paper''s title:
+    who''s ready for the next winter?Please enjoy my conversation with Ori Ben-Akiva.'
+  image: https://i.scdn.co/image/ab6765630000ba8a4a278d001b891eafd6da0ded
+  path: https://open.spotify.com/episode/2NNOdo6QG2VGx8Bk0Nj3zP
+  title: "Ori Ben-Akiva \u2013\_Preparing for the Next Quant Winter (S8E2)"
+- author: Market Makers
   categories: *id004
+  date: '2026-12-13T00:00:00+00:00'
+  description: "Como uma jovem rejeitada numa sele\xE7\xE3o de est\xE1gio chegou ao\
+    \ comando do Tesouro Nacional? E o que algu\xE9m que esteve no centro das decis\xF5\
+    es econ\xF4micas do Brasil aprendeu sobre poder, lideran\xE7a e os problemas que\
+    \ impedem o pa\xEDs de avan\xE7ar?No novo epis\xF3dio do Salom\xE3o Entrevista,\
+    \ Thiago Salom\xE3o recebe Ana Paula Vescovi, ex-secret\xE1ria do Tesouro Nacional,\
+    \ ex-secret\xE1ria-executiva do Minist\xE9rio da Fazenda e ex-economista-chefe\
+    \ do Santander Brasil, para uma conversa sobre sua hist\xF3ria de vida, carreira,\
+    \ fam\xEDlia e os bastidores de algumas das maiores crises econ\xF4micas e pol\xED\
+    ticas brasileiras.Nascida em Colatina, no interior do Esp\xEDrito Santo, Ana Paula\
+    \ cresceu numa fam\xEDlia de professores, cercada por livros, educa\xE7\xE3o e\
+    \ discuss\xF5es sobre o futuro do pa\xEDs.Aos 15 anos, j\xE1 havia passado no\
+    \ vestibular de engenharia. Anos depois, foi rejeitada numa sele\xE7\xE3o para\
+    \ est\xE1gio por uma avalia\xE7\xE3o m\xE9dica. O destino reservou um encontro\
+    \ surpreendente com o presidente da mesma empresa durante uma viagem de avi\xE3\
+    o.Mas sua trajet\xF3ria tomaria um rumo completamente diferente.Ela se tornou\
+    \ uma das principais figuras da gest\xE3o econ\xF4mica brasileira, participou\
+    \ da transforma\xE7\xE3o das contas p\xFAblicas do Esp\xEDrito Santo, comandou\
+    \ o Tesouro Nacional durante a crise de 2016 e enfrentou os desafios da greve\
+    \ dos caminhoneiros de 2018.Nesta conversa, voc\xEA vai descobrir:- Como a educa\xE7\
+    \xE3o e a curiosidade moldaram a personalidade de Ana Paula Vescovi.- A hist\xF3\
+    ria surpreendente de sua rejei\xE7\xE3o num est\xE1gio e o encontro com o presidente\
+    \ da empresa.- Como uma economista de 23 anos conseguiu seu primeiro cargo de\
+    \ lideran\xE7a no setor p\xFAblico.- A import\xE2ncia da frase \u201CVoc\xEA vai\
+    \ longe\u201D, que ouviu de Paulo Hartung.- Os bastidores do Tesouro Nacional\
+    \ durante o impeachment de Dilma Rousseff e a crise econ\xF4mica de 2016.- Como\
+    \ foram tomadas decis\xF5es durante a greve dos caminhoneiros de 2018.- Por que\
+    \ Ana Paula acredita que o Estado brasileiro est\xE1 capturado por grupos de interesses.-\
+    \ O que diferencia a gest\xE3o p\xFAblica da gest\xE3o de grandes empresas privadas.-\
+    \ O papel da confian\xE7a, da reputa\xE7\xE3o e da comunica\xE7\xE3o na constru\xE7\
+    \xE3o de uma carreira.- Como ela conciliou maternidade, fam\xEDlia e uma trajet\xF3\
+    ria profissional de grandes responsabilidades.- Por que acredita que o Brasil\
+    \ precisa reconstruir seus valores e suas institui\xE7\xF5es.- E o que ainda resta\
+    \ da menina curiosa que assistia ao Jornal Nacional com os pais no interior do\
+    \ Esp\xEDrito Santo.Mais do que uma entrevista sobre economia, esta \xE9 uma conversa\
+    \ sobre escolhas, responsabilidade, empatia e o verdadeiro significado de construir\
+    \ um legado.Assista \xE0 primeira entrevista com a Ana Paula Vescovi no Market\
+    \ Makers: https://www.youtube.com/watch?v=wNRTs2-iua4\U0001F3A5 Confira todos\
+    \ os epis\xF3dios do Salom\xE3o Entrevista:https://www.youtube.com/playlist?list=PLGcLcmgc3Adw\U0001F4CC\
+    \ Inscreva-se no canal e ative as notifica\xE7\xF5es para n\xE3o perder nenhum\
+    \ epis\xF3dio!\U0001F4E2Apoie o Market Makers e ajude a fortalecer o mercado de\
+    \ capitais no Brasil! Clique no link e torne-se membro do nosso canal por apenas\
+    \ R$11,99 por m\xEAs: https://www.youtube.com/channel/UCwZwvDC6f0WhcVTG-3aBUTQ/join\U0001F4E9\
+    Entre para nossa newsletter gratuita: https://lp.mmakers.com.br/newsletter_gratuita?xpromo=MI-COMP-YT-DESCRICAO-MM-X\U0001F4E2\
+    \ Anuncie sua marca no Market Makers: comercial@mmakers.com.br\U0001F4DABiblioteca\
+    \ Market Makers: https://lp.mmakers.com.br/biblioteca/?xpromo=MI-COMP-YT-DESCRICAO-MM-X-\
+    \ - - - - - - - -Salom\xE3o Entrevista: Ana Paula VescoviEdi\xE7\xE3o: Igor Conrado\
+    \ e Pedro PereiraCapta\xE7\xE3o: Renan Moncoski#AnaPaulaVescovi #SalomaoEntrevista\
+    \ #MarketMakers"
+  image: https://i.scdn.co/image/ab6765630000ba8a9157faa0676b5fc0d9b27e4a
+  path: https://open.spotify.com/episode/0wIsQT4PhoYSYWNzJQv7vY
+  title: "O QUE REALMENTE EST\xC1 IMPEDINDO O BRASIL DE CRESCER? | ANA PAULA VESCOVI"
+- author: The Psychology of Money with Morgan Housel
+  categories:
+  - Podcasts
+  date: '2026-12-11T00:00:00+00:00'
+  description: Thinking about what made Warren Buffett great, and things he did anyone
+    can implement in their own life. This episode is brought to you by Davis Advisors.
+    To learn more, visit https://www.davisadvisors.com/.Before investing, you should
+    carefully consider the investment objectives, risks, charges, and expenses. The
+    prospectus or Form ADV, as applicable, contains this and other information. You
+    can obtain a current prospectus or Form ADV by calling 800-279-2279. Investing
+    involves risks including possible loss of principal.
+  image: https://i.scdn.co/image/ab6765630000ba8a54b46478969078f1a3d72e72
+  path: https://open.spotify.com/episode/6LKjXQ6reYNI5tYFhe9C3P
+  title: The Warren Buffett Episode
+- author: Marques Brownlee
+  categories: *id005
   date: '2026-12-09T19:40:07+00:00'
   description: MKBHQ Internet
   image: https://i2.ytimg.com/vi/E-LHnS-93Do/hqdefault.jpg
   path: https://www.youtube.com/shorts/E-LHnS-93Do
   title: 10Gbps!
 - author: The Overshoot
-  categories: &id005
-  - Macro
-  - Newsletters
+  categories: *id006
   date: '2026-12-07T23:08:49+00:00'
   description: The U.S. job market is the strongest/tightest it has been since at
     least the summer of 2024. Wage growth is beginning to reaccelerate. And underlying
@@ -560,17 +743,8 @@
   image: https://substackcdn.com/image/fetch/$s_!xOqq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc1d3fd8-70d1-46d4-9930-c38e9f23e549_3200x2885.png
   path: https://theovershoot.co/p/no-more-excuses
   title: No More Excuses
-- author: The Overshoot
-  categories: *id005
-  date: '2026-11-12T09:06:44+00:00'
-  description: Incumbents have gotten brutalized in two back-to-back U.S. elections
-    despite benign economic conditions. Surveys imply that voters&#8217; prioritization
-    of inflation over unemployment could explain things.
-  image: https://substackcdn.com/image/fetch/$s_!g5C3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73fdfc27-e42a-4580-a5dc-b30ebf1a28d4_3201x2845.png
-  path: https://theovershoot.co/p/the-midterms-message-for-the-fed
-  title: "The Midterms\u2019 Message for the Fed: Hike"
 - author: Apricitas Economics
-  categories: &id006
+  categories: &id007
   - Macro
   - Newsletters
   date: '2026-10-25T17:30:53+00:00'
@@ -580,10 +754,42 @@
   path: https://www.apricitas.io/p/how-canada-is-decoupling-from-the
   title: How Canada is Decoupling From the US
 - author: Apricitas Economics
-  categories: *id006
+  categories: *id007
   date: '2026-09-27T14:01:59+00:00'
   description: America is Losing Hundreds of Thousands of Jobs in Media, Film & the
     Arts. How Much is AI to Blame?
   image: https://substackcdn.com/image/fetch/$s_!oz9x!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F999e3450-1df3-457d-8715-5e2e46d5121c_2886x1843.png
   path: https://www.apricitas.io/p/ai-and-the-fall-of-the-creative-class
   title: AI and the Fall? of the Creative Class
+- author: The Journal.
+  categories: &id008
+  - Podcasts
+  date: '2025-08-14T00:00:00+00:00'
+  description: "Derek Mobley spent years applying for jobs online after he got laid\
+    \ off. After more than 100 rejections, he started to wonder whether Workday \u2013\
+    \ the popular online recruiting platform \u2013 was to blame. Now, Mobley is suing\
+    \ Workday, alleging that the company\u2019s hiring algorithm discriminated against\
+    \ him. Derek shares his experience, and WSJ\u2019s Lauren Weber explains how his\
+    \ lawsuit got this far. Annie Minoff hosts. Further Listening: AI Is Coming for\
+    \ Entry-Level Jobs What's the Worst AI Can Do? This Team Is Finding Out. Sign\
+    \ up for WSJ\u2019s free What\u2019s News newsletter.\_  Learn more about your\
+    \ ad choices. Visit megaphone.fm/adchoices"
+  image: https://i.scdn.co/image/ab6765630000ba8afed98c4fdc504416141e9409
+  path: https://open.spotify.com/episode/6lE8ZwIJhqUQujh8xGQyPv
+  title: Is an Algorithm Blocking Your Job Search? One Man Is Trying to Find Out.
+- author: The Journal.
+  categories: *id008
+  date: '2025-08-13T00:00:00+00:00'
+  description: "President Trump has called for the resignation of Intel\u2019s CEO,\
+    \ Lip-Bu Tan. Tan played a key role in building up China\u2019s chip industry,\
+    \ earning him the nickname \u201CMr. Chip.\u201D Now his ties to China have opened\
+    \ him up to criticism, just as he\u2019s struggling to turn Intel\u2019s business\
+    \ around. WSJ\u2019s Stu Woo explains how Tan attracted the President\u2019s attention,\
+    \ and what it says about the ongoing U.S.-China tech rivalry. Annie Minoff hosts.Further\
+    \ Listening: - The Chip Business Is Booming. Why Isn't Intel?- Why Washington\
+    \ Went to Wall Street to Revive the Chips Industry - The U.S. Wants American-Made\
+    \ Chips. Can Intel Deliver?Sign up for WSJ\u2019s free What\u2019s News newsletter.\
+    \  Learn more about your ad choices. Visit megaphone.fm/adchoices"
+  image: https://i.scdn.co/image/ab6765630000ba8afed98c4fdc504416141e9409
+  path: https://open.spotify.com/episode/6GFarbvdU5O14csxmOxIzG
+  title: "How Intel\u2019s CEO Became a Political Liability"
