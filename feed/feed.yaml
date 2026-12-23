@@ -2,7 +2,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-22T23:17:46.632080'
+  date: '2026-12-23T06:22:43.395335'
   description: "O Relat\xF3rio Focus resume as estat\xEDsticas calculadas considerando\
     \ as expectativas de mercado coletadas at\xE9 a sexta-feira anterior \xE0 sua\
     \ divulga\xE7\xE3o. Ele \xE9 divulgado toda segunda-feira. O relat\xF3rio traz\
@@ -16,7 +16,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-22T23:17:46.632073'
+  date: '2026-12-23T06:22:43.395330'
   description: "O Relat\xF3rio de Pol\xEDtica Monet\xE1ria (RPM) apresenta as diretrizes\
     \ das pol\xEDticas adotadas pelo Copom e sua avalia\xE7\xE3o da evolu\xE7\xE3\
     o recente e das perspectivas da economia, especialmente as proje\xE7\xF5es de\
@@ -33,7 +33,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-22T23:17:46.632026'
+  date: '2026-12-23T06:22:43.395308'
   description: "<div class=\"ExternalClass1ECE00D8BEE641DC94AA66C88685797F\"><p>\u200B\
     O ambiente externo mantem-se adverso, em fun\xE7\xE3o do prolongamento dos conflitos\
     \ armados no Oriente M\xE9dio, com impactos altistas sobre o pre\xE7o do petr\xF3\
@@ -125,7 +125,7 @@
   categories:
   - Bacen
   - BC
-  date: '2026-12-22T23:17:46.632016'
+  date: '2026-12-23T06:22:43.395274'
   description: "<div id=\"atacompleta\"><div id=\"ataconteudo\"><h3 class=\"secao\"\
     >A) Atualiza\xE7\xE3o da conjuntura econ\xF4mica e do cen\xE1rio do Copom<sup>1</sup></h3><p\
     \ class=\"paragrafo\">1. O ambiente externo mant\xE9m-se adverso em fun\xE7\xE3\
@@ -408,7 +408,7 @@
   path: https://fetchrss.com
   title: Feed does not exists
 - author: Brazil Journal - Latest news
-  categories: &id002
+  categories: &id001
   - Economia
   date: '2026-12-22T19:54:00+00:00'
   description: "O Magazine Luiza fechou um acordo com o Banco do Brasil para alongar\
@@ -419,43 +419,8 @@
   image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
   path: https://braziljournal.com/magalu-alonga-divida-de-r-2-bi-com-bb-e-mira-maior-share-no-varejo
   title: "Magalu alonga d\xEDvida de R$ 2 bi com BB e mira maior share no varejo"
-- author: ArjanCodes
-  categories: &id001
-  - Tech
-  - Code
-  - Youtube
-  date: '2026-12-22T16:00:13+00:00'
-  description: 'A thread per task, the agent does the work, I approve, it opens a
-    pull request and merges it.
-
-
-    Full video: https://youtu.be/rwg_FHx0fJg'
-  image: https://i4.ytimg.com/vi/K0pzfLTsNGw/hqdefault.jpg
-  path: https://www.youtube.com/shorts/K0pzfLTsNGw
-  title: 'How I work with coding agents now: one thread per task'
-- author: ArjanCodes
-  categories: *id001
-  date: '2026-12-22T16:00:04+00:00'
-  description: "Last week I told you I'm switching from VS Code to T3 Code, and that\
-    \ ruffled quite a few feathers. Some of you unsubscribed on the spot. Others asked\
-    \ whether I'm becoming a vibe coder, or whether quality still matters on this\
-    \ channel.\n\nIn this video, I explain why I stayed away from AI for so long and\
-    \ what I found after a month of agentic programming. More importantly, I tell\
-    \ you what I'm going to do with this channel, so you can decide for yourself whether\
-    \ you still want to watch.\n\n\U0001F3A5 Last week's video: T3 Code: https://youtu.be/rwg_FHx0fJg.\n\
-    \n\U0001F4C4 RuntimeWire: OpenAI pauses EIM1: https://runtimewire.com/article/openai-pauses-nearly-all-eim1-use-after-chip-optimization-experiment.\n\
-    \n\U0001F916 The Coding Agent Guide (free): build software with AI that stays\
-    \ easy to work on: https://arjan.codes/agentguide.\n\n\U0001F4AC Join my Discord\
-    \ server: https://discord.arjan.codes.\n\n\u2328\uFE0F Keyboard I\u2019m using:\
-    \ https://amzn.to/49YM97v.\n\n\U0001F516 Chapters:\n0:00 Intro\n0:54 Why I stayed\
-    \ away from AI\n3:16 A month of agentic programming\n4:50 What this channel is\
-    \ about\n5:43 Three principles\n7:25 Should you stay?\n\n#arjancodes #softwaredesign\
-    \ #agenticprogramming"
-  image: https://i3.ytimg.com/vi/Baf16HEMEnk/hqdefault.jpg
-  path: https://www.youtube.com/watch?v=Baf16HEMEnk
-  title: I Owe You an Explanation
 - author: CFA Institute Research and Policy Center
-  categories: &id003
+  categories: &id002
   - CFA
   date: '2026-12-22T12:00:00+00:00'
   description: ''
@@ -463,7 +428,7 @@
   path: https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/how-to-compare-tracking-error-across-asset-classes
   title: 'Active Risk Intensity: How to Compare Tracking Error Across Asset Classes'
 - author: Brazil Journal - Latest news
-  categories: *id002
+  categories: *id001
   date: '2026-12-22T09:50:00+00:00'
   description: "A renda fixa americana n\xE3o \xE9 o CDI, mas para quem se convenceu\
     \ de que precisa ter parte do patrim\xF4nio em d\xF3lar, este \xE9 um bom ponto\
@@ -475,49 +440,15 @@
   image: https://braziljournal.com/wp-content/uploads/2022/06/cropped-favicon-512-512.png
   path: https://braziljournal.com/galapagos-ve-bom-ponto-de-entrada-na-renda-fixa-americana
   title: "Galapagos v\xEA bom ponto de entrada na renda fixa americana"
-- author: Marques Brownlee
-  categories: &id004
-  - Tech
-  - Youtube
-  date: '2026-12-21T22:27:23+00:00'
-  description: 'There is actually a full list: https://swipeblocked.com/'
-  image: https://i4.ytimg.com/vi/_9Jn2j6tcO0/hqdefault.jpg
-  path: https://www.youtube.com/shorts/_9Jn2j6tcO0
-  title: Santa IS Real
 - author: CFA Institute Research and Policy Center
-  categories: *id003
+  categories: *id002
   date: '2026-12-21T12:00:00+00:00'
   description: ''
   image: null
   path: https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/accredited-investor-education
   title: 'Accredited Investor Education: How to Verify Private Market Claims'
-- author: Marques Brownlee
-  categories: *id004
-  date: '2026-12-19T02:11:29+00:00'
-  description: 'Should''ve seen this coming.
-
-
-    Protect your new iPhone Duo with dbrand at http://dbrand.com/iphone-duo
-
-
-    MKBHD Merch: http://shop.MKBHD.com
-
-
-    Playlist of MKBHD Intro music: https://goo.gl/B3AWV5
-
-
-    ~
-
-    http://twitter.com/MKBHD
-
-    http://instagram.com/MKBHD
-
-    http://facebook.com/MKBHD'
-  image: https://i2.ytimg.com/vi/565uU9YEP18/hqdefault.jpg
-  path: https://www.youtube.com/watch?v=565uU9YEP18
-  title: I'm Sorry for Starting This
 - author: The Overshoot
-  categories: &id005
+  categories: &id003
   - Macro
   - Newsletters
   date: '2026-12-18T13:12:56+00:00'
@@ -546,7 +477,7 @@
   path: https://libertystreeteconomics.newyorkfed.org/2026/12/creating-tokenized-money/
   title: Creating Tokenized Money
 - author: The Overshoot
-  categories: *id005
+  categories: *id003
   date: '2026-12-07T23:08:49+00:00'
   description: The U.S. job market is the strongest/tightest it has been since at
     least the summer of 2024. Wage growth is beginning to reaccelerate. And underlying
@@ -555,7 +486,7 @@
   path: https://theovershoot.co/p/no-more-excuses
   title: No More Excuses
 - author: Apricitas Economics
-  categories: &id006
+  categories: &id004
   - Macro
   - Newsletters
   date: '2026-10-25T17:30:53+00:00'
@@ -565,7 +496,7 @@
   path: https://www.apricitas.io/p/how-canada-is-decoupling-from-the
   title: How Canada is Decoupling From the US
 - author: Apricitas Economics
-  categories: *id006
+  categories: *id004
   date: '2026-09-27T14:01:59+00:00'
   description: America is Losing Hundreds of Thousands of Jobs in Media, Film & the
     Arts. How Much is AI to Blame?
