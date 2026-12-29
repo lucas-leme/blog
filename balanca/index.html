@@ -166,10 +166,6 @@ nav button{padding:10px 4px}
   <div class="panel" id="drive">
     <h2>Google Drive</h2>
     <p id="g-state" role="status"></p>
-    <div id="g-setup" hidden>
-      <label>ID do cliente do Google<input id="g-id" type="text" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="termina em .apps.googleusercontent.com"></label>
-      <button type="button" id="g-save">Salvar ID</button>
-    </div>
     <div class="row"><button type="button" class="pri" id="g-sync">Entrar com o Google</button><a class="btn" id="g-open" target="_blank" rel="noopener" hidden>Abrir pasta</a><button type="button" id="g-out" hidden>Desconectar</button></div>
     <p class="mut">O site cria a pasta "Minha balança", com uma planilha de resumo e um arquivo JSONL por ano, uma linha por pesagem, com tudo que a balança mandou. Antes de cada gravação ele faz um backup; uma pesagem apagada ainda fica nas cópias até elas serem trocadas. Ele só enxerga o que ele mesmo cria; o resto do seu Drive fica fora do alcance.</p>
   </div>
@@ -618,7 +614,7 @@ async function connect(all) {
 
 
 // ---- Google Drive: login no navegador, escopo drive.file (só arquivos criados por este site)
-const CLIENT_ID = ''; // ID público do cliente OAuth. Vazio: a tela de Ajustes pede.
+const CLIENT_ID = ''; // ID público do cliente OAuth. Vem de client_id.txt no build.
 const Drive = (() => {
   const SCOPE = 'https://www.googleapis.com/auth/drive.file', SH = 'https://sheets.googleapis.com/v4/spreadsheets', DR = 'https://www.googleapis.com/drive/v3/files', UP = 'https://www.googleapis.com/upload/drive/v3/files', TAB = 'Pesagens';
   let token = null, until = 0, busy = null, msg = '';
@@ -744,7 +740,7 @@ const Drive = (() => {
   }
   function run(login) {
     if (busy) return busy;
-    if (!cid()) { tab('ajustes'); msg = 'Falta o ID do cliente do Google. É um passo único.'; show(); return Promise.resolve(); }
+    if (!cid()) { tab('ajustes'); show(); return Promise.resolve(); }
     busy = (async () => {
       try { if (!token || Date.now() > until) { if (!login) return; msg = 'Abrindo o login do Google.'; show(); await signIn(); } msg = 'Salvando no Drive.'; show(); await sync(); db.on = 1; save(); msg = ''; render(); }
       catch (e) { msg = e.message; log('drive: ' + e.message); }
@@ -754,13 +750,12 @@ const Drive = (() => {
   function show() {
     const live = token && Date.now() < until, n = pending(), st = busy ? 'busy' : !db.on ? 'off' : n || msg ? 'wait' : 'ok';
     $('chip').dataset.s = st; $('chip').lastElementChild.textContent = { busy: 'Salvando', off: 'Conectar Drive', wait: n ? `Salvar ${n} no Drive` : 'Ver Drive', ok: 'No Drive' }[st];
-    $('g-setup').hidden = !!cid();
-    $('g-state').textContent = msg || (!cid() ? 'Cole o ID do cliente para ligar o login do Google.' : !db.on ? 'Entre com o Google para salvar cada medida no seu Drive.' : n ? `${n} ${n === 1 ? 'mudança espera' : 'mudanças esperam'} para ir ao Drive.` : 'Tudo salvo na pasta "Minha balança".');
+    $('g-state').textContent = msg || (!cid() ? 'O login do Google ainda não foi ligado neste site. As medidas ficam no aparelho.' : !db.on ? 'Entre com o Google para salvar cada medida no seu Drive.' : n ? `${n} ${n === 1 ? 'mudança espera' : 'mudanças esperam'} para ir ao Drive.` : 'Tudo salvo na pasta "Minha balança".');
     $('g-sync').textContent = !db.on ? 'Entrar com o Google' : live ? 'Sincronizar agora' : 'Entrar e sincronizar'; $('g-sync').disabled = !cid() || !!busy;
     $('g-open').hidden = !db.dir; if (db.dir) $('g-open').href = 'https://drive.google.com/drive/folders/' + encodeURIComponent(db.dir); $('g-out').hidden = !db.on;
   }
   function out() { if (token && window.google) google.accounts.oauth2.revoke(token, () => {}); token = null; delete db.on; msg = 'Desconectado. Os arquivos continuam no seu Drive.'; save(); show(); }
-  return { push: () => db.on ? run(false) : show(), login: () => run(true), show, out, ready: () => { if (cid()) loadG().catch(e => { msg = e.message; show(); }); }, setId: v => { db.cid = v; save(); msg = ''; Drive.ready(); show(); } };
+  return { push: () => db.on ? run(false) : show(), login: () => run(true), show, out, ready: () => { if (cid()) loadG().catch(e => { msg = e.message; show(); }); } };
 })();
 
 // ---- Garmin: lê o resumo no repositório privado do GitHub, com um token só de leitura guardado neste aparelho
@@ -961,8 +956,7 @@ $('csv').onclick = () => share(csv(), 'balanca');
 $('rawjson').onclick = () => { if (!db.items.length) { $('dmsg').textContent = 'Ainda não há medidas.'; return; } share(db.items.map(e => JSON.stringify(Core.toDoc(e, profAt(e), (db.raw || []).find(r => r.ts === e.ts)))).join('\n') + '\n', 'balanca', 'jsonl'); if (db.on) $('dmsg').textContent = 'As mensagens originais já enviadas ficam no arquivo pesagens do ano, na pasta "Minha balança".'; };
 $('csvcopy').onclick = () => copy(csv(), $('dmsg')); $('imp').onclick = () => $('impf').click();
 $('impf').onchange = async () => { const f = $('impf').files[0]; if (!f) return; try { const L = Core.fromCSV(await f.text()), k = L.filter(e => add(e, false)).length; $('dmsg').textContent = `${k} de ${L.length} medidas importadas.`; } catch (e) { $('dmsg').textContent = e.message; } $('impf').value = ''; };
-$('chip').onclick = () => db.on ? Drive.login() : tab('ajustes'); $('g-sync').onclick = () => Drive.login(); $('g-out').onclick = () => Drive.out();
-$('g-save').onclick = () => { const v = $('g-id').value.trim(); if (/^[\w-]+\.apps\.googleusercontent\.com$/.test(v)) Drive.setId(v); else $('g-state').textContent = 'Esse não parece um ID do cliente. Ele termina em .apps.googleusercontent.com.'; };
+$('chip').onclick = () => Drive.login(); $('g-sync').onclick = () => Drive.login(); $('g-out').onclick = () => Drive.out();
 const bt = () => { $('nobt').hidden = !!navigator.bluetooth; $('connect').disabled = !navigator.bluetooth; }; bt(); [300, 1500, 4000].forEach(t => setTimeout(bt, t)); // a extensão pode entrar depois
 let rw = innerWidth; addEventListener('resize', () => { if (innerWidth !== rw) { rw = innerWidth; render(); } });
 fillP(); Garmin.wire(); tab('painel'); Drive.show(); Drive.ready();
