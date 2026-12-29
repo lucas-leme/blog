@@ -71,6 +71,14 @@ header,main{padding-left:16px;padding-right:16px}header{padding-top:10px;padding
 input,select{background:#121416;border-color:#4a5055}.steps{padding-left:20px}.scale{text-align:left}.scale .huge{font-size:clamp(120px,40vw,200px);font-weight:800;letter-spacing:-.03em;line-height:.9;margin:14px 0 22px}.scale .huge small{font-size:.16em;font-stretch:100%;font-weight:600;color:var(--mut)}#medir{border-top:0}
 nav{background:#000}nav button{font-weight:500}nav button[aria-current]{color:var(--acc);font-weight:700}.empty h2{font-size:32px;font-weight:800;font-stretch:80%}
 @media (max-width:359px){.cmp th,.cmp td{padding-left:6px}.cmp td{font-size:18px}.cmp tbody th{font-size:14px}.read{gap:9px;font-size:13px}}
+
+.an{padding:22px 0 26px;border-bottom:1px solid var(--line)}.an h2{margin-bottom:12px}.big{font-stretch:72%;font-weight:800;font-size:clamp(32px,9.6vw,48px);line-height:1.02;letter-spacing:-.015em;font-variant-numeric:tabular-nums;margin:0 0 14px}.an .mut{max-width:62ch}
+.bars{display:flex;gap:5px;height:30px;margin:4px 0 12px}.bars i{flex:1;max-width:10px;background:#34383c}.bars i.on{background:var(--acc)}
+.rg{position:relative;height:26px;margin:0 0 12px;background:linear-gradient(#5b6065,#5b6065) 50% 0/1px 100% no-repeat,linear-gradient(#2c2f33,#2c2f33) 0 50%/100% 1px no-repeat}.rg i{position:absolute;top:9px;height:8px;background:#6b7177}.rg b{position:absolute;top:3px;width:4px;height:20px;margin-left:-2px;background:#e4e7ea}.rg.on i{background:#3f7393}.rg.on b{background:var(--acc)}
+.two{margin-top:8px}.two tr:last-child>*{border-bottom:0}.two td{color:var(--ink);font-weight:700}#a-suor .cmp{margin-bottom:12px}#a-suor thead th:first-child{font-size:13px;font-weight:500;color:var(--mut)}#a-suor td:nth-child(3){color:#c9cdd1;font-weight:500}#a-suor td.ch{color:var(--acc);font-weight:700}
+.seg3{display:flex;gap:20px;margin-bottom:2px}.seg3 button{border:0;border-radius:0;background:none;padding:0;color:var(--mut);font-size:15px;font-weight:500;min-height:44px}.seg3 [aria-pressed=true]{color:var(--ink);font-weight:700;box-shadow:inset 0 -3px var(--acc)}
+.fr{display:grid;grid-template-columns:86px minmax(0,1fr) 74px;column-gap:12px;align-items:center;padding:12px 0 8px;border-bottom:1px solid var(--line)}.fr .nm{color:var(--ink);font-size:15px;font-weight:500}.fr .nm small{display:block;color:var(--mut);font-size:13px;font-weight:400}.fr .rg{margin:0}.fr>b{text-align:right;font-stretch:72%;font-size:20px;font-weight:600;color:#a3a8ad;font-variant-numeric:tabular-nums}.fr.on>b{color:var(--acc);font-weight:800}.fr .vd{grid-column:2/-1;font-size:13px;color:var(--mut);margin-top:2px}.fr+.mut{margin-top:14px}
+nav button{padding:10px 4px}
 </style>
 </head>
 <body>
@@ -96,6 +104,22 @@ nav{background:#000}nav button{font-weight:500}nav button[aria-current]{color:va
 
     <details class="panel" id="table"><summary>Todas as medidas</summary><div id="list"></div></details>
   </div>
+</section>
+
+<section id="tab-analise" aria-label="Análise" hidden>
+  <div class="demo" id="demobar2" hidden><span>Dados de exemplo</span></div>
+  <div class="an" id="a-cal"></div>
+  <div class="an" id="a-agua"></div>
+  <div class="an" id="a-suor"></div>
+  <div class="an" id="a-ef"></div>
+  <details class="panel" id="como"><summary>Como é calculado</summary>
+    <p class="mut"><strong>Excesso de calorias.</strong> Inclinação do peso da manhã em 28 dias vezes 7.400 kcal por kg. É o que o corpo guardou, então já desconta o gasto. Hall e Chow 2011; Sanghvi e outros 2015.</p>
+    <p class="mut"><strong>Repouso e treinos.</strong> Repouso: 500 + 22 por kg de massa magra (Cunningham 1980). Treinos: calorias líquidas do Garmin vezes 0,72, porque o corpo compensa em média 28% do gasto (Careau e outros 2021). A ingestão tem margem de uns 600 kcal.</p>
+    <p class="mut"><strong>Inchaço.</strong> Peso de hoje menos a tendência dos 28 dias anteriores, em desvios da sua própria variação (Cheuvront e outros 2004). A impedância só ajuda a interpretar: ela não mede litros nem detecta desidratação depois do treino (Wagner 2022).</p>
+    <p class="mut"><strong>Suor.</strong> Medido: 90% da perda de peso entre a pesagem antes e a de depois, sem contar o que você bebeu. Sem as duas pesagens, vale a estimativa do Garmin, que errou cerca de um terço num teste de outro modelo.</p>
+    <p class="mut"><strong>Efeito dos treinos.</strong> Regressão ajustada pelos seus dias anteriores, sono, estresse, dia da semana e tendência, com intervalo de 90%. "Provável" exige passar num corte para muitas contas, num teste com a manhã antes do treino e numa conta só com dias parecidos. Sem sorteio, não prova causa (Daza 2018). Álcool e jantar tarde não estão nos dados e podem confundir.</p>
+    <p class="mut">Uso pessoal, sem valor clínico.</p>
+  </details>
 </section>
 
 <section id="tab-pesar" aria-label="Medir" hidden>
@@ -149,6 +173,14 @@ nav{background:#000}nav button{font-weight:500}nav button[aria-current]{color:va
     <div class="row"><button type="button" class="pri" id="g-sync">Entrar com o Google</button><a class="btn" id="g-open" target="_blank" rel="noopener" hidden>Abrir pasta</a><button type="button" id="g-out" hidden>Desconectar</button></div>
     <p class="mut">O site cria a pasta "Minha balança", com uma planilha de resumo e um arquivo JSONL por ano, uma linha por pesagem, com tudo que a balança mandou. Antes de cada gravação ele faz um backup; uma pesagem apagada ainda fica nas cópias até elas serem trocadas. Ele só enxerga o que ele mesmo cria; o resto do seu Drive fica fora do alcance.</p>
   </div>
+  <form class="panel" id="gform">
+    <h2>Garmin</h2>
+    <p id="gm-state" role="status"></p>
+    <div id="gm-in"><label>Repositório privado<input id="gm-repo" type="text" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="usuario/garmin-dados"></label>
+    <label>Token do GitHub, só de leitura<input id="gm-tok" type="password" autocomplete="off" placeholder="github_pat_"></label></div>
+    <div class="row"><button type="submit" class="pri" id="gm-save">Ligar o Garmin</button><button type="button" id="gm-out" hidden>Desligar</button></div>
+    <p class="mut">O token fica só neste aparelho. Crie um que leia apenas esse repositório.</p>
+  </form>
   <div class="panel">
     <h2>Seus dados</h2>
     <div class="row"><button type="button" id="editp">Editar perfil e meta</button><button type="button" id="csv">Exportar CSV</button><button type="button" id="csvcopy">Copiar CSV</button><button type="button" id="rawjson">Exportar JSONL</button><button type="button" id="imp">Importar CSV</button></div>
@@ -170,6 +202,7 @@ nav{background:#000}nav button{font-weight:500}nav button[aria-current]{color:va
 </main>
 <nav aria-label="Seções">
   <button type="button" data-t="painel">Painel</button>
+  <button type="button" data-t="analise">Análise</button>
   <button type="button" data-t="pesar">Medir</button>
   <button type="button" data-t="ajustes">Ajustes</button>
 </nav>
@@ -407,7 +440,39 @@ const Core = (() => {
     const m = k => pts.reduce((a, p) => a + p[k], 0) / pts.length, mt = m('t'), mv = m('v');
     return pts.reduce((a, p) => a + (p.t - mt) * (p.v - mv), 0) / pts.reduce((a, p) => a + (p.t - mt) ** 2, 0) * 7 * 864e5;
   }
-  return { same, okCm, isoLocal, toDoc, fromDoc, SHEET, toRow, fromRow, avg7, slope, hex, unhex, Decoder, advert, seqFrame, b1, b2, ac02Hello, ac27Hello, wla25, sun, derive, compose, segOk, ohm1, toCSV, fromCSV, findWeight, okSeq, COLS };
+  // ---- Análises. Referências em "Como é calculado", na aba Análise.
+  const med = a => { const s = [...a].sort((x, y) => x - y), n = s.length; return n ? (s[(n - 1) >> 1] + s[n >> 1]) / 2 : NaN; };
+  const mad = a => { const m = med(a); return 1.4826 * med(a.map(x => Math.abs(x - m))); };
+  /** Primeira pesagem de cada dia. */
+  function daily(items) {
+    const M = new Map(); [...items].filter(e => e.kg).sort((a, b) => a.ts - b.ts).forEach(e => { const d = Math.floor((e.ts - new Date(e.ts).getTimezoneOffset() * 60000) / 864e5); if (!M.has(d)) M.set(d, { d, kg: e.kg, ts: e.ts, e }); });
+    return [...M.values()];
+  }
+  /** Energia guardada: inclinação do peso em 28 dias x 7400 kcal/kg, com intervalo de 95%. */
+  function balance(items) {
+    const D = daily(items); if (!D.length) return { need: 20, n: 0 };
+    const end = D[D.length - 1].d, W = D.filter(x => x.d > end - 28), n = W.length, span = end - W[0].d;
+    if (n < 20 || span < 21) return { need: Math.max(20 - n, 22 - span - 1, 1), n };
+    const mt = W.reduce((a, x) => a + x.d, 0) / n, my = W.reduce((a, x) => a + x.kg, 0) / n, S = W.reduce((a, x) => a + (x.d - mt) ** 2, 0), b = W.reduce((a, x) => a + (x.d - mt) * (x.kg - my), 0) / S;
+    const s = Math.max(0.2, Math.sqrt(W.reduce((a, x) => a + (x.kg - my - b * (x.d - mt)) ** 2, 0) / (n - 2))), B = 7400 * b, ep = Math.hypot(7400 * 1.6 * s / Math.sqrt(S), 0.15 * B);
+    return { n, B, lo: B - 1.96 * ep, hi: B + 1.96 * ep };
+  }
+  function theil(P) { const s = []; for (let i = 0; i < P.length; i++) for (let j = i + 1; j < P.length; j++) s.push((P[j].kg - P[i].kg) / (P[j].d - P[i].d)); const b = med(s); return { b, a: med(P.map(p => p.kg - b * p.d)) }; }
+  /** Peso de hoje menos a tendência dos 28 dias anteriores, e o desvio da impedância dos braços e pernas. */
+  function offTrend(items) {
+    const D = daily(items), prev = i => D.filter((x, j) => j < i && x.d >= D[i].d - 28), F = i => { const P = prev(i); if (P.length < 14) return null; const t = theil(P); return D[i].kg - (t.a + t.b * D[i].d); }, last = D.length - 1;
+    if (last < 0) return { need: 15 }; const f = F(last); if (f == null) return { need: 14 - prev(last).length };
+    const H = []; for (let i = last - 1; i >= 0 && D[i].d >= D[last].d - 60; i--) { const q = F(i); if (q != null) H.push(q); }
+    const kg = D[last].kg, sd = H.length >= 14 ? Math.max(mad(H), 0.005 * kg) : 0.007 * kg, imp = x => segOk(x.e.seg) ? x.e.seg.slice(1, 5).reduce((a, v) => a + Math.log(v), 0) / 4 : null;
+    const I = prev(last).map(imp).filter(v => v != null), now = imp(D[last]); let zi = null; if (now != null && I.length >= 10) zi = (now - med(I)) / Math.max(mad(I), 0.01);
+    return { f, z: f / sd, zi, ts: D[last].ts, kg };
+  }
+  /** Suor medido: pesagem até 2 h antes e até 90 min depois do treino. 10% da perda é respiração e metabolismo. */
+  function sweat(a, items) {
+    const t0 = +new Date(a.inicio), t1 = t0 + a.min * 60000, W = items.filter(e => e.kg).sort((x, y) => x.ts - y.ts), pre = W.filter(e => e.ts <= t0 + 6e5 && e.ts >= t0 - 72e5).pop(), pos = W.find(e => e.ts >= t1 - 6e5 && e.ts <= t1 + 54e5 && e !== pre);
+    if (!pre || !pos || pos.ts <= pre.ts) return null; const dm = pre.kg - pos.kg; return { l: 0.9 * dm, pct: 100 * dm / pre.kg };
+  }
+  return { med, mad, daily, balance, offTrend, sweat, same, okCm, isoLocal, toDoc, fromDoc, SHEET, toRow, fromRow, avg7, slope, hex, unhex, Decoder, advert, seqFrame, b1, b2, ac02Hello, ac27Hello, wla25, sun, derive, compose, segOk, ohm1, toCSV, fromCSV, findWeight, okSeq, COLS };
 })();
 if (typeof module !== 'undefined') module.exports = Core;
 </script>
@@ -522,9 +587,9 @@ async function connect(all) {
   let dev;
   try {
     const opt = all ? { acceptAllDevices: true, optionalServices: SVC } : { filters: [{ services: [SVC[0]] }, ...NAMES.map(namePrefix => ({ namePrefix }))], optionalServices: SVC };
-    if (!/Bluefy/i.test(navigator.userAgent)) opt.optionalManufacturerData = [0xa0ac, 0x28ac, 0x27ac, 0x02ac, 0x20ca, 0x11ca];
+    if (/Chrome\//.test(navigator.userAgent)) opt.optionalManufacturerData = [0xa0ac, 0x28ac, 0x27ac, 0x02ac, 0x20ca, 0x11ca];
     say('Escolha a balança na lista.'); dev = await navigator.bluetooth.requestDevice(opt);
-  } catch (e) { log(`escolha: ${e.name} ${e.message}`); say(e.name === 'NotFoundError' ? 'Nenhuma balança escolhida. Se ela não apareceu, use "Mostrar todos os aparelhos" em Ajustes.' : 'O Bluetooth respondeu: ' + e.message); return; }
+  } catch (e) { log(`escolha: ${e.name} ${e.message}`); say(e.name === 'NotFoundError' ? 'Nenhuma balança escolhida. Se ela não apareceu, use "Mostrar todos os aparelhos" em Ajustes.' : `O Bluetooth respondeu: ${e.name}: ${e.message}`); return; }
   const s = sess = { dev, dec: new Core.Decoder(), seq: 0, kg: null, ohm: null, saved: false, raw: [], t0: Date.now() };
   log(`==== aparelho "${dev.name || 'sem nome'}" | ${navigator.userAgent}`); $('note').textContent = ''; $('result').textContent = ''; showKg(null);
   dev.addEventListener('gattserverdisconnected', () => { log('desconectou'); $('connect').textContent = 'Conectar à balança'; if (s.kg != null) finish(s); else if (!s.saved) say(s.got ? 'A balança desligou.' : 'A balança desligou antes de mandar dados.'); });
@@ -532,12 +597,12 @@ async function connect(all) {
     dev.addEventListener('advertisementreceived', ev => { try { ev.manufacturerData && ev.manufacturerData.forEach((v, id) => { const b = bytes(v), k = id + Core.hex(b); if (k === s.lastAdv) return; s.lastAdv = k; frames.push(b); const r = Core.advert(id, b); raw(s, 'anuncio ' + id.toString(16).padStart(4, '0'), r, b); log(`anuncio id=${id.toString(16).padStart(4, '0')} ${Core.hex(b)}${r ? ' ' + JSON.stringify(r) : ''}`); ingest(s, r, b, 'adv'); }); } catch (e) { log('anuncio: ' + e.message); } });
     if (dev.watchAdvertisements) dev.watchAdvertisements().then(() => log('ouvindo anúncios'), e => log('anúncios indisponíveis: ' + e.message));
   } catch (e) { log('anúncios: ' + e.message); }
-  let srv = null;
-  for (let i = 0; i < 3 && !srv; i++) try { say('Conectando. Suba na balança.'); srv = await dev.gatt.connect(); } catch (e) { log(`conexão ${i + 1}: ${e.message}`); await wait(600); }
-  if (!srv) { say('Não consegui conectar. Feche o app da Liti, acorde a balança com o pé e tente de novo.'); return; }
+  let srv = null, why = '';
+  for (let i = 0; i < 3 && !srv; i++) try { say('Conectando. Suba na balança.'); srv = await dev.gatt.connect(); } catch (e) { why = `${e.name}: ${e.message}`; log(`conexão ${i + 1}: ${why}`); await wait(600); }
+  if (!srv) { say(`Não consegui conectar. Outro app pode estar usando a balança: feche o da Liti e o beacio, acorde a balança com o pé e tente de novo. (${why})`); return; }
   $('connect').textContent = 'Desconectar'; log('conectado');
   let main = null;
-  try { main = await gatt(() => srv.getPrimaryService(SVC[0])); await service(s, main); say('Conectado. Suba descalço e fique parado.'); } catch (e) { log('FFB0: ' + e.message); }
+  try { main = await gatt(() => srv.getPrimaryService(SVC[0])); await service(s, main); say('Conectado. Suba descalço e fique parado.'); } catch (e) { log('FFB0: ' + e.message); say('Conectei, mas não achei os dados da balança. (' + e.message + ')'); }
   if (main && s.w) { // sem quadros, tenta os cumprimentos das famílias antigas
     setTimeout(() => { if (!s.got && dev.gatt.connected) hello(s, s.third ? 'FFB3' : 'AC02'); }, 4000);
     if (!s.third) setTimeout(() => { if (!s.got && dev.gatt.connected) { s.hello = null; hello(s, 'AC27'); } }, 9000);
@@ -548,7 +613,7 @@ async function connect(all) {
     const chs = await service(s, o);
     if (short(o.uuid) === '180a') for (const c of chs) if (['2a24', '2a26', '2a27', '2a28', '2a29'].includes(short(c.uuid)) && c.properties.read) try { const b = bytes(await gatt(() => c.readValue())); log(`info ${short(c.uuid)} "${new TextDecoder().decode(b)}"`); } catch (_) {}
   } catch (e) { log(`serviço ${short(o.uuid)}: ${e.message}`); }
-  if (!main) say(s.w || others.length ? 'Conectei, mas este aparelho fala outro protocolo. Copie o registro em Ajustes.' : 'Este aparelho não parece ser a balança.');
+  if (!main) say(s.w || others.length ? 'Conectei, mas não li os dados da balança. Copie o registro em Ajustes.' : 'Este aparelho não parece ser a balança.');
 }
 
 
@@ -698,6 +763,34 @@ const Drive = (() => {
   return { push: () => db.on ? run(false) : show(), login: () => run(true), show, out, ready: () => { if (cid()) loadG().catch(e => { msg = e.message; show(); }); }, setId: v => { db.cid = v; save(); msg = ''; Drive.ready(); show(); } };
 })();
 
+// ---- Garmin: lê o resumo no repositório privado do GitHub, com um token só de leitura guardado neste aparelho
+const Garmin = (() => {
+  const G = () => db.gm || {}; let msg = '', busy = null;
+  const guess = () => location.hostname.endsWith('.github.io') ? location.hostname.split('.')[0] + '/garmin-dados' : '';
+  async function get() {
+    let r; try { r = await fetch(`https://api.github.com/repos/${G().repo}/contents/dados/resumo.json`, { headers: { Authorization: 'Bearer ' + G().tok, Accept: 'application/vnd.github.raw+json', 'X-GitHub-Api-Version': '2022-11-28' }, cache: 'no-store' }); } catch (_) { throw new Error('Sem conexão com o GitHub agora.'); }
+    if (r.status === 401) throw new Error('O GitHub recusou o token. Ele pode ter vencido.');
+    if (r.status === 403 || r.status === 404) throw new Error('O token não alcança esse repositório. Confira o nome e a permissão Contents, só leitura.');
+    if (!r.ok) throw new Error(`O GitHub respondeu ${r.status}.`);
+    const j = await r.json(); if (!j || j.formato !== 'garmin-resumo/1' || !Array.isArray(j.dias) || !Array.isArray(j.atividades) || !Array.isArray(j.efeitos)) throw new Error('O arquivo do Garmin veio num formato que não conheço.');
+    return j;
+  }
+  function pull(force) {
+    if (!G().tok || busy || (!force && G().at > Date.now() - 36e5 * 3)) return busy || Promise.resolve();
+    msg = 'Lendo o Garmin.'; show(); return busy = get().then(j => { db.gm = { ...G(), d: j, at: Date.now() }; msg = ''; save(); }).catch(e => { msg = e.message; }).finally(() => { busy = null; show(); });
+  }
+  function show() {
+    const g = G(), last = g.d && g.d.dias.length ? g.d.dias[g.d.dias.length - 1][0] : null; $('gm-in').hidden = !!g.tok; $('gm-out').hidden = !g.tok; $('gm-save').textContent = g.tok ? 'Atualizar agora' : 'Ligar o Garmin';
+    $('gm-state').textContent = msg || (last ? `Ligado. Dados até ${dshort(+new Date(last + 'T12:00:00'))}.` : 'Ligue para ver calorias dos treinos, suor e o efeito de cada treino.');
+    if (!$('gm-repo').value) $('gm-repo').value = g.repo || guess();
+  }
+  function wire() {
+    $('gform').onsubmit = ev => { ev.preventDefault(); if (!G().tok) { const repo = $('gm-repo').value.trim(), tok = $('gm-tok').value.trim(); if (!/^[\w.-]+\/[\w.-]+$/.test(repo) || !/^(github_pat_|ghp_)\w{20,}$/.test(tok)) { msg = 'Confira o repositório (usuario/nome) e o token, que começa com github_pat_.'; show(); return; } db.gm = { repo, tok }; $('gm-tok').value = ''; pull(true).then(() => { if (!G().d) { const m = msg; delete db.gm; msg = m; } save(); show(); }); } else pull(true); };
+    $('gm-out').onclick = () => { delete db.gm; save(); msg = 'Desligado. O token foi apagado deste aparelho.'; show(); };
+  }
+  return { pull, show, wire, data: () => demo ? demo.gm : G().d || null };
+})();
+
 // ---- Painel
 const NS = 'http://www.w3.org/2000/svg', DAY = 864e5;
 const sv = (t, a, x) => { const n = document.createElementNS(NS, t); for (const k in a) n.setAttribute(k, a[k]); if (x != null) n.textContent = x; return n; };
@@ -773,6 +866,49 @@ function ruler(el, m, goal, show) {
   el.onkeydown = ev => { if (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') { ev.preventDefault(); pick(at + (ev.key === 'ArrowLeft' ? -1 : 1)); } };
 }
 
+// ---- Aba Análise
+const TR = { bike: 'Bike', corrida: 'Corrida', escalada: 'Escalada', forca: 'Força', outro: 'Outro' }, DF = { hrv: ['HRV', '%', 0], fc: ['FC de repouso', ' bpm', 1], sono: ['Sono', ' h', 1] };
+let efD = 'hrv', efN = 1;
+const k0 = v => Math.round(v).toLocaleString('pt-BR'), ks = v => (v < 0 ? '−' : '+') + k0(Math.abs(v)), r50 = v => Math.round(v / 50) * 50;
+function ticksLeft(n, all, txt) { const w = he('div', 'wait'), b = he('div', 'bars'); b.setAttribute('aria-hidden', 'true'); for (let i = 0; i < all; i++) b.append(he('i', i < n ? 'on' : '')); w.append(b, he('p', 'mut', txt)); return w; }
+/** Barra de intervalo em volta do zero. */
+function range(lo, mid, hi, max, on) { const x = v => 50 + Math.max(-1, Math.min(1, v / max)) * 50, w = he('div', 'rg' + (on ? ' on' : '')), i = he('i'), m = he('b'); i.style.left = x(lo) + '%'; i.style.width = x(hi) - x(lo) + '%'; m.style.left = x(mid) + '%'; w.append(i, m); w.setAttribute('aria-hidden', 'true'); return w; }
+function rowsT(L) { const t = he('table', 'cmp two'), b = he('tbody'); L.forEach(([a, v, u]) => { const r = he('tr'), h = he('th', '', a), c = he('td', '', v); h.scope = 'row'; if (u) h.append(he('small', '', u)); r.append(h, c); b.append(r); }); t.append(b); return t; }
+function analyse() {
+  const items = demo ? demo.items : db.items, g = Garmin.data(), W = items.filter(e => e.kg); $('demobar2').hidden = !demo;
+  // calorias
+  const c = $('a-cal'); c.textContent = ''; c.append(he('h2', '', 'Excesso de calorias')); const b = Core.balance(items);
+  if (b.B == null) c.append(ticksLeft(Math.min(20, b.n), 20, `${b.n} de 20 pesagens nos últimos 28 dias. ${b.n >= 20 ? 'Faltam alguns dias de intervalo' : 'Com menos que isso'}, a água do corpo esconde a resposta.`));
+  else { const none = b.lo < 0 && b.hi > 0; c.append(he('p', 'big', `${ks(b.B)} kcal por dia`), range(b.lo, b.B, b.hi, Math.max(600, Math.abs(b.lo), Math.abs(b.hi)), !none), he('p', 'mut', `Entre ${ks(b.lo)} e ${ks(b.hi)}, em 28 dias. ${none ? 'Não dá para dizer que há excesso ou déficit.' : b.B > 0 ? 'Você está guardando energia.' : 'Você está em déficit.'}`)); }
+  const comp = Core.daily(items).slice(-28).map(x => Core.compose(x.e, profAt(x.e))).filter(x => x && x.ffm), ffm = comp.length ? Core.med(comp.map(x => x.ffm)) : null, rest = ffm && 500 + 22 * ffm;
+  let tr = null; if (g && g.dias.length) { const end = +new Date(g.dias[g.dias.length - 1][0] + 'T23:59:00'); tr = g.atividades.filter(a => +new Date(a.inicio) > end - 28 * DAY).reduce((s, a) => s + (a.kcal || 0), 0) / 28 * 0.72; }
+  const T = []; if (rest) T.push(['Repouso', k0(rest), 'kcal/dia']); if (tr != null) T.push(['Treinos', k0(tr), 'kcal/dia']); if (rest && tr != null && b.B != null) { const i = 1.4 * rest + tr + b.B; T.push(['Ingestão estimada', `${k0(r50(i - 600))} a ${k0(r50(i + 600))}`, '']); } if (T.length) c.append(rowsT(T));
+  // inchaço
+  const a = $('a-agua'); a.textContent = ''; a.append(he('h2', '', 'Inchaço')); const o = Core.offTrend(items);
+  if (o.f == null) a.append(ticksLeft(Math.max(0, 14 - o.need), 14, `Faltam ${o.need} dias de pesagem para conhecer a sua variação normal.`));
+  else { const z = Math.abs(o.z), t = z < 1 ? 'Dentro da sua variação normal.' : z < 2 ? 'Oscilação leve.' : o.z > 0 ? o.zi == null ? 'Acima da tendência: água, sal, carboidrato ou intestino.' : o.zi <= -1.5 ? 'Compatível com retenção de água: o peso subiu e a impedância caiu.' : o.zi >= 1.5 ? 'Provável comida ou bebida recente. Repita amanhã cedo.' : 'Acima da tendência, sem sinal claro de água na impedância.' : 'Compatível com menos água no corpo. Veja a sede e a cor da urina.';
+    a.append(he('p', 'big', `${sgn(o.f)} kg fora da tendência`), range(0, o.f, 0, 0.02 * o.kg * 1.5, z >= 2), he('p', 'mut', `${t} Medida de ${dshort(o.ts)}.`)); }
+  // suor
+  const s = $('a-suor'); s.textContent = ''; s.append(he('h2', '', 'Suor nos treinos')); const kg = W.length ? Core.med(Core.daily(items).slice(-14).map(x => x.kg)) : null;
+  const L = g ? g.atividades.slice(-40).reverse().map(x => ({ x, m: Core.sweat(x, items) })).filter(q => q.m || q.x.suor_ml >= 100).slice(0, 5) : [];
+  if (!g) s.append(he('p', 'mut', 'Ligue o Garmin em Ajustes para ver esta parte.'));
+  else if (!L.length) s.append(he('p', 'mut', 'Ainda sem treinos com estimativa de suor.'));
+  else { const t = he('table', 'cmp'), h = he('thead'), hr = he('tr'), tb = he('tbody'); ['Treino', 'Litros', '% do peso'].forEach(q => { const c = he('th', '', q); c.scope = 'col'; hr.append(c); }); h.append(hr); L.forEach(({ x, m }) => { const r = he('tr'), th = he('th', '', TR[x.tipo] || 'Outro'), l = m ? m.l : x.suor_ml / 1000, p = m ? m.pct : kg ? l / kg * 100 : null; th.scope = 'row'; th.append(he('small', '', dshort(+new Date(x.inicio)) + (m ? ', medido' : ''))); r.append(th, he('td', '', br(l)), he('td', p >= 2 ? 'ch' : '', p == null ? '–' : br(p))); tb.append(r); }); t.append(h, tb); s.append(t, he('p', 'mut', 'É o que você perde se não beber nada. Acima de 2% do peso, o desempenho costuma cair. Pese antes e depois do treino para trocar a estimativa por uma medida.')); }
+  // efeito dos treinos
+  const e = $('a-ef'); e.textContent = ''; e.append(he('h2', '', 'Efeito dos treinos')); if (!g || !g.efeitos.length) { e.append(he('p', 'mut', g ? 'Ainda há poucos treinos para estimar.' : 'Ligue o Garmin em Ajustes para ver esta parte.')); return; }
+  const tabs = (lab, opts, cur, set) => { const d = he('div', 'seg3'); d.setAttribute('role', 'group'); d.setAttribute('aria-label', lab); opts.forEach(([k, n]) => { const x = he('button', '', n); x.type = 'button'; x.setAttribute('aria-pressed', k === cur); x.onclick = () => { set(k); analyse(); }; d.append(x); }); return d; };
+  e.append(tabs('Desfecho', Object.entries(DF).map(([k, v]) => [k, v[0]]), efD, k => { efD = k; }), tabs('Noite', [[1, '1ª noite'], [2, '2ª noite'], [3, '3ª noite']], efN, k => { efN = k; }));
+  const E = g.efeitos.filter(x => x.desfecho === efD && x.noite === efN), max = Math.max(...E.flatMap(x => [Math.abs(x.de), Math.abs(x.ate)]), 0.1), [, u, dc] = DF[efD];
+  E.forEach(x => { const ok = x.veredito === 'provavel', r = he('div', 'fr' + (ok ? ' on' : '')), n = he('span', 'nm', TR[x.treino] || x.treino); n.append(he('small', '', `${x.n} treinos`)); r.append(n, range(x.de, x.efeito, x.ate, max, ok), he('b', '', `${sgn(x.efeito, dc)}${u}`), he('span', 'vd', ok ? `provável, entre ${sgn(x.de, dc)} e ${sgn(x.ate, dc)}${u}` : 'ainda não sei')); e.append(r); });
+  e.append(he('p', 'mut', 'Comparado com dias parecidos sem esse treino. São dados observados, não um experimento: outra causa ligada ao dia, como álcool ou dormir tarde, pode explicar parte.'));
+}
+/** Garmin inventado para o modo de exemplo. */
+function demoGarmin(items) {
+  const d = [], a = [], end = new Date(); end.setHours(12, 0, 0, 0); for (let i = 40; i >= 0; i--) { const t = new Date(+end - i * DAY), k = Core.isoLocal(+t).slice(0, 10), w = t.getDay(); d.push([k, 54 + i % 4, 68 + i % 9, 6.8, 320]); if (w === 6) a.push({ inicio: k + 'T07:30', tipo: 'bike', min: 120, kcal: 820, carga: 140, suor_ml: 1600 }); if (w === 3) a.push({ inicio: k + 'T19:00', tipo: 'corrida', min: 40, kcal: 390, carga: 90, suor_ml: 620 }); }
+  const q = (treino, desfecho, noite, n, efeito, h, v) => ({ treino, desfecho, noite, n, efeito, de: efeito - h, ate: efeito + h, veredito: v ? 'provavel' : 'nao_sei' }), ef = []; [1, 2, 3].forEach(n => { const f = n === 1 ? 1 : 0.2; ef.push(q('bike', 'hrv', n, 30, -9 * f, 5, n === 1), q('corrida', 'hrv', n, 24, -5 * f, 7), q('forca', 'hrv', n, 14, 1 * f, 8), q('bike', 'fc', n, 30, 1.6 * f, 0.9, n === 1), q('corrida', 'fc', n, 24, 0.7 * f, 1.1), q('forca', 'fc', n, 14, 0.2 * f, 1.3), q('bike', 'sono', n, 30, 0.2 * f, 0.4), q('corrida', 'sono', n, 24, -0.1 * f, 0.5), q('forca', 'sono', n, 14, 0.1 * f, 0.6)); });
+  return { dias: d, atividades: a, efeitos: ef };
+}
+
 function render() {
   const src = demo ? demo.items : db.items; $('demobar').hidden = !demo; $('empty').hidden = !!src.length; $('dash').hidden = !src.length; if (!src.length) return;
   document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.d === days));
@@ -796,12 +932,12 @@ function showResult(e) {
 }
 function example() { // série inventada, sempre rotulada como exemplo
   let s = 7; const rnd = () => (s = s * 16807 % 2147483647) / 2147483647, items = [], now = new Date(); now.setHours(7, 10, 0, 0);
-  for (let d = 200; d >= 0; d--) { if (rnd() < 0.42) continue; const k = 1 - d / 200, kg = 78 - 5.2 * k + 0.5 * Math.sin(d / 9) + (rnd() - .5) * 0.9, f = (0.245 - 0.045 * k) * kg + (rnd() - .5) * 0.5; items.push({ ts: +now - d * DAY + Math.round(rnd() * 40) * 6e4, kg: Math.round(kg * 100) / 100, fatEx: f, src: 'exemplo' }); if (d % 9 === 2) items.push({ ts: +now - d * DAY + 36e5, cm: Math.round((91 - 5.5 * k + (rnd() - .5) * 1.1) * 2) / 2, src: 'manual' }); }
+  for (let d = 200; d >= 0; d--) { if (rnd() < (d < 30 ? 0.12 : 0.42)) continue; const k = 1 - d / 200, kg = 78 - 5.2 * k + 0.5 * Math.sin(d / 9) + (rnd() - .5) * 0.9, f = (0.245 - 0.045 * k) * kg + (rnd() - .5) * 0.5; items.push({ ts: +now - d * DAY + Math.round(rnd() * 40) * 6e4, kg: Math.round(kg * 100) / 100, fatEx: f, src: 'exemplo' }); if (d % 9 === 2) items.push({ ts: +now - d * DAY + 36e5, cm: Math.round((91 - 5.5 * k + (rnd() - .5) * 1.1) * 2) / 2, src: 'manual' }); }
   const p = { h: 175, y: 1990, s: 'm', g: 71 }; // impedâncias escolhidas para dar a gordura do exemplo
-  items.filter(e => e.kg).forEach(e => { const z = [24, 300, 290, 250, 250, 22, 265, 255, 220, 220], w = Core.wla25(p.h, e.kg, z); z[8] += (e.fatEx - w.fatKg) / 0.07 * 0.5; z[9] += (e.fatEx - w.fatKg) / 0.153 * 0.5; e.seg = z; }); return { profile: p, items };
+  items.filter(e => e.kg).forEach(e => { const z = [24, 300, 290, 250, 250, 22, 265, 255, 220, 220], w = Core.wla25(p.h, e.kg, z); z[8] += (e.fatEx - w.fatKg) / 0.07 * 0.5; z[9] += (e.fatEx - w.fatKg) / 0.153 * 0.5; e.seg = z; }); return { profile: p, items, gm: demoGarmin(items) };
 }
 async function copy(text, msg) { try { await navigator.clipboard.writeText(text); msg.textContent = 'Copiado.'; } catch (_) { const f = $('fallback'); f.hidden = false; f.value = text; f.scrollIntoView(); f.focus(); f.select(); msg.textContent = 'Não consegui copiar sozinho. Selecione o texto no fim da página e copie.'; } }
-function tab(t) { for (const k of ['painel', 'pesar', 'ajustes']) $('tab-' + k).hidden = k !== t; document.querySelectorAll('nav button').forEach(b => b.dataset.t === t ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current')); if (t === 'painel') render(); if (t === 'ajustes') Drive.show(); scrollTo(0, 0); }
+function tab(t) { for (const k of ['painel', 'analise', 'pesar', 'ajustes']) $('tab-' + k).hidden = k !== t; document.querySelectorAll('nav button').forEach(b => b.dataset.t === t ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current')); if (t === 'painel') render(); if (t === 'ajustes') { Drive.show(); Garmin.show(); } if (t === 'analise') { analyse(); Garmin.pull().then(analyse); } scrollTo(0, 0); }
 document.querySelectorAll('nav button').forEach(b => { b.onclick = () => tab(b.dataset.t); });
 document.querySelectorAll('.seg button').forEach(b => { b.onclick = () => { days = +b.dataset.d; render(); }; });
 const num = v => { const n = parseFloat(String(v).replace(',', '.')); return isFinite(n) ? n : null; };
@@ -829,7 +965,7 @@ $('chip').onclick = () => db.on ? Drive.login() : tab('ajustes'); $('g-sync').on
 $('g-save').onclick = () => { const v = $('g-id').value.trim(); if (/^[\w-]+\.apps\.googleusercontent\.com$/.test(v)) Drive.setId(v); else $('g-state').textContent = 'Esse não parece um ID do cliente. Ele termina em .apps.googleusercontent.com.'; };
 const bt = () => { $('nobt').hidden = !!navigator.bluetooth; $('connect').disabled = !navigator.bluetooth; }; bt(); [300, 1500, 4000].forEach(t => setTimeout(bt, t)); // a extensão pode entrar depois
 let rw = innerWidth; addEventListener('resize', () => { if (innerWidth !== rw) { rw = innerWidth; render(); } });
-fillP(); tab('painel'); Drive.show(); Drive.ready();
+fillP(); Garmin.wire(); tab('painel'); Drive.show(); Drive.ready();
 if (/[?&]exemplo\b/.test(location.search)) { demo = example(); render(); }
 })();
 </script>
